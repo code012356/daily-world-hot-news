@@ -10,157 +10,157 @@ The workflow uses public RSS feeds, writes the latest result to `data/latest.jso
 
 ## Latest Top 10 / 最新前十热点
 
-Generated at `2026-11-28T12:38:42+00:00` UTC.
+Generated at `2026-11-29T12:53:20+00:00` UTC.
 
-### 1. [Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home? - The New York Times](https://news.google.com/rss/articles/CBMimwFBVV95cUxQNEx4ZFJtQ29abU82T0JRdzZncVpsZWE5ZmJnbFJsR0otLWJqUXJhdlJqelAyM191ZzJ0ZnQtMkh6SmJycTk1M2ptSzNxSTZDekl0OW12bHF5bXNPbGhlMVd0aTBEaFdTTjF4a3ZzNlJuZFg2Rmo4MXo0V1pFN3dyeXpzd0xpeEx1V2VaTmwxZ2lJWTU4azg1WFluaw?oc=5)
+### 1. [Spaniards vote in contentious election that could see far-right gains - NPR](https://news.google.com/rss/articles/CBMikgFBVV95cUxOeUc5UXNaT21FV0NSN3FLa28yWUVobVR3SzdRb2laSUJWRGpoSUJNVHg3LUFhdGtzR2VMR20yX1pKeFBtOWZNeXotUFJrNVhBLXkySkh3Sk10UWFxSV9qbGxrMU9hS3V6YllnMVJHTE5sLTBrUDhfVm5RQTNiTEpqWHE1Nk1VQ0Y5Q3FyVkUwU3NPQQ?oc=5)
 
-- Source / 来源: The New York Times. Published: `2026-11-28T05:01:10+00:00`.
-- Keywords / 关键词: spain, power, left-wing, abroad, leader, hero, lose, home, voters, supporters
-- 中文关键词: 西班牙、电力、左翼、国外、领导者、英雄、失去、家、选民、支持者
+- Source / 来源: NPR. Published: `2026-11-29T09:38:16+00:00`.
+- Keywords / 关键词: election, contentious, spaniards, far-right, gains, spain, vote, see, repercussions, conservative
+- 中文关键词: 选举、有争议的、西班牙人、极右派、收益、西班牙、投票、看、反响、保守的
 - Category / 分类: Politics and governance / 政治与治理
-- RSS Excerpt / RSS 摘要: Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home? The New York Times Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down CNN Two visions of Spain collide as voters weigh PM Sanchez’s record Al Jazeera Spanish PM and rivals rally supporters in final pitch for votes BBC Spain to vote in election that could put far right in power for first time since Franco The Guardian
-- RSS 中文摘要: 在国外，西班牙领导人是一位左翼英雄。他家里会断电吗？ 《纽约时报》西班牙桑切斯站出来反对特朗普。他自己的选民可能即将把他拉下马 CNN 西班牙的两种愿景发生冲突，选民权衡桑切斯总理的记录 半岛电视台 西班牙总理和竞争对手在最后投票中集结支持者 BBC 西班牙在选举中投票，这可能是自佛朗哥以来首次极右翼掌权卫报
+- RSS Excerpt / RSS 摘要: Spaniards vote in contentious election that could see far-right gains NPR Spain’s bellwether election will have big repercussions – for Europe and the world The Guardian Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down CNN Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader? The New York Times Teens in Spain are backing the far right. Machismo is fueling the fire NPR
+- RSS 中文摘要: 西班牙人在有争议的选举中投票，极右翼势力可能获胜 NPR 西班牙的领头羊选举将对欧洲和世界产生重大影响 《卫报》西班牙的桑切斯站出来反对特朗普。他自己的选民可能即将把他拉下马 CNN 西班牙保守党反对党领袖阿尔贝托·努涅斯·费霍 (Alberto Núñez Feijóo) 是谁？西班牙的纽约时报青少年支持极右翼。大男子主义正在火上浇油 NPR
 - EN Summary: This story points to a shift in political power, public mandate, or policy direction.
 - 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
-- EN Detailed Reading: Key signals: spain, power, left-wing, abroad, and leader. The available excerpt says: Abroad, Spain’s Leader Is a Left-Wing Hero. Will He Lose Power at Home? The New York Times Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down CNN Two visions of Spain collide as voters weigh PM Sanchez’s record Al Jazeera Spanish PM and rivals rally supporters in final pitch for votes BBC Spain to vote in election that could put far right in power for first time since Franco The Guardian Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
-- 中文详细解读: 关键词信号：西班牙、电力、左翼、国外、领导者。RSS 中文摘要显示：在国外，西班牙领导人是一位左翼英雄。他家里会断电吗？ 《纽约时报》西班牙桑切斯站出来反对特朗普。他自己的选民可能即将把他拉下马 CNN 西班牙的两种愿景发生冲突，选民权衡桑切斯总理的记录 半岛电视台 西班牙总理和竞争对手在最后投票中集结支持者 BBC 西班牙在选举中投票，这可能是自佛朗哥以来首次极右翼掌权卫报 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN Detailed Reading: Key signals: election, contentious, spaniards, far-right, and gains. The available excerpt says: Spaniards vote in contentious election that could see far-right gains NPR Spain’s bellwether election will have big repercussions – for Europe and the world The Guardian Spain’s Sánchez stood up against Trump. His own voters may be about to bring him down CNN Who Is Alberto Núñez Feijóo, Spain’s Conservative Opposition Leader? The New York Times Teens in Spain are backing the far right. Machismo is fueling the fire NPR Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：选举、有争议的、西班牙人、极右派、收益。RSS 中文摘要显示：西班牙人在有争议的选举中投票，极右翼势力可能获胜 NPR 西班牙的领头羊选举将对欧洲和世界产生重大影响 《卫报》西班牙的桑切斯站出来反对特朗普。他自己的选民可能即将把他拉下马 CNN 西班牙保守党反对党领袖阿尔贝托·努涅斯·费霍 (Alberto Núñez Feijóo) 是谁？西班牙的纽约时报青少年支持极右翼。大男子主义正在火上浇油 NPR 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
 - EN What to watch: polling or vote margins; party reactions; policy promises after the result
 - 后续关注: 民调或票差；党派反应；结果后的政策承诺
 
-### 2. [Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor - AP News](https://news.google.com/rss/articles/CBMiowFBVV95cUxOeC1wZnNnelN2SjMyN0M3c1ByRU13Vmlsd2NlLWlxdzlDY04tRE5HRGZaNjhPNkFpSGNfa0VXdXp2em1maDdwb1huWjJrRlh5RGV5RG5JSy1icWUydXFlZ3V4U2hYM0JEeC1UVS04WEFmOEhROW8tRnkwTnE1cmpzYkMzTFhPVU10bktPZ05jS2luZ210SDVmRWNMSXJma2tMU2Z3?oc=5)
+### 2. [Netanyahu, Eisenkot meet after rotating premiership proposal - Al Jazeera](https://news.google.com/rss/articles/CBMitwFBVV95cUxORU54NG9SMTJXWW9zTDctTUlLZnNlM0ZqLVpfNExJbXNfVURUNnVNTi1Gb2pWdmNrOTZHVklCVnBmTEpYdUYyV0lkckVjSG12RXUxZ19YNFg2UTF6eFEweTBSOFRieU5PNW9Wbm01TVE5U0VGZUVEdE5kRDRyb3VXbDVEcXhBZHNvUjFmeUVaVTl4N1BNNUhTc0NsYW1FbHpsUXlrWGt6NHVwT1VnSURKcHgyRDlDbkHSAbwBQVVfeXFMTmExc1BwSWRldG1WWmc3cFlkZUF6SmhDUW9CTVQzc0FiMWYyS0REMXIxeG5rdUgycWVVb05KVXBmSlpITi03ZlBBLVdmb2U3ZGQtTDA1RkVBOWdyU2U1bXNjVXRfMGt4alVFOEVlQTVmMEFCV1ZaR2l6dHVtQll3TVZzdjU3ak1BX2lVaTVWRHItdmVMTm1oUkVLT2Q3WWpPTGduYUN2X2s3UTEtMXV1dldYVkJocTdld3Q4eEU?oc=5)
 
-- Source / 来源: AP News. Published: `2026-11-28T01:28:00+00:00`.
-- Keywords / 关键词: parade, thanksgiving, postponed, macy's, mostly, gloria, gaynor, same, cool, macy
-- 中文关键词: 游行、感恩、推迟、梅西百货、大多、格洛丽亚、盖诺、相同的、凉爽的
+- Source / 来源: Al Jazeera. Published: `2026-11-29T10:38:27+00:00`.
+- Keywords / 关键词: netanyahu, eisenkot, meet, premiership, rotating, proposal, jazeera, government, israel, unity
+- 中文关键词: 内塔尼亚胡、睾丸、见面、首相职位、旋转、提议、半岛电视台、政府、以色列、统一
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Netanyahu, Eisenkot meet after rotating premiership proposal Al Jazeera Netanyahu, Under Pressure, Offers Rival Lead in Unity Government The New York Times Likud, Yashar say Netanyahu-Eisenkot talks were 'businesslike'; large gaps reported, no further meetings planned The Times of Israel Israeli leadership rivals hold talks to break election deadlock BBC Israel’s Netanyahu and Eisenkot meet to discuss forming unity government AP News
+- RSS 中文摘要: 内塔尼亚胡和艾森科特在轮流担任总理提议后会面据报道，差距巨大，没有计划举行进一步会议 以色列时报 以色列领导人竞争对手举行会谈，打破选举僵局 BBC 以色列内塔尼亚胡和艾森科特会面讨论组建联合政府 美联社新闻
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: netanyahu, eisenkot, meet, premiership, and rotating. The available excerpt says: Netanyahu, Eisenkot meet after rotating premiership proposal Al Jazeera Netanyahu, Under Pressure, Offers Rival Lead in Unity Government The New York Times Likud, Yashar say Netanyahu-Eisenkot talks were 'businesslike'; large gaps reported, no further meetings planned The Times of Israel Israeli leadership rivals hold talks to break election deadlock BBC Israel’s Netanyahu and Eisenkot meet to discuss forming unity government AP News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：内塔尼亚胡、睾丸、见面、首相职位、旋转。RSS 中文摘要显示：内塔尼亚胡和艾森科特在轮流担任总理提议后会面据报道，差距巨大，没有计划举行进一步会议 以色列时报 以色列领导人竞争对手举行会谈，打破选举僵局 BBC 以色列内塔尼亚胡和艾森科特会面讨论组建联合政府 美联社新闻 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 3. [Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government - The Washington Post](https://news.google.com/rss/articles/CBMivAFBVV95cUxQY2hwbjZiSXVVR0lVbHVoQV9wODREYlE5eFRhN0czMV9QSFMwMkh3UjZ2ZnhpLXFNMXZNcm9HTFQwX3F4RU40czF4dFBtdFVweG9faHJqeXdwcnNsUS1fTmJTbTJCOWFoVmRZck9hbHpCQzJReGYyNFozRFlJem95YmdWYkl2bVhrYWtjSUJPSW1lNjVTNmNSTlVfUGpLUjlIa3p5eVhSN3dwSF94b0xFRWxuVlpRcVZQOFg1MQ?oc=5)
+
+- Source / 来源: The Washington Post. Published: `2026-11-29T06:30:21+00:00`.
+- Keywords / 关键词: netanyahu, government, eisenkot, israel, offers, lead, power-sharing, washington, first, let
+- 中文关键词: 内塔尼亚胡、政府、睾丸、以色列、优惠、带领、权力分享、华盛顿、第一的、让
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government The Washington Post Netanyahu, Under Pressure, Offers Rival Lead in Unity Government The New York Times Likud, Yashar say Netanyahu-Eisenkot talks were 'businesslike'; large gaps reported, no further meetings planned The Times of Israel Israeli leadership rivals begin talks to break election deadlock BBC Netanyahu, Eisenkot meet after rotating premiership proposal Al Jazeera
+- RSS 中文摘要: 以色列内塔尼亚胡提出让艾森科特在权力分享政府中首先领导 《华盛顿邮报》 内塔尼亚胡在压力下提出在联合政府中担任竞争对手领导 《纽约时报》利库德集团、亚沙尔称内塔尼亚胡与艾森科特的谈判是“务实的”；据报道，分歧巨大，没有进一步的会议计划 以色列时报 以色列领导对手开始谈判以打破选举僵局 BBC 内塔尼亚胡和艾森科特在轮流担任总理提案后会面
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: netanyahu, government, eisenkot, israel, and offers. The available excerpt says: Israel’s Netanyahu offers to let Eisenkot lead first in power-sharing government The Washington Post Netanyahu, Under Pressure, Offers Rival Lead in Unity Government The New York Times Likud, Yashar say Netanyahu-Eisenkot talks were 'businesslike'; large gaps reported, no further meetings planned The Times of Israel Israeli leadership rivals begin talks to break election deadlock BBC Netanyahu, Eisenkot meet after rotating premiership proposal Al Jazeera Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：内塔尼亚胡、政府、睾丸、以色列、优惠。RSS 中文摘要显示：以色列内塔尼亚胡提出让艾森科特在权力分享政府中首先领导 《华盛顿邮报》 内塔尼亚胡在压力下提出在联合政府中担任竞争对手领导 《纽约时报》利库德集团、亚沙尔称内塔尼亚胡与艾森科特的谈判是“务实的”；据报道，分歧巨大，没有进一步的会议计划 以色列时报 以色列领导对手开始谈判以打破选举僵局 BBC 内塔尼亚胡和艾森科特在轮流担任总理提案后会面 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 4. [Pakistan deploys troops in Saudi Arabia, army says - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNd3Z0bW5iUVByZVRfSHNfMU9MOEVWX09fU2w3akw1LV9fYWlib1ZGa21ka0pEbXlPcHdpSlFabS0tc1NYVUtoYUdObWRiYUJ3NjRueWpEVEV5SnBzZFNBT0lENzRTWWhrUHVkTVp0S3gyNmpjY3p2bTdMMGh6V0NrZGFNckZzSnpTNkVEQmR3OURaOFBQUTNWSVQ1TEx2QzlvMExJ?oc=5)
+
+- Source / 来源: Reuters. Published: `2026-11-29T08:59:43+00:00`.
+- Keywords / 关键词: pakistan, troops, arabia, saudi, deploys, army, houthis, sends, strengthening, following
+- 中文关键词: 巴基斯坦、军队、阿拉伯、沙特、部署、胡塞武装、发送、强化、下列的
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Pakistan deploys troops in Saudi Arabia, army says Reuters Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis The New York Times Pakistan sends troops to Saudi Arabia to boost defences against Houthis Al Jazeera Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks NBC News Pakistan deploys troops to Saudi Arabia for strengthening defence Dawn
+- RSS 中文摘要: 巴基斯坦军队称，巴基斯坦将在沙特阿拉伯部署军队 路透 巴基斯坦向沙特阿拉伯派遣军队，以在与胡塞武装的战争中进行防御 《纽约时报》 巴基斯坦向沙特阿拉伯派遣军队，以加强对胡塞武装的防御
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: pakistan, troops, arabia, saudi, and deploys. The available excerpt says: Pakistan deploys troops in Saudi Arabia, army says Reuters Pakistan Sends Troops to Saudi Arabia for Defense Amid War With Houthis The New York Times Pakistan sends troops to Saudi Arabia to boost defences against Houthis Al Jazeera Pakistan says it will send troops to Saudi Arabia to bolster defenses following Houthi attacks NBC News Pakistan deploys troops to Saudi Arabia for strengthening defence Dawn Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：巴基斯坦、军队、阿拉伯、沙特、部署。RSS 中文摘要显示：巴基斯坦军队称，巴基斯坦将在沙特阿拉伯部署军队 路透 巴基斯坦向沙特阿拉伯派遣军队，以在与胡塞武装的战争中进行防御 《纽约时报》 巴基斯坦向沙特阿拉伯派遣军队，以加强对胡塞武装的防御 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 5. [Live updates: 5.0 magnitude quake near Manhattan Beach. Over 90 aftershocks rattle SoCal, USGS says - ABC7 Los Angeles](https://news.google.com/rss/articles/CBMi3gFBVV95cUxNUGhnekk1eUxwbk0tVG9uU1ZHZ1RSNzZMQXdud29aMmN3ZTBSanNfUHpKYUdsVHE4ZTJlUU1UaFNGeTdfOHRQaERWdzFYSzU1cXpvWlp6bHlMNHJvdnhocERqV3dVTk9YYlR5ckJEdkhuVVZ0M0o3enRlTUlDUW1JMUxqSkNNZmJEazdwd1lqOFhRbVdKMTVNQVkydkgtY1Nuc1VxWnhObG9TSHRaN3VVU3lWR2tqWE9Zd1VmOTE5SnhEdE5NMW5XTjRsb3lfSDJwaXMwME04c2dZZEF5VlE?oc=5)
+
+- Source / 来源: ABC7 Los Angeles. Published: `2026-11-29T07:36:00+00:00`.
+- Keywords / 关键词: magnitude, aftershocks, angeles, los, manhattan, beach, usgs, earthquake, updates, rattle
+- 中文关键词: 震级、余震、安吉利斯、洛斯、曼哈顿、海滩、美国地质调查局、地震、更新、拨浪鼓
 - Category / 分类: Technology / 科技
-- RSS Excerpt / RSS 摘要: Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor AP News They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead CNN Live Updates: Macy’s Thanksgiving Parade Set To Go Ahead After 2-Day Delay The New York Times 100th Macy’s Thanksgiving Day Parade cleared for Saturday morning after historic weather-related postponement FOX Weather The Macy's Thanksgiving parade is postponed. What happens to its expansive roster of performers? NBC New York
-- RSS 中文摘要: 推迟的梅西百货第 100 届感恩节游行大致相同，但现在 LL Cool J 和格洛丽亚·盖诺 (Gloria Gaynor) 来到纽约市参加游行表演。大自然母亲给了他们新的游行命令 CNN 实时更新：梅西百货感恩节大游行推迟两天后将继续进行 《纽约时报》第 100 届梅西百货感恩节大游行在历史性的天气原因推迟后于周六上午举行 福克斯天气 梅西百货感恩节大游行被推迟。其庞大的表演者名单会发生什么变化？全国广播公司纽约
+- RSS Excerpt / RSS 摘要: Live updates: 5.0 magnitude quake near Manhattan Beach. Over 90 aftershocks rattle SoCal, USGS says ABC7 Los Angeles A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries Phys.org Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks LAist Recap: Magnitude-5.0 earthquake off Manhattan Beach and dozens of aftershocks shake LA NBC Los Angeles The shaking continues: 4.2-magnitude earthquake hits Los Angeles KTLA
+- RSS 中文摘要: 实时更新：曼哈顿海滩附近发生 5.0 级地震。美国地质调查局称，南加州发生了 90 多次余震 ABC7 洛杉矶 美国地质调查局称，加利福尼亚州发生了 5 级地震；目前尚无人员伤亡报告 Phys.org 南加州发生 5.0 级地震。地震仍在继续，余震不断 LAist 回顾：曼哈顿海滩附近发生 5.0 级地震，洛杉矶发生数十次余震 NBC 洛杉矶 地震仍在继续：洛杉矶发生 4.2 级地震 KTLA
 - EN Summary: This story reflects a change in technology, digital infrastructure, platform power, or data risk.
 - 中文概要: 这条新闻反映了技术、数字基础设施、平台影响力或数据风险的变化。
-- EN Detailed Reading: Key signals: parade, thanksgiving, postponed, macy's, and mostly. The available excerpt says: Postponed Macy's 100th Thanksgiving parade mostly the same, but now with LL Cool J and Gloria Gaynor AP News They came to New York City to perform in the parade. Mother Nature gave them new marching orders instead CNN Live Updates: Macy’s Thanksgiving Parade Set To Go Ahead After 2-Day Delay The New York Times 100th Macy’s Thanksgiving Day Parade cleared for Saturday morning after historic weather-related postponement FOX Weather The Macy's Thanksgiving parade is postponed. What happens to its expansive roster of performers? NBC New York Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
-- 中文详细解读: 关键词信号：游行、感恩、推迟、梅西百货、大多。RSS 中文摘要显示：推迟的梅西百货第 100 届感恩节游行大致相同，但现在 LL Cool J 和格洛丽亚·盖诺 (Gloria Gaynor) 来到纽约市参加游行表演。大自然母亲给了他们新的游行命令 CNN 实时更新：梅西百货感恩节大游行推迟两天后将继续进行 《纽约时报》第 100 届梅西百货感恩节大游行在历史性的天气原因推迟后于周六上午举行 福克斯天气 梅西百货感恩节大游行被推迟。其庞大的表演者名单会发生什么变化？全国广播公司纽约 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
+- EN Detailed Reading: Key signals: magnitude, aftershocks, angeles, los, and manhattan. The available excerpt says: Live updates: 5.0 magnitude quake near Manhattan Beach. Over 90 aftershocks rattle SoCal, USGS says ABC7 Los Angeles A magnitude 5 earthquake hits California, USGS says; no immediate reports of injuries Phys.org Magnitude 5.0 earthquake rattles Southern California. Shaking continues with aftershocks LAist Recap: Magnitude-5.0 earthquake off Manhattan Beach and dozens of aftershocks shake LA NBC Los Angeles The shaking continues: 4.2-magnitude earthquake hits Los Angeles KTLA Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
+- 中文详细解读: 关键词信号：震级、余震、安吉利斯、洛斯、曼哈顿。RSS 中文摘要显示：实时更新：曼哈顿海滩附近发生 5.0 级地震。美国地质调查局称，南加州发生了 90 多次余震 ABC7 洛杉矶 美国地质调查局称，加利福尼亚州发生了 5 级地震；目前尚无人员伤亡报告 Phys.org 南加州发生 5.0 级地震。地震仍在继续，余震不断 LAist 回顾：曼哈顿海滩附近发生 5.0 级地震，洛杉矶发生数十次余震 NBC 洛杉矶 地震仍在继续：洛杉矶发生 4.2 级地震 KTLA 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
 - EN What to watch: regulatory reaction; enterprise adoption; security or privacy consequences
 - 后续关注: 监管反应；企业采用情况；安全或隐私后果
 
-### 3. [Seven students killed and nearly 100 injured in explosion in Afghanistan, official says - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9XMk50RGlkOXd3WG1YOW56UHBybHV5TkpQVkN0RjdUR1k1bEdfMUZUeDRPLXBQcVVrTkN6ZUxVQUlkYkJSV1RRVjh3Y01UbkdLVTc0RXJ3aThxV2M?oc=5)
+### 6. [EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa - AP News](https://news.google.com/rss/articles/CBMijAFBVV95cUxNQ0pMM1FXOUZzbnVIRGo0NXFFb1I0UjhYdFlpNmlqSlZ1Tk41bmVXS2NrY0V1bkRJOUVkdkhvelVZazZZLURCVmxBbThXUVNCMzdhRzYzRC04V0djTllKanltajRkVURTejZLV2pseE9HT0pVaktnTHhkNUlaRDRaWXBYeUdZa2lDdjRXMw?oc=5)
 
-- Source / 来源: BBC. Published: `2026-11-28T10:14:37+00:00`.
-- Keywords / 关键词: afghanistan, students, explosion, killed, official, injured, nearly, school, seven, kills
-- 中文关键词: 阿富汗、学生、爆炸、死亡、官方的、受伤、几乎、学校、七、造成死亡
-- Category / 分类: Public safety and society / 公共安全与社会
-- RSS Excerpt / RSS 摘要: Seven students killed and nearly 100 injured in explosion in Afghanistan, official says BBC Afghanistan school blast kills 7 students, injures up to 99 CNN An explosion at a school in eastern Afghanistan kills 7, wounds more than 90 WCVB At least six students killed in blast beside school in Afghanistan’s Kunar Al Jazeera An explosion at a middle school in eastern Afghanistan kills or wounds several students Click2Houston
-- RSS 中文摘要: 阿富汗爆炸造成 7 名学生死亡、近 100 人受伤，官方称 BBC 阿富汗学校爆炸造成 7 名学生死亡、多达 99 人受伤 CNN 阿富汗东部一所学校发生爆炸，造成 7 人死亡、90 多人受伤 WCVB 阿富汗库纳尔半岛电视台学校附近发生爆炸，至少有 6 名学生死亡 阿富汗东部一所中学发生爆炸，造成数名学生死伤 Click2Houston
-- EN Summary: This story centers on harm to people, emergency response, or social disruption.
-- 中文概要: 这条新闻聚焦人员伤亡、应急处置或社会秩序冲击。
-- EN Detailed Reading: Key signals: afghanistan, students, explosion, killed, and official. The available excerpt says: Seven students killed and nearly 100 injured in explosion in Afghanistan, official says BBC Afghanistan school blast kills 7 students, injures up to 99 CNN An explosion at a school in eastern Afghanistan kills 7, wounds more than 90 WCVB At least six students killed in blast beside school in Afghanistan’s Kunar Al Jazeera An explosion at a middle school in eastern Afghanistan kills or wounds several students Click2Houston Read together with the source and timing, the story appears important because The key question is whether authorities can identify causes, prevent recurrence, and support affected communities.
-- 中文详细解读: 关键词信号：阿富汗、学生、爆炸、死亡、官方的。RSS 中文摘要显示：阿富汗爆炸造成 7 名学生死亡、近 100 人受伤，官方称 BBC 阿富汗学校爆炸造成 7 名学生死亡、多达 99 人受伤 CNN 阿富汗东部一所学校发生爆炸，造成 7 人死亡、90 多人受伤 WCVB 阿富汗库纳尔半岛电视台学校附近发生爆炸，至少有 6 名学生死亡 阿富汗东部一所中学发生爆炸，造成数名学生死伤 Click2Houston 结合来源与发布时间看，这条新闻值得关注，因为关键问题在于相关部门能否查明原因、防止复发，并支持受影响群体。
-- EN What to watch: official investigation; confirmed casualty numbers; prevention measures
-- 后续关注: 官方调查；确认伤亡数字；预防措施
+- Source / 来源: AP News. Published: `2026-11-29T01:41:00+00:00`.
+- Keywords / 关键词: lead, iowa, epa, contamination, detonates, stockpile, azide, rise, army, detonation
+- 中文关键词: 带领、爱荷华州、环保局、污染、引爆、储存、叠氮化物、上升、军队、爆炸
+- Category / 分类: Economy and markets / 经济与市场
+- RSS Excerpt / RSS 摘要: EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa AP News Vance blames Obama for toxic lead threat in Iowa The Hill No elevated lead levels in drinking water following Iowa explosion, EPA finds BBC EPA says initial tests show no toxic lead contamination in Iowa following detonation NPR EPA releases drinking water results after Middletown detonation KCRG
+- RSS 中文摘要: 美国环保署表示，军队引爆爱荷华州的叠氮化铅库存后，污染并未增加 美联社新闻 万斯将爱荷华州有毒铅威胁归咎于奥巴马 The Hill 环保局发现，爱荷华州爆炸后饮用水中的铅含量并未升高
+- EN Summary: This story is tied to business conditions, financial expectations, or the cost of goods and capital.
+- 中文概要: 这条新闻与商业环境、金融预期或商品与资金成本相关。
+- EN Detailed Reading: Key signals: lead, iowa, epa, contamination, and detonates. The available excerpt says: EPA says no rise in contamination after Army detonates lead azide stockpile in Iowa AP News Vance blames Obama for toxic lead threat in Iowa The Hill No elevated lead levels in drinking water following Iowa explosion, EPA finds BBC EPA says initial tests show no toxic lead contamination in Iowa following detonation NPR EPA releases drinking water results after Middletown detonation KCRG Read together with the source and timing, the story appears important because The practical effect may show up through investor sentiment, supply chains, company earnings, consumer prices, or central-bank expectations.
+- 中文详细解读: 关键词信号：带领、爱荷华州、环保局、污染、引爆。RSS 中文摘要显示：美国环保署表示，军队引爆爱荷华州的叠氮化铅库存后，污染并未增加 美联社新闻 万斯将爱荷华州有毒铅威胁归咎于奥巴马 The Hill 环保局发现，爱荷华州爆炸后饮用水中的铅含量并未升高 结合来源与发布时间看，这条新闻值得关注，因为实际影响可能体现在投资者情绪、供应链、企业盈利、消费价格或央行预期上。
+- EN What to watch: price movements; company and government guidance; second-round supply-chain effects
+- 后续关注: 价格变化；企业与政府指引；供应链二次影响
 
-### 4. [Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff - Al Jazeera](https://news.google.com/rss/articles/CBMitAFBVV95cUxNdW1RQnZRUXJic0tMdzhnSUhnRE43YWk3SWhDRkQ4OXdWd1IwcHN6eGNELXNnUGtSaXdjclBCV3pEYThHTVNNcFMxTVFOMlpCb3dOVXp1ZVlGOE9nNGZoV3ZQcVgyeU1hZjgxVEJzSE1Hd3lJMGJzMElwejd5NzZuclptaU5SbE95cmY0Q3BsbngyWjFCNFEwcEF2MUR4dG51cFZDQ2VUZFE1YW0tVEhIN0RCbkTSAboBQVVfeXFMT1RFX1hHdGdmWThISG94RHcxSFJnaWJjcjdYcEtVbDVYVVJpV1VOOFZKd3Q0NUVTNTJ6anpuV0JIanMyV0puR2lrUlVfbVNQTFFRLXVBQ0VWQk1BR2x6aTFTTmFsZE9VTHowdm5INGNEMjhuZElIa29hcVZUMFBlZ09JOTdVNFdyMkhnaEVnbWhmV1JrQ2VSdi1XOGFSTGluSmFuNE9Ycm96SE5WT1pta2tfY1A1QmZPS3JB?oc=5)
+### 7. [UK cyberattack disrupts access to pension and benefit services - DW.com](https://news.google.com/rss/articles/CBMiggFBVV95cUxNWGRlZjNxRGZUajRhM3EzeThycWpIRDlWeklLT0NQTnhWVEM3T1FpRHhZajkxTE1UX0s4d3Z0X2xJRHg1ZGxUVHdxU2VlREVLYzlCSU9hSi1oWlpMZTNJLTlub2pzVUgwbjQ1bkFVcHBkX1FFcXhFa0sxVS1PVmsyWG5R0gGCAUFVX3lxTE9odzNWWnpBeGdrMFQ2QzZfTUdrd0JNY0NHbkZVN1lna2hDeGJDMHN0cHA4TDUzOGhQVTZTN01malVmeklEbXVFeldSbGszcjRrSDJ3a3lxMGZiZkw2NXh6V0xteml1UV81OWdYVUJtM2JzWlZJUlR1STE3Z2xzQlZMWWc?oc=5)
 
-- Source / 来源: Al Jazeera. Published: `2026-11-28T10:11:29+00:00`.
-- Keywords / 关键词: israeli, gaza, staff, clinic, doctors, without, borders, jazeera, direct, killed
-- 中文关键词: 以色列、加沙、职员、诊所、医生、没有、边界、半岛电视台、直接的、死亡
+- Source / 来源: DW.com. Published: `2026-11-28T19:23:19+00:00`.
+- Keywords / 关键词: cyberattack, services, pension, disrupts, benefit, access, com, department, hit, dwp
+- 中文关键词: 网络攻击、服务、养老金、扰乱、益处、使用权、com、部门、打、dwp
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff Al Jazeera MSF ‘outraged’ as two workers killed in Israeli strike on Gaza CNN Two Médecins Sans Frontières staff killed in Israeli strike in Gaza, charity says The Guardian Two staff killed in Israeli strike on Gaza medical clinic, MSF says BBC Israeli strike killed two MSF workers in Gaza, charity says Sky News
-- RSS 中文摘要: 以色列“直接袭击”无国界医生加沙诊所，导致两名工作人员死亡 半岛电视台 无国界医生组织“愤怒”，两名工作人员在以色列对加沙的袭击中丧生 CNN 两名无国界医生组织工作人员在以色列对加沙的袭击中丧生，慈善机构称《卫报》 慈善机构称，以色列对加沙医疗诊所的袭击中两名工作人员丧生，无国界医生称 BBC 以色列罢工导致两名无国界医生组织在加沙的工作人员丧生，慈善机构称天空新闻
+- RSS Excerpt / RSS 摘要: UK cyberattack disrupts access to pension and benefit services DW.com UK pensions department says cyberattack hit services, payments unaffected Reuters Senior minister warns of risk of more cyber-attacks amid DWP hack fallout The Guardian UK's biggest-spending government department hit by a cyberattack ABC News - Breaking News, Latest News and Videos DWP confirms cyber attack forced it to take pension and benefits systems offline BBC
+- RSS 中文摘要: 英国网络攻击扰乱了养老金和福利服务 DW.com 英国养老金部门表示，网络攻击袭击了服务，支付未受影响 路透社 高级部长警告称，DWP 黑客攻击事件可能会引发更多网络攻击 《卫报》 英国开支最大的政府部门遭受网络攻击 ABC News - Breaking News, Latest News and Video DWP 确认网络攻击迫使其养老金和福利系统离线 BBC
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: israeli, gaza, staff, clinic, and doctors. The available excerpt says: Israeli ‘direct hit ‘on Doctors Without Borders Gaza clinic kills 2 staff Al Jazeera MSF ‘outraged’ as two workers killed in Israeli strike on Gaza CNN Two Médecins Sans Frontières staff killed in Israeli strike in Gaza, charity says The Guardian Two staff killed in Israeli strike on Gaza medical clinic, MSF says BBC Israeli strike killed two MSF workers in Gaza, charity says Sky News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：以色列、加沙、职员、诊所、医生。RSS 中文摘要显示：以色列“直接袭击”无国界医生加沙诊所，导致两名工作人员死亡 半岛电视台 无国界医生组织“愤怒”，两名工作人员在以色列对加沙的袭击中丧生 CNN 两名无国界医生组织工作人员在以色列对加沙的袭击中丧生，慈善机构称《卫报》 慈善机构称，以色列对加沙医疗诊所的袭击中两名工作人员丧生，无国界医生称 BBC 以色列罢工导致两名无国界医生组织在加沙的工作人员丧生，慈善机构称天空新闻 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: cyberattack, services, pension, disrupts, and benefit. The available excerpt says: UK cyberattack disrupts access to pension and benefit services DW.com UK pensions department says cyberattack hit services, payments unaffected Reuters Senior minister warns of risk of more cyber-attacks amid DWP hack fallout The Guardian UK's biggest-spending government department hit by a cyberattack ABC News - Breaking News, Latest News and Videos DWP confirms cyber attack forced it to take pension and benefits systems offline BBC Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：网络攻击、服务、养老金、扰乱、益处。RSS 中文摘要显示：英国网络攻击扰乱了养老金和福利服务 DW.com 英国养老金部门表示，网络攻击袭击了服务，支付未受影响 路透社 高级部长警告称，DWP 黑客攻击事件可能会引发更多网络攻击 《卫报》 英国开支最大的政府部门遭受网络攻击 ABC News - Breaking News, Latest News and Video DWP 确认网络攻击迫使其养老金和福利系统离线 BBC 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 5. [New wave of Democratic attorneys general may reshape the justice system - NPR](https://news.google.com/rss/articles/CBMilwFBVV95cUxNQjA3S3VadGtLLWtaRWl4dVFMVll1VU0yXzV5TlNMYzhlWnlHWC04TkdYNE5KTHl0WW9zVUJNUUkxd3pSS3dfdWtSTnN4elVEZm9Da1JSWm1rVGVQb2xoUF9FUkN5MkR2RXFFZlJrZzBzLTFCT2hXS3BvMEtHWEZjbEhRelRvZTg3WGQtSE1Hckx3Vmc4Szgw?oc=5)
+### 8. [Russia says shot down 1,000 Ukrainian drones overnight - Euronews.com](https://news.google.com/rss/articles/CBMikwFBVV95cUxOQ0RhejNCYk9MQkxuamwydDN0a0tndUFPQVltMkdGRkJTVHR3VDkzUjVHRDJhZ3lTRDNncWxZZU5nd1prenBLN2dYdnFmMFR6dnZwUkhjcTV0aDhrRWFMQ2NrVTNRN09Cd3N3Wmt5eWpDUUMwWTVScjE2bWNOLThycnI2cXRIUjg1Unc2dF9YSnkwRWs?oc=5)
 
-- Source / 来源: NPR. Published: `2026-11-28T10:00:00+00:00`.
-- Keywords / 关键词: democratic, attorneys, general, reshape, justice, system, wave, litigating, growing, america
-- 中文关键词: 民主的、律师、一般的、重塑、正义、系统、一波袭击、诉讼、生长、美国
-- Category / 分类: Global affairs / 全球事务
-- RSS Excerpt / RSS 摘要: New wave of Democratic attorneys general may reshape the justice system NPR Dems' Growing Farm Team Could Shape Next Decade Yahoo A shift in litigating power in America WORLD News Group
-- RSS 中文摘要: 新一波民主党总检察长可能会重塑司法系统 NPR 民主党不断壮大的农场团队可能会塑造下一个十年 雅虎 美国诉讼权力的转变 世界新闻集团
-- EN Summary: This story is drawing attention because it may signal a broader public concern or changing global trend.
-- 中文概要: 这条新闻受到关注，可能说明某个公共议题或全球趋势正在变化。
-- EN Detailed Reading: Key signals: democratic, attorneys, general, reshape, and justice. The available excerpt says: New wave of Democratic attorneys general may reshape the justice system NPR Dems' Growing Farm Team Could Shape Next Decade Yahoo A shift in litigating power in America WORLD News Group Read together with the source and timing, the story appears important because Its importance depends on whether it develops into policy action, market reaction, diplomatic response, or wider social debate.
-- 中文详细解读: 关键词信号：民主的、律师、一般的、重塑、正义。RSS 中文摘要显示：新一波民主党总检察长可能会重塑司法系统 NPR 民主党不断壮大的农场团队可能会塑造下一个十年 雅虎 美国诉讼权力的转变 世界新闻集团 结合来源与发布时间看，这条新闻值得关注，因为它的重要性取决于后续是否演变为政策行动、市场反应、外交回应或更广泛的社会讨论。
-- EN What to watch: follow-up reporting; official statements; regional or market reaction
-- 后续关注: 后续报道；官方声明；地区或市场反应
-
-### 6. [Meloni Seethes at Zelenskyy for Not Warning Her on Libya Strike - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxOUFJ3cXRiMzRVc0Y3LUpwV0N3TGlDeTlkVzZhM20wem85YTJYVjVhVHduS05EcTZOenMxS2ZpdUlBUjVDZTBQWVNwMEo5dkhBSzBhcmRRRUw2S0wzYlFPZEtCSl9LV2VQX0xkYmxINk1laWN4emZrWFRPQk1wVmRVVWt4TnJPanNPRVBQWkR4WW55RDljZ1JPYUpoVUtFMTZUUnVxYjFMOHF6blNHbEJxRXBUOXE?oc=5)
-
-- Source / 来源: Bloomberg.com. Published: `2026-11-27T19:50:52+00:00`.
-- Keywords / 关键词: zelenskyy, meloni, libya, com, seethes, warning, strike, her, mediterranean, russia-ukraine
-- 中文关键词: 泽连斯基、瓜类、利比亚、com、沸腾、警告、袭击、她、地中海的、俄罗斯-乌克兰
+- Source / 来源: Euronews.com. Published: `2026-11-29T06:36:27+00:00`.
+- Keywords / 关键词: russia, drones, ukrainian, overnight, euronews, ukraine, shot, down, com, attacks
+- 中文关键词: 俄罗斯、无人机、乌克兰、过夜、欧洲新闻报、射击、向下、com、袭击
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Meloni Seethes at Zelenskyy for Not Warning Her on Libya Strike Bloomberg.com EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say Reuters Keep Russia-Ukraine war out of the Mediterranean, Italy's Giorgia Meloni tells Volodymyr Zelenskyy Sky News Politics The Economist Ships in Baltic and Mediterranean targeted by Ukraine and Russia DW.com
-- RSS 中文摘要: 梅洛尼因在利比亚袭击事件上没有警告泽伦斯基而怒斥 彭博社独家报道：消息人士称，11月22日军舰沉没后，俄罗斯军舰前往利比亚，返回利比亚 意大利总理乔治亚·梅洛尼告诉弗拉基米尔·泽伦斯基，不要让俄罗斯与乌克兰的战争进入地中海 天空新闻 政治 波罗的海和地中海的经济学人船只成为乌克兰和俄罗斯的攻击目标 DW.com
+- RSS Excerpt / RSS 摘要: Russia says shot down 1,000 Ukrainian drones overnight Euronews.com Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again AP News Russia and Ukraine strike energy infrastructure, as attacks kill 10 Al Jazeera Ukraine live: 10 killed as Kyiv says November deadliest month of war so far The Independent At least 10 reported killed across Ukraine as Russia downs near-record number of drones CBS News
+- RSS 中文摘要: 俄罗斯称一夜之间击落了 1,000 架乌克兰无人机 Euronews.com 俄罗斯称再次击落了 1,000 多架无人机，俄罗斯袭击在乌克兰造成至少 3 人死亡 美联社新闻 俄罗斯和乌克兰袭击能源基础设施，袭击造成 10 人死亡 半岛电视台乌克兰直播：10 人死亡，基辅称 11 月是迄今最致命的战争月份 独立报 据报道，俄罗斯击落无人机数量接近创纪录水平，乌克兰全境至少有 10 人死亡 哥伦比亚广播公司新闻
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: zelenskyy, meloni, libya, com, and seethes. The available excerpt says: Meloni Seethes at Zelenskyy for Not Warning Her on Libya Strike Bloomberg.com EXCLUSIVE: Russian military flotilla bound for Libya turns around after warship sunk on November 22, sources say Reuters Keep Russia-Ukraine war out of the Mediterranean, Italy's Giorgia Meloni tells Volodymyr Zelenskyy Sky News Politics The Economist Ships in Baltic and Mediterranean targeted by Ukraine and Russia DW.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：泽连斯基、瓜类、利比亚、com、沸腾。RSS 中文摘要显示：梅洛尼因在利比亚袭击事件上没有警告泽伦斯基而怒斥 彭博社独家报道：消息人士称，11月22日军舰沉没后，俄罗斯军舰前往利比亚，返回利比亚 意大利总理乔治亚·梅洛尼告诉弗拉基米尔·泽伦斯基，不要让俄罗斯与乌克兰的战争进入地中海 天空新闻 政治 波罗的海和地中海的经济学人船只成为乌克兰和俄罗斯的攻击目标 DW.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: russia, drones, ukrainian, overnight, and euronews. The available excerpt says: Russia says shot down 1,000 Ukrainian drones overnight Euronews.com Russian attacks kill at least 3 in Ukraine as Moscow says it downed over 1,000 drones again AP News Russia and Ukraine strike energy infrastructure, as attacks kill 10 Al Jazeera Ukraine live: 10 killed as Kyiv says November deadliest month of war so far The Independent At least 10 reported killed across Ukraine as Russia downs near-record number of drones CBS News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：俄罗斯、无人机、乌克兰、过夜、欧洲新闻报。RSS 中文摘要显示：俄罗斯称一夜之间击落了 1,000 架乌克兰无人机 Euronews.com 俄罗斯称再次击落了 1,000 多架无人机，俄罗斯袭击在乌克兰造成至少 3 人死亡 美联社新闻 俄罗斯和乌克兰袭击能源基础设施，袭击造成 10 人死亡 半岛电视台乌克兰直播：10 人死亡，基辅称 11 月是迄今最致命的战争月份 独立报 据报道，俄罗斯击落无人机数量接近创纪录水平，乌克兰全境至少有 10 人死亡 哥伦比亚广播公司新闻 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 7. [Ukraine planning to destroy Putin’s prized bridge entirely - The Telegraph](https://news.google.com/rss/articles/CBMirwFBVV95cUxNaEp6UFZmdEtyZWQ2ZUVtZTlpazNQUWczOEs2c1RFeDltaWhJMWQ1N0s0OFVMOFIyaVV2WTczSF9QcnVIcUFtaHhoRVV4UzhyMmFzbC1nY3NrcURpRm5LV19FMGxyNWU2QklIQnZLRmVKMzBKMFdCV2hqQWN3a00wOUZXTWhYbnRkcDI5ZTZudkdaR3RwcG5WbGpEeWQwcFF5VjJxQi1lNDFyOXJxMUxv?oc=5)
+### 9. [China insists on ‘reunification’ after Taiwan governing party’s poll gains - Al Jazeera](https://news.google.com/rss/articles/CBMiswFBVV95cUxQNGpaZkl5enl3ZUpWS2FpbVB2ZXVSVmIyYXduY3ZiUXhuTXVUUUV3SEJNUndreXByTUhMYkkwbnpNT05rS1BOVEJQbTNfdjZlNm1WajhnLU5VOVhBVHhMa1JzN0J5dzVOVVNCNDRTTHhHOE9VZTRfaDJFd1dZU1ZlTkw1OV85TG9sOVFrTVRaa1dvajRSekF1SmNnODJQNjZIUVJuYkhNQUVlQVJsdmVMdW85c9IBuAFBVV95cUxQdmlrWGczazR4UHZSaEkySllTTUs4c2tDN2xlbFBmODFlRFo1N0VUUHVWSktySVNjbXM3dVRiaDlsY1VYOHhyd1h3TGd2ZFNnclhoLU9EV2pxdFlYOVc1aDQ1MmE4RnRzVXJBa3UzNHd2YjhBa3VvWWNiODQ4OVZ0QnRlazdkNUIyT1ZMNkxhdmdUT0w4aU1VWGc0Wk5LNkhpalRad0o4SlpwdnE1cTVqOVQzQTg2cWVo?oc=5)
 
-- Source / 来源: The Telegraph. Published: `2026-11-28T07:00:00+00:00`.
-- Keywords / 关键词: bridge, telegraph, planning, entirely, ukraine, destroy, prized, putin, crimea, embarrassing
-- 中文关键词: 桥、电报、规划、完全、乌克兰、破坏、珍贵的、普京、克里米亚、令人尴尬的
+- Source / 来源: Al Jazeera. Published: `2026-11-29T04:19:26+00:00`.
+- Keywords / 关键词: taiwan, party, china, gains, reunification, governing, insists, jazeera, poll, elections
+- 中文关键词: 台湾、派对、中国、收益、统一、治理、坚持、半岛电视台、轮询、选举
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Ukraine planning to destroy Putin’s prized bridge entirely The Telegraph ‘Trucks on fire and drones overhead’: the Russians risking the long road to Crimea The Guardian Russia’s Grip On Crimea Much Weaker After Key Waterways Blocked Naval News Kerch Bridge Destruction: Politically Embarrassing, Logistically Contained Royal United Services Institute (RUSI) Zelenskyy Orders Crimean Bridge Destroyed Completely, The Telegraph Reports UNITED24 Media
-- RSS 中文摘要: 乌克兰计划完全摧毁普京珍贵的桥梁 《每日电讯报》“卡车着火，无人机在头顶上飞”：俄罗斯冒着通往克里米亚的漫长道路的风险 《卫报》 在主要水道被封锁后，俄罗斯对克里米亚的控制力大大减弱
+- RSS Excerpt / RSS 摘要: China insists on ‘reunification’ after Taiwan governing party’s poll gains Al Jazeera China responds to Taiwan local elections with new call for 'reunification' Reuters Taiwan’s ruling party gains ground in local elections The Economist Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty BBC ‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade The Guardian
+- RSS 中文摘要: 台湾执政党民意调查获胜后，中国坚持“统一” 半岛电视台 中国以新的“统一”呼声回应台湾地方选举 路透社 台湾执政党在地方选举中取得进展 《经济学人》 台湾反对派抵挡北京批评人士，保住台北市长 BBC“民主的胜利”：台湾执政党取得十年来最好成绩 《卫报》
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: bridge, telegraph, planning, entirely, and ukraine. The available excerpt says: Ukraine planning to destroy Putin’s prized bridge entirely The Telegraph ‘Trucks on fire and drones overhead’: the Russians risking the long road to Crimea The Guardian Russia’s Grip On Crimea Much Weaker After Key Waterways Blocked Naval News Kerch Bridge Destruction: Politically Embarrassing, Logistically Contained Royal United Services Institute (RUSI) Zelenskyy Orders Crimean Bridge Destroyed Completely, The Telegraph Reports UNITED24 Media Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：桥、电报、规划、完全、乌克兰。RSS 中文摘要显示：乌克兰计划完全摧毁普京珍贵的桥梁 《每日电讯报》“卡车着火，无人机在头顶上飞”：俄罗斯冒着通往克里米亚的漫长道路的风险 《卫报》 在主要水道被封锁后，俄罗斯对克里米亚的控制力大大减弱 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: taiwan, party, china, gains, and reunification. The available excerpt says: China insists on ‘reunification’ after Taiwan governing party’s poll gains Al Jazeera China responds to Taiwan local elections with new call for 'reunification' Reuters Taiwan’s ruling party gains ground in local elections The Economist Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty BBC ‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade The Guardian Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：台湾、派对、中国、收益、统一。RSS 中文摘要显示：台湾执政党民意调查获胜后，中国坚持“统一” 半岛电视台 中国以新的“统一”呼声回应台湾地方选举 路透社 台湾执政党在地方选举中取得进展 《经济学人》 台湾反对派抵挡北京批评人士，保住台北市长 BBC“民主的胜利”：台湾执政党取得十年来最好成绩 《卫报》 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 8. [Hundreds of thousands still without power after severe Thanksgiving weather - NBC News](https://news.google.com/rss/articles/CBMinAFBVV95cUxPbHZDcGNBblpnR2Zwdy1RRWhBTmhpOTAwRWhNdDJHS1BXNDBsSFVHQml1eHU5NEVrUUM4bVpJN2xBMFdUTXp0VFYtcU1PYTVHS0lBb2ZuOWw3OGZRaEdDSlN3d1o2bU56Q2NBaXlVSTFWaS13bnp4NnhFQ3hhNW4zVlBvRHNUc2VEX2haa1hnQl9xdm5aX1J4RDVhQUk?oc=5)
+### 10. [Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE1UWVBDekVCcklUYnRWM2Z0a2ZBV0EwUGNpOFRqUHFjUjA0ZzRfVU9LLWZYak54Um5NQ283NXFVa2Q1QlEycWZ3QzJOSHdPMDFMaFBPSEZHd0Fsd2M?oc=5)
 
-- Source / 来源: NBC News. Published: `2026-11-28T05:01:00+00:00`.
-- Keywords / 关键词: thanksgiving, power, weather, thousands, hundreds, without, severe, still, nbc, storm
-- 中文关键词: 感恩、电力、天气、数千、数百、没有、严重、仍然、全国广播公司、风暴
-- Category / 分类: Climate, environment, and safety / 气候、环境与安全
-- RSS Excerpt / RSS 摘要: Hundreds of thousands still without power after severe Thanksgiving weather NBC News Historic Thanksgiving storms leave lingering threats for millions into the weekend FOX Weather Powerful Thanksgiving storm brings flooding, power outages to Northeast, Midwest CBS News Jersey Shore towns, including Sea Isle City and Wildwood, restrict travel as powerful storm slams region 6abc Philadelphia Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast AP News
-- RSS 中文摘要: 恶劣的感恩节天气后，数十万人仍然断电 NBC 新闻 历史性的感恩节风暴给数百万人带来挥之不去的威胁 福克斯天气 强大的感恩节风暴给东北部、中西部带来洪水和停电 CBS 新闻 泽西海岸城镇，包括海岛城和怀尔德伍德，由于强大的风暴袭击了地区，限制了出行 6abc 费城 感恩节风暴袭击东海岸后，美国部分地区清理完毕，电力恢复
-- EN Summary: This story concerns environmental risk, infrastructure safety, or public emergency response.
-- 中文概要: 这条新闻关系到环境风险、基础设施安全或公共应急响应。
-- EN Detailed Reading: Key signals: thanksgiving, power, weather, thousands, and hundreds. The available excerpt says: Hundreds of thousands still without power after severe Thanksgiving weather NBC News Historic Thanksgiving storms leave lingering threats for millions into the weekend FOX Weather Powerful Thanksgiving storm brings flooding, power outages to Northeast, Midwest CBS News Jersey Shore towns, including Sea Isle City and Wildwood, restrict travel as powerful storm slams region 6abc Philadelphia Parts of the US clean up, power being restored after Thanksgiving storm soaks East Coast AP News Read together with the source and timing, the story appears important because The impact can extend beyond the immediate location through insurance costs, infrastructure checks, public safety rules, or energy policy.
-- 中文详细解读: 关键词信号：感恩、电力、天气、数千、数百。RSS 中文摘要显示：恶劣的感恩节天气后，数十万人仍然断电 NBC 新闻 历史性的感恩节风暴给数百万人带来挥之不去的威胁 福克斯天气 强大的感恩节风暴给东北部、中西部带来洪水和停电 CBS 新闻 泽西海岸城镇，包括海岛城和怀尔德伍德，由于强大的风暴袭击了地区，限制了出行 6abc 费城 感恩节风暴袭击东海岸后，美国部分地区清理完毕，电力恢复 结合来源与发布时间看，这条新闻值得关注，因为影响可能超出事发地本身，延伸到保险成本、基础设施检查、公共安全规则或能源政策。
-- EN What to watch: damage assessment; public safety advisories; policy or infrastructure reviews
-- 后续关注: 损害评估；公共安全提示；政策或基础设施复盘
-
-### 9. [Prosecutors ask for 25 years for Canadian man who sold products used by 93 people to kill themselves - AP News](https://news.google.com/rss/articles/CBMipwFBVV95cUxOZFlRemwwVjRCSWxINm9PY0lLdUZiZmFNNHloM0VrQTRSRE9qYjFBWmpRNkxBc01EeEtBMzFQYTRWdkxONFNQaXQ2X2F6aEtHZWxVVnl3VFpOSnBGMEt2T21jRVVjX25wd2RZM2hxWE1CbWNMbGZCMElFVnJQRWYyQThJRDdEMkUxUDQxcGRLdVdJUjBfN3NoMHJtSGJKMHY0SUozZ1JZSQ?oc=5)
-
-- Source / 来源: AP News. Published: `2026-11-28T08:08:00+00:00`.
-- Keywords / 关键词: years, prosecutors, canadian, themselves, products, people, sold, used, kill, ask
-- 中文关键词: 年、检察官、加拿大人、他们自己、产品、人们、卖、用过的、杀、问
-- Category / 分类: Public safety and society / 公共安全与社会
-- RSS Excerpt / RSS 摘要: Prosecutors ask for 25 years for Canadian man who sold products used by 93 people to kill themselves AP News 'Poison seller' Kenneth Law apologises in court to the families of his victims BBC Prosecutors seek 25-year sentence for former chef who supplied poison for 14 suicides: "No case even remotely similar" CBS News Suicide poison chef Kenneth Law faces 25 years in prison The Times Canadian chef Kenneth Law, whose suicide kits killed 93, faces 25 years in prison New York Post
-- RSS 中文摘要: 检察官要求对出售供 93 人自杀的产品的加拿大男子判处 25 年有期徒刑 美联社新闻 “毒药销售者”肯尼思·洛 (Kenneth Law) 在法庭上向受害者家属道歉 BBC 检察官要求对为 14 人自杀提供毒药的前厨师判处 25 年有期徒刑：“没有任何类似案例” CBS 新闻 自杀毒药厨师肯尼思·洛 (Kenneth Law) 面临 25 年监禁 《泰晤士报》 因自杀包杀死 93 人的加拿大厨师肯尼思·洛 (Kenneth Law) 面临 25 年监禁纽约邮报入狱25年
-- EN Summary: This story centers on harm to people, emergency response, or social disruption.
-- 中文概要: 这条新闻聚焦人员伤亡、应急处置或社会秩序冲击。
-- EN Detailed Reading: Key signals: years, prosecutors, canadian, themselves, and products. The available excerpt says: Prosecutors ask for 25 years for Canadian man who sold products used by 93 people to kill themselves AP News 'Poison seller' Kenneth Law apologises in court to the families of his victims BBC Prosecutors seek 25-year sentence for former chef who supplied poison for 14 suicides: "No case even remotely similar" CBS News Suicide poison chef Kenneth Law faces 25 years in prison The Times Canadian chef Kenneth Law, whose suicide kits killed 93, faces 25 years in prison New York Post Read together with the source and timing, the story appears important because The key question is whether authorities can identify causes, prevent recurrence, and support affected communities.
-- 中文详细解读: 关键词信号：年、检察官、加拿大人、他们自己、产品。RSS 中文摘要显示：检察官要求对出售供 93 人自杀的产品的加拿大男子判处 25 年有期徒刑 美联社新闻 “毒药销售者”肯尼思·洛 (Kenneth Law) 在法庭上向受害者家属道歉 BBC 检察官要求对为 14 人自杀提供毒药的前厨师判处 25 年有期徒刑：“没有任何类似案例” CBS 新闻 自杀毒药厨师肯尼思·洛 (Kenneth Law) 面临 25 年监禁 《泰晤士报》 因自杀包杀死 93 人的加拿大厨师肯尼思·洛 (Kenneth Law) 面临 25 年监禁纽约邮报入狱25年 结合来源与发布时间看，这条新闻值得关注，因为关键问题在于相关部门能否查明原因、防止复发，并支持受影响群体。
-- EN What to watch: official investigation; confirmed casualty numbers; prevention measures
-- 后续关注: 官方调查；确认伤亡数字；预防措施
-
-### 10. [Where high tides set records on both coasts this week - The Washington Post](https://news.google.com/rss/articles/CBMiowFBVV95cUxOMjM2T0xkSDhDenlaaTVRbG9IYVBXNFpCZ1NDUTUxVmREdF85MUJtbnVjZnpKOUt6djVsT0VhdEZ6eVpDY2lzSXRfTEt4TldqanVsYlR1b1EyaWIxZjJ4Z0tvMk9QSWdjZDVXTEQzbklXNFQ4S0lScnB5eUxEZ19PY3JJTUxrY0ZTQmpobnlHY3pwQ21jUGpEWUt6RW5XajRCRlFJ?oc=5)
-
-- Source / 来源: The Washington Post. Published: `2026-11-28T07:00:00+00:00`.
-- Keywords / 关键词: tides, washington, records, coasts, where, high, both, week, set, marin
-- 中文关键词: 潮汐、华盛顿、记录、海岸、在哪里、高的、两个都、星期、放、马林
-- Category / 分类: Global affairs / 全球事务
-- RSS Excerpt / RSS 摘要: Where high tides set records on both coasts this week The Washington Post Pacifica, Calif., Fears the Loss of Its Pier After a Section Collapsed Into the Sea The New York Times California's coastal communities rocked by historic waves KTVU Marin officials absorb lessons from tidal defense before next torrent Marin Independent Journal As king tides pummel California coast, leaders fear what's next ABC News - Breaking News, Latest News and Videos
-- RSS 中文摘要: 本周两岸涨潮均创历史新高 《华盛顿邮报》 加利福尼亚州帕西菲卡，部分码头塌入大海，担心其码头将被淹没 《纽约时报》 加州沿海社区受到历史性海浪的冲击 KTVU 马林官员在下一次洪流到来前吸取潮汐防御的教训 《马林独立报》 当大潮袭击加州海岸时，领导人担心接下来会发生什么 ABC 新闻 - 突发新闻、最新新闻和视频
-- EN Summary: This story is drawing attention because it may signal a broader public concern or changing global trend.
-- 中文概要: 这条新闻受到关注，可能说明某个公共议题或全球趋势正在变化。
-- EN Detailed Reading: Key signals: tides, washington, records, coasts, and where. The available excerpt says: Where high tides set records on both coasts this week The Washington Post Pacifica, Calif., Fears the Loss of Its Pier After a Section Collapsed Into the Sea The New York Times California's coastal communities rocked by historic waves KTVU Marin officials absorb lessons from tidal defense before next torrent Marin Independent Journal As king tides pummel California coast, leaders fear what's next ABC News - Breaking News, Latest News and Videos Read together with the source and timing, the story appears important because Its importance depends on whether it develops into policy action, market reaction, diplomatic response, or wider social debate.
-- 中文详细解读: 关键词信号：潮汐、华盛顿、记录、海岸、在哪里。RSS 中文摘要显示：本周两岸涨潮均创历史新高 《华盛顿邮报》 加利福尼亚州帕西菲卡，部分码头塌入大海，担心其码头将被淹没 《纽约时报》 加州沿海社区受到历史性海浪的冲击 KTVU 马林官员在下一次洪流到来前吸取潮汐防御的教训 《马林独立报》 当大潮袭击加州海岸时，领导人担心接下来会发生什么 ABC 新闻 - 突发新闻、最新新闻和视频 结合来源与发布时间看，这条新闻值得关注，因为它的重要性取决于后续是否演变为政策行动、市场反应、外交回应或更广泛的社会讨论。
-- EN What to watch: follow-up reporting; official statements; regional or market reaction
-- 后续关注: 后续报道；官方声明；地区或市场反应
+- Source / 来源: BBC. Published: `2026-11-29T02:17:31+00:00`.
+- Keywords / 关键词: taipei, opposition, mayoralty, taiwan's, beijing, critic, fends, hold, taiwan, elections
+- 中文关键词: 类型、反对、市长职位、台湾的、北京、评论家、抵御、抓住、台湾、选举
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty BBC China responds to Taiwan local elections with new call for 'reunification' Reuters Taiwan’s ruling party gains ground in local elections The Economist ‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade The Guardian Puma Shen Emerges as DPP Star Despite Defeat in Taipei Election Bloomberg.com
+- RSS 中文摘要: 台湾反对派击退北京批评人士，保住台北市长 BBC中国回应台湾地方选举，新呼吁“统一” 路透社 台湾执政党在地方选举中取得进展 《经济学人》“民主的胜利”：台湾执政党取得十年来最好成绩 《卫报》尽管在台北选举中失利，但沉普马仍成为民进党之星 Bloomberg.com
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: taipei, opposition, mayoralty, taiwan's, and beijing. The available excerpt says: Taiwan's opposition fends off Beijing critic to hold Taipei mayoralty BBC China responds to Taiwan local elections with new call for 'reunification' Reuters Taiwan’s ruling party gains ground in local elections The Economist ‘Victory for democracy’: Taiwan’s ruling party secures best result in a decade The Guardian Puma Shen Emerges as DPP Star Despite Defeat in Taipei Election Bloomberg.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：类型、反对、市长职位、台湾的、北京。RSS 中文摘要显示：台湾反对派击退北京批评人士，保住台北市长 BBC中国回应台湾地方选举，新呼吁“统一” 路透社 台湾执政党在地方选举中取得进展 《经济学人》“民主的胜利”：台湾执政党取得十年来最好成绩 《卫报》尽管在台北选举中失利，但沉普马仍成为民进党之星 Bloomberg.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
 
 
