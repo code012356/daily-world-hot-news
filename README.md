@@ -10,155 +10,155 @@ The workflow uses public RSS feeds, writes the latest result to `data/latest.jso
 
 ## Latest Top 10 / 最新前十热点
 
-Generated at `2026-12-12T19:11:53+00:00` UTC.
+Generated at `2026-12-13T18:45:26+00:00` UTC.
 
-### 1. [Blasts at Serbian explosives plant kill 11, injure more than 1,700 - Reuters](https://news.google.com/rss/articles/CBMinAFBVV95cUxQZ3lDZ3EybG4zT2g0NEFVWmlqdkQ0YjVfY0swOGxyQ3Y5ZTVaZndwbXdHQy1aQ1VURlNZOFVPdnVJblJsQTBpczlIY2dPVGpwUktwc05UcFB1NXJLRkItWnozbVNpc2FudGRWaUZKYWlza2I4X0ptdV9EZHZfUEswbVpxa2Zkblg1RWUtYWlTTktYdnlRWGotd2VzZks?oc=5)
+### 1. [The deadly blast in Serbia follows fires and other incidents at European defense sites - AP News](https://news.google.com/rss/articles/CBMipAFBVV95cUxPOHRyTDRlTndmQnFDVFBvY1ZwaHdXNVpjdmZkQ2N2VXBoV19VUFFrMjJWVkxOWldBTEVtb21xQ19JMV8yb0Z1cVhIZWdzQXlfZFN1cUl2UUZwQzhmTHZTXzJHODNKcDBoc1ZubEdEOWdkRGN6RXdRRVlJYkp4VXlVRzVPU0FtaENLT21HckQzalpOYk1OTXlQSVRPUzNqak5uZ1VqVw?oc=5)
 
-- Source / 来源: Reuters. Published: `2026-12-12T18:08:11+00:00`.
-- Keywords / 关键词: explosives, serbian, blasts, injure, plant, kill, factory, injured, killed, serbia
-- 中文关键词: 炸药、塞尔维亚、爆炸、损伤、设施、杀、工厂、受伤、死亡
-- Category / 分类: Public safety and society / 公共安全与社会
-- RSS Excerpt / RSS 摘要: Blasts at Serbian explosives plant kill 11, injure more than 1,700 Reuters Live updates: 11 killed and more than 1,700 injured after blasts rip through Serbian explosives factory CNN Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC At least 11 killed, more than 1,700 injured after huge blast at explosives factory in Serbia, officials say CBS News Key facts about Serbia's Baric explosives complex Reuters
-- RSS 中文摘要: 塞尔维亚炸药工厂爆炸造成 11 人死亡、1,700 多人受伤 路透社 实时更新：塞尔维亚炸药工厂发生爆炸，造成 11 人死亡、1,700 多人受伤 CNN 塞尔维亚炸药工厂爆炸造成 11 人死亡、1,700 多人受伤 BBC 官员称，塞尔维亚炸药工厂发生巨大爆炸，造成至少 11 人死亡、1,700 多人受伤塞尔维亚巴里克爆炸物综合体 路透
-- EN Summary: This story centers on harm to people, emergency response, or social disruption.
-- 中文概要: 这条新闻聚焦人员伤亡、应急处置或社会秩序冲击。
-- EN Detailed Reading: Key signals: explosives, serbian, blasts, injure, and plant. The available excerpt says: Blasts at Serbian explosives plant kill 11, injure more than 1,700 Reuters Live updates: 11 killed and more than 1,700 injured after blasts rip through Serbian explosives factory CNN Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC At least 11 killed, more than 1,700 injured after huge blast at explosives factory in Serbia, officials say CBS News Key facts about Serbia's Baric explosives complex Reuters Read together with the source and timing, the story appears important because The key question is whether authorities can identify causes, prevent recurrence, and support affected communities.
-- 中文详细解读: 关键词信号：炸药、塞尔维亚、爆炸、损伤、设施。RSS 中文摘要显示：塞尔维亚炸药工厂爆炸造成 11 人死亡、1,700 多人受伤 路透社 实时更新：塞尔维亚炸药工厂发生爆炸，造成 11 人死亡、1,700 多人受伤 CNN 塞尔维亚炸药工厂爆炸造成 11 人死亡、1,700 多人受伤 BBC 官员称，塞尔维亚炸药工厂发生巨大爆炸，造成至少 11 人死亡、1,700 多人受伤塞尔维亚巴里克爆炸物综合体 路透 结合来源与发布时间看，这条新闻值得关注，因为关键问题在于相关部门能否查明原因、防止复发，并支持受影响群体。
-- EN What to watch: official investigation; confirmed casualty numbers; prevention measures
-- 后续关注: 官方调查；确认伤亡数字；预防措施
-
-### 2. [Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion - The New York Times](https://news.google.com/rss/articles/CBMijAFBVV95cUxPWWFhVGpQSXBUZEhpUGF6TUFfQUhJUGZOaHVYQ2FTR1BiWEFzT1kzckQ5Z3c1VWIta191eDlfMXF6Mnd0bWFxbmc4bUJ5a2RIeVZjYkxkUkJuTzJrbDN5OUxIMFRYMkNqUnNBNTJ2a0dsZU9YSGp4OXJOTUEzTlBWemo5SHRhdkxNNGJyMw?oc=5)
-
-- Source / 来源: The New York Times. Published: `2026-12-12T14:39:33+00:00`.
-- Keywords / 关键词: serbian, authorities, explosives, explosion, sabotage, possible, ruling, cause, out, factory
-- 中文关键词: 塞尔维亚、当局、炸药、爆炸、破坏、可能的、裁决、原因、出去、工厂
-- Category / 分类: Public safety and society / 公共安全与社会
-- RSS Excerpt / RSS 摘要: Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion The New York Times Live updates: 11 killed and more than 1,700 injured after blasts rip through Serbian explosives factory CNN Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC At least 11 killed, more than 1,700 injured after huge blast at explosives factory in Serbia, officials say CBS News Key facts about Serbia's Baric explosives complex Reuters
-- RSS 中文摘要: 塞尔维亚当局不排除破坏可能是爆炸的原因 《纽约时报》实时更新：塞尔维亚炸药工厂发生爆炸，造成 11 人死亡、1,700 多人受伤 CNN 塞尔维亚炸药工厂爆炸造成 11 人死亡、1,700 多人受伤 BBC 官员称，塞尔维亚炸药工厂发生巨大爆炸，造成至少 11 人死亡、1,700 多人受伤巴里克炸药综合体 路透社
-- EN Summary: This story centers on harm to people, emergency response, or social disruption.
-- 中文概要: 这条新闻聚焦人员伤亡、应急处置或社会秩序冲击。
-- EN Detailed Reading: Key signals: serbian, authorities, explosives, explosion, and sabotage. The available excerpt says: Serbian Authorities Are Not Ruling Out Sabotage as Possible Cause of Explosion The New York Times Live updates: 11 killed and more than 1,700 injured after blasts rip through Serbian explosives factory CNN Blast at Serbia explosives factory kills 11 and injures more than 1,700 BBC At least 11 killed, more than 1,700 injured after huge blast at explosives factory in Serbia, officials say CBS News Key facts about Serbia's Baric explosives complex Reuters Read together with the source and timing, the story appears important because The key question is whether authorities can identify causes, prevent recurrence, and support affected communities.
-- 中文详细解读: 关键词信号：塞尔维亚、当局、炸药、爆炸、破坏。RSS 中文摘要显示：塞尔维亚当局不排除破坏可能是爆炸的原因 《纽约时报》实时更新：塞尔维亚炸药工厂发生爆炸，造成 11 人死亡、1,700 多人受伤 CNN 塞尔维亚炸药工厂爆炸造成 11 人死亡、1,700 多人受伤 BBC 官员称，塞尔维亚炸药工厂发生巨大爆炸，造成至少 11 人死亡、1,700 多人受伤巴里克炸药综合体 路透社 结合来源与发布时间看，这条新闻值得关注，因为关键问题在于相关部门能否查明原因、防止复发，并支持受影响群体。
-- EN What to watch: official investigation; confirmed casualty numbers; prevention measures
-- 后续关注: 官方调查；确认伤亡数字；预防措施
-
-### 3. [Here’s why 14 senators voted ‘no’ on the House-backed government funding bill - The Hill](https://news.google.com/rss/articles/CBMigwFBVV95cUxQc3YwTllCOXZPSjVtaU9NSWtuakRraGRjdmtpT0lhV0VwM3BJeHBDa25Ncm43TVZJUXo0azRhbEwzSlQ5a3NDOGVnR0NJc3VHU055VjhNUVgzM3p2dEpCckg1Y1gwcGVnUjhybTZrTUdpUWRrUGVCWVhqRTJYNFFFRWZEc9IBiAFBVV95cUxNNkNQV081cU0zRmVaN0h4ckFDLWMwYzlkbFdFVVNwempQbm9kS0VacVZxMDVmZGtZbENuYTB5OW1xTVp4bElHcjJfbEROLUxjRk50dzliOURnSE1kV1VFd1NWN2RZb2JkbVVuZjRtM3ItT1dnRnQ4SXlBYl84VnZqVzc2Z25MckJs?oc=5)
-
-- Source / 来源: The Hill. Published: `2026-12-12T13:21:00+00:00`.
-- Keywords / 关键词: government, bill, funding, house-backed, senators, voted, here, hill, shutdown, republicans
-- 中文关键词: 政府、账单、资金、有房子支持的、参议员、投票了、这里、爬坡道、关闭、共和党人
+- Source / 来源: AP News. Published: `2026-12-13T18:22:00+00:00`.
+- Keywords / 关键词: serbia, deadly, blast, incidents, european, follows, defense, fires, other, sites
+- 中文关键词: 塞尔维亚、致命、爆炸、事件、欧洲的、如下、防御、火灾、其他、站点
 - Category / 分类: Politics and governance / 政治与治理
-- RSS Excerpt / RSS 摘要: Here’s why 14 senators voted ‘no’ on the House-backed government funding bill The Hill Government Shutdown Is Averted as Senate Votes to Pass Spending Bill The New York Times Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March AP News A budget brawl exposed deep divides among Republicans The Economist Congress approves 3-month funding patch, ending shutdown threat Politico
-- RSS 中文摘要: 这就是为什么 14 名参议员对众议院支持的政府拨款法案投了反对票。参议院投票通过支出法案，避免了希尔政府关门。《纽约时报》特朗普签署了保持政府开放并避免关门的法案。下一个截止日期是三月 美联社新闻 预算之争暴露了共和党之间的深刻分歧 经济学人国会批准了为期 3 个月的资金补丁，结束了政府关门威胁 Politico
+- RSS Excerpt / RSS 摘要: The deadly blast in Serbia follows fires and other incidents at European defense sites AP News Serbia explosion: Factory blast site 'gradually' stabilising but cause not confirmed, says interim president BBC Serbian Factory Blasts Fit a Pattern of Mayhem The New York Times What to know as Serbia investigates deadly blasts that destroyed an explosives factory CNN Serbia tightens security as death toll from blasts rises to 14 Reuters
+- RSS 中文摘要: 欧洲国防基地发生火灾和其他事件后，塞尔维亚发生致命爆炸 美联社新闻 塞尔维亚爆炸：临时总统表示，工厂爆炸现场“逐渐”稳定，但原因尚未确定 BBC 塞尔维亚工厂爆炸符合混乱模式 《纽约时报》 塞尔维亚调查摧毁一家炸药工厂的致命爆炸 CNN 塞尔维亚加强安全，爆炸死亡人数上升至 14 人 路透社
 - EN Summary: This story points to a shift in political power, public mandate, or policy direction.
 - 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
-- EN Detailed Reading: Key signals: government, bill, funding, house-backed, and senators. The available excerpt says: Here’s why 14 senators voted ‘no’ on the House-backed government funding bill The Hill Government Shutdown Is Averted as Senate Votes to Pass Spending Bill The New York Times Trump signs bill that keeps the government open and averts shutdown. The next deadline is in March AP News A budget brawl exposed deep divides among Republicans The Economist Congress approves 3-month funding patch, ending shutdown threat Politico Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
-- 中文详细解读: 关键词信号：政府、账单、资金、有房子支持的、参议员。RSS 中文摘要显示：这就是为什么 14 名参议员对众议院支持的政府拨款法案投了反对票。参议院投票通过支出法案，避免了希尔政府关门。《纽约时报》特朗普签署了保持政府开放并避免关门的法案。下一个截止日期是三月 美联社新闻 预算之争暴露了共和党之间的深刻分歧 经济学人国会批准了为期 3 个月的资金补丁，结束了政府关门威胁 Politico 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN Detailed Reading: Key signals: serbia, deadly, blast, incidents, and european. The available excerpt says: The deadly blast in Serbia follows fires and other incidents at European defense sites AP News Serbia explosion: Factory blast site 'gradually' stabilising but cause not confirmed, says interim president BBC Serbian Factory Blasts Fit a Pattern of Mayhem The New York Times What to know as Serbia investigates deadly blasts that destroyed an explosives factory CNN Serbia tightens security as death toll from blasts rises to 14 Reuters Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：塞尔维亚、致命、爆炸、事件、欧洲的。RSS 中文摘要显示：欧洲国防基地发生火灾和其他事件后，塞尔维亚发生致命爆炸 美联社新闻 塞尔维亚爆炸：临时总统表示，工厂爆炸现场“逐渐”稳定，但原因尚未确定 BBC 塞尔维亚工厂爆炸符合混乱模式 《纽约时报》 塞尔维亚调查摧毁一家炸药工厂的致命爆炸 CNN 塞尔维亚加强安全，爆炸死亡人数上升至 14 人 路透社 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
 - EN What to watch: polling or vote margins; party reactions; policy promises after the result
 - 后续关注: 民调或票差；党派反应；结果后的政策承诺
 
-### 4. [Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new cabinet - Euronews.com](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQZVdaWHJia3EtejhRZm00RndhdzVjZzEwQW1mTXV5c08yODNvaU1Ud0s1TlZ4ZWdOUVlMWkxySlFiWXJWc1hXWlM0MnlrM3Nod1p0ckJac3RqRW9XVWwxN1VRX25tNHluX05iZjJweTZDYzJ5Ym56TEY3MFVQWE5tSkhaaTlSSVZiLVpYYTVYWG1xQ1dDUlAyYWptMF9ieHlJQjRVZjdWaGV4QQ?oc=5)
+### 2. [To influence diplomacy in the Trump era, nothing beats a trip to Florida - The Washington Post](https://news.google.com/rss/articles/CBMinAFBVV95cUxOSnMtUmd5b3NmUklOX0dQWnNyZjZQYXV2bGpIaHpFczJRNlI0aGJHbUZmTmV3Xy1FSU8xNFpYQ2Y1TWVlS2UwaVdYU0Yzd05IU2hNMEFZV2lVdHpKXzV4Y00yS3JlNjRRbU5nZU05Tk53ZmNCb0FSbjctbElaaWVxZUlDZnVYU2h3b1dzR3FwaGgtT1ZGbjM1bkJCWEc?oc=5)
 
-- Source / 来源: Euronews.com. Published: `2026-12-12T07:02:36+00:00`.
-- Keywords / 关键词: israel, cabinet, moroccan, tunisian, heritage, euronews, libyan, jewish, com, netanyahu
-- 中文关键词: 以色列、内阁、摩洛哥的、突尼斯语、遗产、欧洲新闻报、利比亚、犹太人的、com、内塔尼亚胡
+- Source / 来源: The Washington Post. Published: `2026-12-13T16:36:03+00:00`.
+- Keywords / 关键词: trump, florida, washington, influence, diplomacy, nothing, beats, trip, era, g20
+- 中文关键词: 特朗普、佛罗里达、华盛顿、影响、外交、没有什么、节拍、旅行、时代、二十国集团
+- Category / 分类: Politics and governance / 政治与治理
+- RSS Excerpt / RSS 摘要: To influence diplomacy in the Trump era, nothing beats a trip to Florida The Washington Post Trump prepares to play G20 host as multiple shadows loom over the summit CNN This Week In South Florida: Miami-Dade Sheriff Rosie Cordero-Stutz WPLG Local 10 His power waning, Trump summons world leaders to his golf resort for G20 USA Today Trump, defying corruption concerns, to host G20 at his private club The Seattle Times
+- RSS 中文摘要: 要想影响特朗普时代的外交，没有什么比佛罗里达之行更好的了 《华盛顿邮报》 特朗普准备主办 G20 峰会，多重阴影笼罩着峰会 CNN 本周在南佛罗里达：迈阿密戴德县警长 Rosie Cordero-Stutz WPLG 当地 10 他的权力衰落，特朗普召集世界领导人到他的高尔夫度假胜地参加 G20 《今日美国》 特朗普不顾腐败问题，在他的私人俱乐部主办 G20 《西雅图时报》
+- EN Summary: This story points to a shift in political power, public mandate, or policy direction.
+- 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
+- EN Detailed Reading: Key signals: trump, florida, washington, influence, and diplomacy. The available excerpt says: To influence diplomacy in the Trump era, nothing beats a trip to Florida The Washington Post Trump prepares to play G20 host as multiple shadows loom over the summit CNN This Week In South Florida: Miami-Dade Sheriff Rosie Cordero-Stutz WPLG Local 10 His power waning, Trump summons world leaders to his golf resort for G20 USA Today Trump, defying corruption concerns, to host G20 at his private club The Seattle Times Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：特朗普、佛罗里达、华盛顿、影响、外交。RSS 中文摘要显示：要想影响特朗普时代的外交，没有什么比佛罗里达之行更好的了 《华盛顿邮报》 特朗普准备主办 G20 峰会，多重阴影笼罩着峰会 CNN 本周在南佛罗里达：迈阿密戴德县警长 Rosie Cordero-Stutz WPLG 当地 10 他的权力衰落，特朗普召集世界领导人到他的高尔夫度假胜地参加 G20 《今日美国》 特朗普不顾腐败问题，在他的私人俱乐部主办 G20 《西雅图时报》 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN What to watch: polling or vote margins; party reactions; policy promises after the result
+- 后续关注: 民调或票差；党派反应；结果后的政策承诺
+
+### 3. [Stephen Miller confronts West Wing staff exodus after midterms - The Washington Post](https://news.google.com/rss/articles/CBMitAFBVV95cUxNUnVrTFgtbDBLOGxXdXk5UVozdHkxWGhPZXVTZEYxOEpLR2k2NGtzN1ZQem9QZFpmdlMwdXg4WXQ3WHlGTWNXSU5IN2NIS1YtTFJLdFpOOFRwU01KVlcyVHR1ZVpXODRxc0lnTVBSU2dkUDhPR2kyOERxaEl4R0V1V3pqemJ0TE1zNmxDTkpBMVdIcllvb1hmMWI3Ul9pX0ZaZ3dKc09MbmRJQTVvRlNXdS1XNUk?oc=5)
+
+- Source / 来源: The Washington Post. Published: `2026-12-13T16:32:03+00:00`.
+- Keywords / 关键词: miller, exodus, stephen, staff, washington, confronts, midterms, west, wing, trump
+- 中文关键词: 磨坊主、出走、斯蒂芬、职员、华盛顿、面对、期中考试、西方、翼、特朗普
+- Category / 分类: Politics and governance / 政治与治理
+- RSS Excerpt / RSS 摘要: Stephen Miller confronts West Wing staff exodus after midterms The Washington Post Katie Miller Freaks Out Trump Aides With Late-Night Calls Yahoo News Singapore White House Exodus After Midterm Election Defeat? At Least 8 Senior Officials Resign news.sbs.co.kr Chaotic White House 'exodus' over fears Miller wants to 'monopolize' Trump Alternet New Theory Blames Stephen Miller for Trump Staff Exodus The Daily Beast
+- RSS 中文摘要: 斯蒂芬·米勒 (Stephen Miller) 面对中期选举后西翼员工外流的问题 《华盛顿邮报》 凯蒂·米勒 (Katie Miller) 深夜打电话给特朗普助手，雅虎新闻 新加坡 中期选举失败后白宫人员外流？至少8名高级官员辞职 news.sbs.co.kr 白宫因担心米勒想要“垄断”特朗普而混乱“外流” 新理论指责史蒂芬·米勒导致特朗普员工外流 The Daily Beast
+- EN Summary: This story points to a shift in political power, public mandate, or policy direction.
+- 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
+- EN Detailed Reading: Key signals: miller, exodus, stephen, staff, and washington. The available excerpt says: Stephen Miller confronts West Wing staff exodus after midterms The Washington Post Katie Miller Freaks Out Trump Aides With Late-Night Calls Yahoo News Singapore White House Exodus After Midterm Election Defeat? At Least 8 Senior Officials Resign news.sbs.co.kr Chaotic White House 'exodus' over fears Miller wants to 'monopolize' Trump Alternet New Theory Blames Stephen Miller for Trump Staff Exodus The Daily Beast Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：磨坊主、出走、斯蒂芬、职员、华盛顿。RSS 中文摘要显示：斯蒂芬·米勒 (Stephen Miller) 面对中期选举后西翼员工外流的问题 《华盛顿邮报》 凯蒂·米勒 (Katie Miller) 深夜打电话给特朗普助手，雅虎新闻 新加坡 中期选举失败后白宫人员外流？至少8名高级官员辞职 news.sbs.co.kr 白宫因担心米勒想要“垄断”特朗普而混乱“外流” 新理论指责史蒂芬·米勒导致特朗普员工外流 The Daily Beast 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN What to watch: polling or vote margins; party reactions; policy promises after the result
+- 后续关注: 民调或票差；党派反应；结果后的政策承诺
+
+### 4. [Netanyahu says 'We've only just begun' after protest ends in violence - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSjFWWVFXYlJ5R0E5U3ZuSHA3d01VUVdSQWtkR040cUxmMjg2MW5KUG9CdUZWNnB5bWUyTEFSa3U0YjBFOFMwUHRoS1pmbzNpbXQxQWNCMnRfN0txeEtLbzR5UWs0RDZtVkg5cFlGZUlCbVhGQ3FfNjNNcmlZYlN5SzNKNF91T0lsd29rQnlleUpBOUJISzVKS2dXUWRLdkNUQXJoVWpfamw2OGl0UGZsQ21nUTZTOEhl?oc=5)
+
+- Source / 来源: Reuters. Published: `2026-12-13T14:24:07+00:00`.
+- Keywords / 关键词: netanyahu, violence, protest, begun, we've, only, just, ends, eisenkot, israel
+- 中文关键词: 内塔尼亚胡、暴力、反对、开始、我们已经、仅有的、只是、结束、睾丸、以色列
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new cabinet Euronews.com Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand. The New York Times Netanyahu said to tell Eisenkot during handover that he is ‘not going anywhere’ The Times of Israel Trump on Netanyahu's departure: "It was time" Axios How Israel’s new PM plans to navigate an ideologically divided Cabinet NBC News
-- RSS 中文摘要: 以色列新内阁中拥有摩洛哥、突尼斯和利比亚犹太血统 Euronews.com 内塔尼亚胡誓言对抗以色列新政府。这可能是他的最后一站。 《纽约时报》 内塔尼亚胡表示将在移交期间告诉艾森科特，他“不会去任何地方” 《以色列时报》 特朗普在内塔尼亚胡离职时表示：“是时候了” Axios 以色列新总理计划如何驾驭意识形态分裂的内阁 NBC 新闻
+- RSS Excerpt / RSS 摘要: Netanyahu says 'We've only just begun' after protest ends in violence Reuters Netanyahu vows to fight government ‘without violence,’ a day after right-wing riot The Times of Israel Eisenkot Gets to Work in Israel Even as Protests Erupt The New York Times Benjamin Netanyahu endorses violent, racist Israeli anti-government protest The Guardian Israelis hail ‘miracle’ at Hostages Square rally after Eisenkot unseats Netanyahu CNN
+- RSS 中文摘要: 内塔尼亚胡表示，抗议以暴力结束后“我们才刚刚开始” 路透社 内塔尼亚胡誓言在右翼骚乱一天后以“非暴力”方式对抗政府 《以色列时报》 即使抗议爆发，艾森科特也在以色列工作 《纽约时报》 本杰明·内塔尼亚胡支持暴力、种族主义的以色列反政府抗议 《卫报》 以色列人在艾森科特下台后，在人质广场集会上欢呼“奇迹”内塔尼亚胡 CNN
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: israel, cabinet, moroccan, tunisian, and heritage. The available excerpt says: Moroccan, Tunisian and Libyan Jewish heritage in Israel’s new cabinet Euronews.com Netanyahu Vows to Fight Israel’s New Government. It Might Be His Last Stand. The New York Times Netanyahu said to tell Eisenkot during handover that he is ‘not going anywhere’ The Times of Israel Trump on Netanyahu's departure: "It was time" Axios How Israel’s new PM plans to navigate an ideologically divided Cabinet NBC News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：以色列、内阁、摩洛哥的、突尼斯语、遗产。RSS 中文摘要显示：以色列新内阁中拥有摩洛哥、突尼斯和利比亚犹太血统 Euronews.com 内塔尼亚胡誓言对抗以色列新政府。这可能是他的最后一站。 《纽约时报》 内塔尼亚胡表示将在移交期间告诉艾森科特，他“不会去任何地方” 《以色列时报》 特朗普在内塔尼亚胡离职时表示：“是时候了” Axios 以色列新总理计划如何驾驭意识形态分裂的内阁 NBC 新闻 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: netanyahu, violence, protest, begun, and we've. The available excerpt says: Netanyahu says 'We've only just begun' after protest ends in violence Reuters Netanyahu vows to fight government ‘without violence,’ a day after right-wing riot The Times of Israel Eisenkot Gets to Work in Israel Even as Protests Erupt The New York Times Benjamin Netanyahu endorses violent, racist Israeli anti-government protest The Guardian Israelis hail ‘miracle’ at Hostages Square rally after Eisenkot unseats Netanyahu CNN Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：内塔尼亚胡、暴力、反对、开始、我们已经。RSS 中文摘要显示：内塔尼亚胡表示，抗议以暴力结束后“我们才刚刚开始” 路透社 内塔尼亚胡誓言在右翼骚乱一天后以“非暴力”方式对抗政府 《以色列时报》 即使抗议爆发，艾森科特也在以色列工作 《纽约时报》 本杰明·内塔尼亚胡支持暴力、种族主义的以色列反政府抗议 《卫报》 以色列人在艾森科特下台后，在人质广场集会上欢呼“奇迹”内塔尼亚胡 CNN 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 5. [Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza - AP News](https://news.google.com/rss/articles/CBMiswFBVV95cUxObktnRkZ1RllheTVUdE1hVl9Ec0xDb2VzVkNESm1wQkhZYnFPX1J6d01SZEV1RFd6dmd3S0dIOTBxeDBwa3BHVjhPRnpFM0RxVlZwZWhzVmVMZ0x5bkFtRDlGaFI3RHFHd3UzVjNjR3I4SHNlWnliMC1tOS1MY20wakZwX1RKd2V5RHpXSVRRczZFSXUwc0lqMFBsTXI5bzlGNkgzdzNlTWJlWnFMUkV6dE1PYw?oc=5)
+### 5. [How X amplified Milwaukee mosque shooter’s video, manifesto - Al Jazeera](https://news.google.com/rss/articles/CBMioAFBVV95cUxOenoxZXlJanl3a3o0Q2doalJGNmFUNVJGQlhWbzgyUUZFWWFzdFpWYm45YXlkNDBUaDNiV3JBZUlxdDVhMzd3YTZKX0gyY3A3SERYenJQNEw2VVY1TzF6S0NRMWZkNU9Oai1EVG5KRExqdVVsdmh4Z1h5S3g0V0d1RnR4aDRiUGxkSUV4SmtZcHdyREVzOUZZemZubEp1VEM10gGmAUFVX3lxTE8wZXNKRWdVa3dOSFJaNC1yenFrUXYzVldyUWIxN01fbV9LLXVLZjMzWDQ5VzlXVS1BVHBabU1VUk1TWFFXd1ZIanoyWEJ0bHFob21JeGhZUFl2Ni04OHZGNV9GUi13cFNTcF8takFQNUxaM2lncFIxcUZsaXBDdlIxYjd0UjNFcVZOaDJWVFVvS0J4V1FmNnYzV2p5Mm15b1Y3cTA4M2c?oc=5)
 
-- Source / 来源: AP News. Published: `2026-12-12T14:37:00+00:00`.
-- Keywords / 关键词: delivered, condition, critical, israeli, parents, strike, alive, kills, baby, gaza
-- 中文关键词: 发表、状况、批判的、以色列、父母、袭击、活、造成死亡、婴儿、加沙
-- Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza AP News See more headlines & perspectives on Google News
-- RSS 中文摘要: 以色列袭击导致加沙父母丧生，婴儿生还，但情况危急 美联社新闻 在 Google 新闻上查看更多头条新闻和观点
-- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
-- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: delivered, condition, critical, israeli, and parents. The available excerpt says: Baby delivered alive but in critical condition after Israeli strike kills his parents in Gaza AP News See more headlines & perspectives on Google News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：发表、状况、批判的、以色列、父母。RSS 中文摘要显示：以色列袭击导致加沙父母丧生，婴儿生还，但情况危急 美联社新闻 在 Google 新闻上查看更多头条新闻和观点 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
-- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
-- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
-
-### 6. [Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center - CNN](https://news.google.com/rss/articles/CBMigwFBVV95cUxOaUhVNmRxSmcxZjVXNjlDTmMxQjZ4dUhvTDBfV2RaVkZyZW5tWlh1aDZha1N0RXVkRHRLZHFYanJnU3RBWHl1Q1VQVU5jazRvOFh1RDBCRGVtcHZhOUZuWnVTclA2eTVxQ0NxU0RuNE9JXzJ3V19udktnSWRGODZtdjBuVQ?oc=5)
-
-- Source / 来源: CNN. Published: `2026-12-12T14:20:00+00:00`.
-- Keywords / 关键词: milwaukee, targeted, attack, shooter, another, wounds, kills, islamic, person, center
-- 中文关键词: 密尔沃基、有针对性的、袭击、射手、其他、伤口、造成死亡、伊斯兰的、人、中心
-- Category / 分类: Public safety and society / 公共安全与社会
-- RSS Excerpt / RSS 摘要: Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center CNN LATEST UPDATES: Victim identified as AP sources say shooter planned targeted Milwaukee mosque attack WISN Fears Loom Among American Muslims After Mosque Shooting in Milwaukee The New York Times 19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say AP News 'Hero' Chicago area man serving as security guard killed in Milwaukee mosque shooting Chicago Sun-Times
-- RSS 中文摘要: 密尔沃基伊斯兰中心枪击案造成 1 人死亡、另一人受伤 CNN 最新动态：据美联社消息来源称，枪手计划对密尔沃基清真寺进行有针对性的袭击美联社称，芝加哥地区一名担任保安的“英雄”男子在密尔沃基清真寺枪击事件中丧生 芝加哥太阳时报
-- EN Summary: This story centers on harm to people, emergency response, or social disruption.
-- 中文概要: 这条新闻聚焦人员伤亡、应急处置或社会秩序冲击。
-- EN Detailed Reading: Key signals: milwaukee, targeted, attack, shooter, and another. The available excerpt says: Shooter kills 1 person and wounds another in “targeted attack” at Milwaukee Islamic center CNN LATEST UPDATES: Victim identified as AP sources say shooter planned targeted Milwaukee mosque attack WISN Fears Loom Among American Muslims After Mosque Shooting in Milwaukee The New York Times 19-year-old man kills 1 and wounds another in a ‘targeted attack’ at a Milwaukee mosque, police say AP News 'Hero' Chicago area man serving as security guard killed in Milwaukee mosque shooting Chicago Sun-Times Read together with the source and timing, the story appears important because The key question is whether authorities can identify causes, prevent recurrence, and support affected communities.
-- 中文详细解读: 关键词信号：密尔沃基、有针对性的、袭击、射手、其他。RSS 中文摘要显示：密尔沃基伊斯兰中心枪击案造成 1 人死亡、另一人受伤 CNN 最新动态：据美联社消息来源称，枪手计划对密尔沃基清真寺进行有针对性的袭击美联社称，芝加哥地区一名担任保安的“英雄”男子在密尔沃基清真寺枪击事件中丧生 芝加哥太阳时报 结合来源与发布时间看，这条新闻值得关注，因为关键问题在于相关部门能否查明原因、防止复发，并支持受影响群体。
-- EN What to watch: official investigation; confirmed casualty numbers; prevention measures
-- 后续关注: 官方调查；确认伤亡数字；预防措施
-
-### 7. ['Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 - Reuters](https://news.google.com/rss/articles/CBMixAFBVV95cUxQMHRKLTJUemx6T3hoZEVQdzhXZDN6Vl9HNURmV0R5UHpWc0lRTjllcHl1RTlSRGxDNHpGeXhsd2NOaWFNWU1SSG9HMWRodHRWakIzbE5jcHZPZGVnb2lsMW5UanlxeC1ZSlAtZWVOenN4OHgtdHB3Vlp6d1FSWTFyOTFvNWp6azFPSVZGSWpiWXFnY0RHSnhYXzNrYWZudE8wVUV4Z1BIODM1b0tZRHl4ZjdteGFkeGVfRVd2QTZkNHRaTVZt?oc=5)
-
-- Source / 来源: Reuters. Published: `2026-12-12T15:18:24+00:00`.
-- Keywords / 关键词: russian, strike, bus, ukrainian, recounts, teacher, ukraine, horror, film, like
-- 中文关键词: 俄罗斯、袭击、公共汽车、乌克兰、叙述、老师、恐怖、电影、喜欢
-- Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: 'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 Reuters Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine BBC Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing The Guardian Today's top news: Ukraine, Yemen, Haiti OCHA Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia The Kyiv Independent
-- RSS 中文摘要: “就像一部恐怖电影”：乌克兰教师讲述俄罗斯对公共汽车的袭击，死亡人数已达 27 人 路透社 泽连斯基谴责俄罗斯对公共汽车的“疯狂”袭击，袭击导致乌克兰 29 人死亡 BBC 俄罗斯对乌克兰公共汽车的袭击造成 20 人死亡，高级将军在基辅汽车爆炸事件中丧生 《卫报》扎波罗热 基辅独立报
-- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
-- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: russian, strike, bus, ukrainian, and recounts. The available excerpt says: 'Like a horror film': Ukrainian teacher recounts Russian strike on bus, as toll hits 27 Reuters Zelensky condemns 'insane' Russian strike on bus as attacks kill 29 in Ukraine BBC Russian strike on Ukraine bus kills 20 as senior general dies in Kyiv car bombing The Guardian Today's top news: Ukraine, Yemen, Haiti OCHA Azovstal defenders' families suspend promoting rallies across Ukraine after Russian attack in Zaporizhzhia The Kyiv Independent Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：俄罗斯、袭击、公共汽车、乌克兰、叙述。RSS 中文摘要显示：“就像一部恐怖电影”：乌克兰教师讲述俄罗斯对公共汽车的袭击，死亡人数已达 27 人 路透社 泽连斯基谴责俄罗斯对公共汽车的“疯狂”袭击，袭击导致乌克兰 29 人死亡 BBC 俄罗斯对乌克兰公共汽车的袭击造成 20 人死亡，高级将军在基辅汽车爆炸事件中丧生 《卫报》扎波罗热 基辅独立报 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
-- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
-- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
-
-### 8. [More than 70 protests planned in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway - The Guardian](https://news.google.com/rss/articles/CBMijgFBVV95cUxPblJYZkZSdjQzbkhycThuYTgwZ0hVYzRQU2RCMk5wNjFZaFBnVkVZbnFrOGVFMGNTYTUzR05yRDdtMDVUbENKRDE3OWk3T2JoTzFNMWNFYjVQMktqSGhUQjExRkJMM2t6d29XRFk0aGVnZHRUUndfdlkwQ3BZSzloMHpTc2NMYmpER3BqY09R?oc=5)
-
-- Source / 来源: The Guardian. Published: `2026-12-12T11:00:00+00:00`.
-- Keywords / 关键词: subway, liang, jacky, honor, protests, attacked, planned, fatally, jie, cai
-- 中文关键词: 地铁、亮、杰基、荣誉、抗议、受到攻击、计划、致命地、他们、蔡
+- Source / 来源: Al Jazeera. Published: `2026-12-13T17:08:58+00:00`.
+- Keywords / 关键词: milwaukee, mosque, shooter, amplified, manifesto, jazeera, video, shooting, armed, confronting
+- 中文关键词: 密尔沃基、清真寺、射手、放大的、宣言、半岛电视台、视频、射击、武装的、面对
 - Category / 分类: Technology / 科技
-- RSS Excerpt / RSS 摘要: More than 70 protests planned in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway The Guardian Rallies and vigils to be held coast-to-coast to demand justice in fatal NYC subway beating of Jacky Liang CNN Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway NPR What We Know About Liang Jiecai’s Fatal Subway Attack The New York Times GoFundMe for Brooklyn subway victim's family tops $10M, becoming largest of 2026 FOX 5 New York
-- RSS 中文摘要: 计划举行 70 多场抗议活动，纪念在纽约地铁遇袭身亡的杰基·杰·蔡亮 卫报 全国各地将举行集会和守夜活动，要求对纽约地铁殴打杰基·梁一事伸张正义 CNN 全国集会纪念在纽约地铁遇害的中国厨师杰基·梁 NPR 我们对梁杰才地铁致命袭击事件的了解 《纽约时报》 GoFundMe 为布鲁克林地铁遇难者家属提供支持1000 万美元，成为 2026 年 FOX 5 纽约最大的节目
+- RSS Excerpt / RSS 摘要: How X amplified Milwaukee mosque shooter’s video, manifesto Al Jazeera He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be CNN Protest and vigil planned in downtown Raleigh to denounce Milwaukee mosque shooting WRAL The Latest Citizen to Take on an Active Shooter Was Armed. Most Aren’t. The New York Times LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt FOX6 News Milwaukee
+- RSS 中文摘要: X 如何放大密尔沃基清真寺枪击案凶手的视频，半岛电视台宣言 他在密尔沃基清真寺外与武装袭击者对峙而死亡。他现在被誉为他努力成为的英雄。CNN计划在罗利市中心举行抗议和守夜活动，谴责密尔沃基清真寺枪击事件。大多数都不是。纽约时报实时更新 |密尔沃基伊斯兰宣教中心枪击事件：2人死亡、1人受伤 FOX6新闻 密尔沃基
 - EN Summary: This story reflects a change in technology, digital infrastructure, platform power, or data risk.
 - 中文概要: 这条新闻反映了技术、数字基础设施、平台影响力或数据风险的变化。
-- EN Detailed Reading: Key signals: subway, liang, jacky, honor, and protests. The available excerpt says: More than 70 protests planned in honor of Jacky Jie Cai Liang, who was fatally attacked on New York subway The Guardian Rallies and vigils to be held coast-to-coast to demand justice in fatal NYC subway beating of Jacky Liang CNN Nationwide rallies to honor Jacky Liang, Chinese chef killed in the New York subway NPR What We Know About Liang Jiecai’s Fatal Subway Attack The New York Times GoFundMe for Brooklyn subway victim's family tops $10M, becoming largest of 2026 FOX 5 New York Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
-- 中文详细解读: 关键词信号：地铁、亮、杰基、荣誉、抗议。RSS 中文摘要显示：计划举行 70 多场抗议活动，纪念在纽约地铁遇袭身亡的杰基·杰·蔡亮 卫报 全国各地将举行集会和守夜活动，要求对纽约地铁殴打杰基·梁一事伸张正义 CNN 全国集会纪念在纽约地铁遇害的中国厨师杰基·梁 NPR 我们对梁杰才地铁致命袭击事件的了解 《纽约时报》 GoFundMe 为布鲁克林地铁遇难者家属提供支持1000 万美元，成为 2026 年 FOX 5 纽约最大的节目 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
+- EN Detailed Reading: Key signals: milwaukee, mosque, shooter, amplified, and manifesto. The available excerpt says: How X amplified Milwaukee mosque shooter’s video, manifesto Al Jazeera He died confronting an armed attacker outside of his Milwaukee mosque. He’s now being hailed as the hero he strived to be CNN Protest and vigil planned in downtown Raleigh to denounce Milwaukee mosque shooting WRAL The Latest Citizen to Take on an Active Shooter Was Armed. Most Aren’t. The New York Times LIVE UPDATES | Milwaukee Islamic Dawah Center shooting: 2 dead, 1 hurt FOX6 News Milwaukee Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
+- 中文详细解读: 关键词信号：密尔沃基、清真寺、射手、放大的、宣言。RSS 中文摘要显示：X 如何放大密尔沃基清真寺枪击案凶手的视频，半岛电视台宣言 他在密尔沃基清真寺外与武装袭击者对峙而死亡。他现在被誉为他努力成为的英雄。CNN计划在罗利市中心举行抗议和守夜活动，谴责密尔沃基清真寺枪击事件。大多数都不是。纽约时报实时更新 |密尔沃基伊斯兰宣教中心枪击事件：2人死亡、1人受伤 FOX6新闻 密尔沃基 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
 - EN What to watch: regulatory reaction; enterprise adoption; security or privacy consequences
 - 后续关注: 监管反应；企业采用情况；安全或隐私后果
 
-### 9. [Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile - NPR](https://news.google.com/rss/articles/CBMilgFBVV95cUxQZnBZaFpnbkU5SWczT2RZOGhiaEhaeVJQODhiUEV1S2FZYXVKeUxuVE9pM1JkOFhCNG1rWnlNSjlYSkVfNlhmYzV3UnExSy1PRG5XZ1dITkN6NXZZRjZHcF9IM3BFQl9wM0lsbVdQSzZtVzhBclJtMG01RzVxeWJqTVY3aDNhbGxiMzlfWWVNWkQxZXo3UXc?oc=5)
+### 6. ["Man-eater" tiger captured in India after 8-day search - CBS News](https://news.google.com/rss/articles/CBMidkFVX3lxTE1TbTgtX1BGM2tWWkNrQ0EtZlpnRjg0alFBZjdVTjFYQ0xCVkZPN0ZUcDhHRGlrWnZOeFVtMVoxckROVEsxS1JJV29KZ05haFROaWd5LVNpbks4TEhRVWFYTF95U1hWMDg2VGJvRkl0SGFfX3c5VEE?oc=5)
 
-- Source / 来源: NPR. Published: `2026-12-12T14:05:15+00:00`.
-- Keywords / 关键词: puigdemont, returns, exile, separatist, catalan, spain, years, self-imposed, independence, revive
-- 中文关键词: 普伊格德蒙特、回报、流亡、分裂主义者、加泰罗尼亚语、西班牙、年、自我强加的、独立、复活
+- Source / 来源: CBS News. Published: `2026-12-13T13:52:02+00:00`.
+- Keywords / 关键词: man-eater, captured, search, tiger, india, day, cbs, perspectives, headlines, google
+- 中文关键词: 食人者、被捕获、搜索、老虎、印度、天、哥伦比亚广播公司、观点、头条新闻、谷歌
+- Category / 分类: Global affairs / 全球事务
+- RSS Excerpt / RSS 摘要: "Man-eater" tiger captured in India after 8-day search CBS News See more headlines & perspectives on Google News
+- RSS 中文摘要: 经过 8 天的搜寻，“食人”虎在印度被捕获 CBS 新闻 在 Google 新闻上查看更多头条新闻和观点
+- EN Summary: This story is drawing attention because it may signal a broader public concern or changing global trend.
+- 中文概要: 这条新闻受到关注，可能说明某个公共议题或全球趋势正在变化。
+- EN Detailed Reading: Key signals: man-eater, captured, search, tiger, and india. The available excerpt says: "Man-eater" tiger captured in India after 8-day search CBS News See more headlines & perspectives on Google News Read together with the source and timing, the story appears important because Its importance depends on whether it develops into policy action, market reaction, diplomatic response, or wider social debate.
+- 中文详细解读: 关键词信号：食人者、被捕获、搜索、老虎、印度。RSS 中文摘要显示：经过 8 天的搜寻，“食人”虎在印度被捕获 CBS 新闻 在 Google 新闻上查看更多头条新闻和观点 结合来源与发布时间看，这条新闻值得关注，因为它的重要性取决于后续是否演变为政策行动、市场反应、外交回应或更广泛的社会讨论。
+- EN What to watch: follow-up reporting; official statements; regional or market reaction
+- 后续关注: 后续报道；官方声明；地区或市场反应
+
+### 7. [Israel FM Lapid says violent West Bank settlers are ‘terrorists’ - Al Jazeera](https://news.google.com/rss/articles/CBMimAFBVV95cUxOYTExdmZINlNXcE5QUmpfUUFxVU03d1lwamc5ZmFpc1VfNW1VZ1pmNndpOFd3WHhrcU9qampleTBtTWZGN1poX250UkJUZWVXRUEtX3B4SzEtdWJjdzhGVlEyTXMwVEx0YXRZdDJjR1B3Q0cwSUZSMnpNMTJoeEJQUmFuM2poa3hLTkFsT094M0VCcTViMTNhX9IBngFBVV95cUxOTDQ1TkhMc0FJcDJEMTZFRnJfZGlhM2FiYnNKWl8tZVdSdVQ5aGdLRFZuTy1QOFVZRTBpVllraGdHcksta0dwLWYzc1VHeVZ0T2pDbnVQaEh6MTdMZ3JMbTQ3bi1oYnEwcGowLTZORGtQYmp2UzFZRDJXRXVaQ3dnaGtwUTF4UlJ2UktFSllaOGNpWEczaEF2U05uXzFCZw?oc=5)
+
+- Source / 来源: Al Jazeera. Published: `2026-12-13T16:44:18+00:00`.
+- Keywords / 关键词: israel, terrorists, lapid, west, bank, settlers, violent, jazeera, palestinians, minister
+- 中文关键词: 以色列、恐怖分子、墓碑、西方、银行、定居者、暴力、半岛电视台、巴勒斯坦人、部长
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Israel FM Lapid says violent West Bank settlers are ‘terrorists’ Al Jazeera Israel’s new foreign minister promises dramatic changes in first remarks CNN Israel restores ties with Ireland and Spain and holds Le Monde.fr Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' Reuters Lapid: Suffering of Gazans doesn’t make Israel any safer, those who attack Palestinians in West Bank are ‘terrorists’ The Times of Israel
+- RSS 中文摘要: 以色列外长拉皮德称暴力的约旦河西岸定居者是“恐怖分子”
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: israel, terrorists, lapid, west, and bank. The available excerpt says: Israel FM Lapid says violent West Bank settlers are ‘terrorists’ Al Jazeera Israel’s new foreign minister promises dramatic changes in first remarks CNN Israel restores ties with Ireland and Spain and holds Le Monde.fr Israel's new foreign minister says relations with the Palestinians not a 'zero-sum game' Reuters Lapid: Suffering of Gazans doesn’t make Israel any safer, those who attack Palestinians in West Bank are ‘terrorists’ The Times of Israel Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：以色列、恐怖分子、墓碑、西方、银行。RSS 中文摘要显示：以色列外长拉皮德称暴力的约旦河西岸定居者是“恐怖分子” 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 8. [READ THE DOCS: FBI’s failed hunt for Trump-Russia collusion included alleged ‘honey pot’ operation - Fox News](https://news.google.com/rss/articles/CBMiuwFBVV95cUxNc0Jibmo1VkF3MGExenJRMUcyR1cyU1l4MFpSdjdoLTZ1OERuclprOVlMT1Bqb19Xb2FSSDZ4cXR5ZFA4STVlNm5FcXkyWHR4YWU1ckNOdHlHRFduUXl5cThxZEg3RUJMUDBHc1poRU90V1hSVlJTTXdBWVo5bGtrM2xGbzdSWm1XLThsa0dtcFFxU2R4b09DN1ZEZGZsS3ZrRzNUaDdKd2ZMblVSX2NyQkhsSjA2aWd3NDE4?oc=5)
+
+- Source / 来源: Fox News. Published: `2026-12-13T14:00:01+00:00`.
+- Keywords / 关键词: fbi, trump-russia, collusion, honey, pot, operation, included, alleged, failed, read
+- 中文关键词: 联邦调查局、特朗普-俄罗斯、共谋、蜂蜜、锅、手术、包括、据称、失败的、读
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: READ THE DOCS: FBI’s failed hunt for Trump-Russia collusion included alleged ‘honey pot’ operation Fox News FBI agents doubted seriousness of Trump-Russia collusion probe: ‘Cue the circus music’ Washington Examiner A Successful Hoax Ricochet.com Russiagate target accuses Obama-era FBI of ‘jaw-dropping’ bid to derail Trump after new ‘honey pot’ doc dump Yahoo Trump’s own FBI report reveals agent’s fury over how Russia probe was run AlterNet
+- RSS 中文摘要: 阅读文件：联邦调查局对特朗普与俄罗斯勾结的追捕失败，其中包括所谓的“蜜罐”行动 福克斯新闻 联邦调查局特工怀疑特朗普与俄罗斯勾结调查的严重性：“提示马戏团音乐” 华盛顿审查员成功的骗局 Ricochet.com 俄罗斯之门目标指责奥巴马时代的联邦调查局在新的“蜜罐”文件转储后“令人瞠目结舌”地试图破坏特朗普 雅虎特朗普自己的联邦调查局报告揭示了特工的愤怒关于俄罗斯调查如何进行 AlterNet
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: fbi, trump-russia, collusion, honey, and pot. The available excerpt says: READ THE DOCS: FBI’s failed hunt for Trump-Russia collusion included alleged ‘honey pot’ operation Fox News FBI agents doubted seriousness of Trump-Russia collusion probe: ‘Cue the circus music’ Washington Examiner A Successful Hoax Ricochet.com Russiagate target accuses Obama-era FBI of ‘jaw-dropping’ bid to derail Trump after new ‘honey pot’ doc dump Yahoo Trump’s own FBI report reveals agent’s fury over how Russia probe was run AlterNet Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：联邦调查局、特朗普-俄罗斯、共谋、蜂蜜、锅。RSS 中文摘要显示：阅读文件：联邦调查局对特朗普与俄罗斯勾结的追捕失败，其中包括所谓的“蜜罐”行动 福克斯新闻 联邦调查局特工怀疑特朗普与俄罗斯勾结调查的严重性：“提示马戏团音乐” 华盛顿审查员成功的骗局 Ricochet.com 俄罗斯之门目标指责奥巴马时代的联邦调查局在新的“蜜罐”文件转储后“令人瞠目结舌”地试图破坏特朗普 雅虎特朗普自己的联邦调查局报告揭示了特工的愤怒关于俄罗斯调查如何进行 AlterNet 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 9. [Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz - CNBC](https://news.google.com/rss/articles/CBMihgFBVV95cUxPNTZzeWwzMVZYZk1YUFVrOHFnek02Vnh4cFc5SkxBaWVNZGJKMFhIRndlUDlXSkJQZ1pPSl9FV2hCb3c5OUkxOVh2SlBMcVZLUlBiSDdGOUwyRW9VLVhQRG1CUjhESkgtYTlodEZtN2c3Q1RYeThsWDZZal9yV3h0QjUwUkdXUdIBiwFBVV95cUxPbElqR2hzMlpKMTFtekNPb3FvMmN1NkJyQ1dES1BfclRub0pOZjMtUjhGUnUxWXU3YnVub2ppcmotOG9rUFRfcVB0RUpsSHpWLVB4UE52bm1xSXJaeXZfV1gzVTljVGc0QUJXRlVVRk9Db24wcENpMnh6MnhYdy1xVTZZOWhXNjRQNTN3?oc=5)
+
+- Source / 来源: CNBC. Published: `2026-12-13T13:40:33+00:00`.
+- Keywords / 关键词: iran, tankers, mines, hit, strait, hormuz, oil, claims, caught, three
+- 中文关键词: 伊朗、油轮、地雷、打、海峡、霍尔木兹、石油、索赔、捕捉、三
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz CNBC Iran war live: Five tankers hit mines; Houthi drone downed near Riyadh Al Jazeera Live - IRGC says five tankers hit mines as Iran’s energy crisis deepens Iran International Iran says 3 US oil tankers hit naval mines in ‘costly night’ for US forces NewsNation Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’ The Times of Israel
+- RSS 中文摘要: 伊朗声称三艘油轮在霍尔木兹海峡触雷并起火 CNBC伊朗战争直播：五艘油轮触雷；胡塞武装无人机在利雅得附近被击落 半岛电视台直播 - 伊朗革命卫队称，伊朗能源危机加剧，五艘油轮触雷
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: iran, tankers, mines, hit, and strait. The available excerpt says: Iran claims three oil tankers hit mines and caught fire in the Strait of Hormuz CNBC Iran war live: Five tankers hit mines; Houthi drone downed near Riyadh Al Jazeera Live - IRGC says five tankers hit mines as Iran’s energy crisis deepens Iran International Iran says 3 US oil tankers hit naval mines in ‘costly night’ for US forces NewsNation Iran says 3 tankers hit naval mines in Strait of Hormuz, US military drone ‘lost’ The Times of Israel Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：伊朗、油轮、地雷、打、海峡。RSS 中文摘要显示：伊朗声称三艘油轮在霍尔木兹海峡触雷并起火 CNBC伊朗战争直播：五艘油轮触雷；胡塞武装无人机在利雅得附近被击落 半岛电视台直播 - 伊朗革命卫队称，伊朗能源危机加剧，五艘油轮触雷 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 10. [Serbia begins three days of mourning after deadly blast at explosives factory - The Guardian](https://news.google.com/rss/articles/CBMiqwFBVV95cUxORF8zOFdHNHhtcUh2ZHpneno2eFk3ak9CRklvNmF1VDZ6REdWSTFENnJKTXVELXN6elRxMUx4ejNra25hZFpFbWNKcC1CR3hXM2RVWUdUM3VqVUs4RHNjeE81bTA5dVRnUWhtalNpcHZ0eUlNQVpEUFU2YVJhVGM0aGd5MnBSa0pvWTdIbFQxdHVjTHR2dGxDcENaMW1sMVg0Nk1qVUtZOXVhemM?oc=5)
+
+- Source / 来源: The Guardian. Published: `2026-12-13T12:44:00+00:00`.
+- Keywords / 关键词: factory, serbia, explosives, deadly, blast, mourning, begins, three, days, blasts
+- 中文关键词: 工厂、塞尔维亚、炸药、致命、爆炸、丧、开始、三、天
 - Category / 分类: Politics and governance / 政治与治理
-- RSS Excerpt / RSS 摘要: Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile NPR Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters Catalan separatist leader returns to Spain after nine years in exile The Guardian Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile BBC Puigdemont returns to Catalonia. Can he revive its independence push? Al Jazeera
-- RSS 中文摘要: 加泰罗尼亚分离主义分子普伊格德蒙特在自我流放九年后返回西班牙 NPR 加泰罗尼亚分离主义分子普伊格德蒙特从流亡归来，誓言恢复独立动力 路透社 加泰罗尼亚分离主义领导人在流亡九年后返回西班牙卫报 加泰罗尼亚前总统卡莱斯·普伊格德蒙特在流亡返回西班牙后再次呼吁独立 BBC 普伊格德蒙特返回加泰罗尼亚。他能重振其独立运动吗？半岛电视台
+- RSS Excerpt / RSS 摘要: Serbia begins three days of mourning after deadly blast at explosives factory The Guardian Serbia explosion: Factory blast site 'gradually' stabilising but cause not confirmed, says interim president BBC Serbian Factory Blasts Fit a Pattern of Mayhem The New York Times What to know as Serbia investigates deadly blasts that destroyed an explosives factory CNN Death toll from Serbian blasts rises to 13, government seeks cause Reuters
+- RSS 中文摘要: 爆炸物工厂致命爆炸后，塞尔维亚开始三天哀悼 《卫报》 塞尔维亚爆炸：临时总统表示，工厂爆炸现场“逐渐”稳定，但原因尚未确定 BBC 塞尔维亚工厂爆炸符合混乱模式 《纽约时报》 塞尔维亚调查摧毁爆炸物工厂的致命爆炸 CNN 塞尔维亚爆炸造成的死亡人数上升至 13 人，政府正在寻找原因 路透社
 - EN Summary: This story points to a shift in political power, public mandate, or policy direction.
 - 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
-- EN Detailed Reading: Key signals: puigdemont, returns, exile, separatist, and catalan. The available excerpt says: Catalan separatist Puigdemont returns to Spain after 9 years in self-imposed exile NPR Catalan separatist Puigdemont returns from exile, vows to revive independence drive Reuters Catalan separatist leader returns to Spain after nine years in exile The Guardian Ex-Catalan president Carles Puigdemont renews call for independence after returning to Spain from exile BBC Puigdemont returns to Catalonia. Can he revive its independence push? Al Jazeera Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
-- 中文详细解读: 关键词信号：普伊格德蒙特、回报、流亡、分裂主义者、加泰罗尼亚语。RSS 中文摘要显示：加泰罗尼亚分离主义分子普伊格德蒙特在自我流放九年后返回西班牙 NPR 加泰罗尼亚分离主义分子普伊格德蒙特从流亡归来，誓言恢复独立动力 路透社 加泰罗尼亚分离主义领导人在流亡九年后返回西班牙卫报 加泰罗尼亚前总统卡莱斯·普伊格德蒙特在流亡返回西班牙后再次呼吁独立 BBC 普伊格德蒙特返回加泰罗尼亚。他能重振其独立运动吗？半岛电视台 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
-- EN What to watch: polling or vote margins; party reactions; policy promises after the result
-- 后续关注: 民调或票差；党派反应；结果后的政策承诺
-
-### 10. [Louisiana to decide final 2 midterm House seats in Saturday runoffs - AP News](https://news.google.com/rss/articles/CBMilwFBVV95cUxOcGhwTzB1X0JZWXNPOTFNWkNJbGt5ejBUem5NZ2pZaEpRS0NRR0VVcVZpdWFrcU9GYnl1WktvWmcxVVlEWU5oX3JzNkw3cHhvWjlYdUt5cjZ0R29hLUZGWldxcG5qYWtQZU9WeFoyd3V5YlF5RkdLUlVBeDdQSkpHeXVGaFlMSG9qalBmSTRjd25LRlRFbzIw?oc=5)
-
-- Source / 来源: AP News. Published: `2026-12-12T05:01:00+00:00`.
-- Keywords / 关键词: louisiana, midterm, runoffs, final, house, seats, saturday, decide, democrats, gop
-- 中文关键词: 路易斯安那州、期中考试、径流、最终的、房子、座位、周六、决定、民主党人、共和党
-- Category / 分类: Politics and governance / 政治与治理
-- RSS Excerpt / RSS 摘要: Louisiana to decide final 2 midterm House seats in Saturday runoffs AP News Louisiana runoffs cap off the midterms. Do they also mark an end to GOP redistricting ambitions? CNN Win or lose, Louisiana’s runoff election caps Democrats’ historic midterm sweep MS NOW GOP looks to stave off blue wave in Louisiana House runoffs The Hill Donald Trump faces final midterm test as Democrats fight to flip two seats Newsweek
-- RSS 中文摘要: 路易斯安那州将在周六决选中决定最后两个中期众议院席位 美联社新闻 路易斯安那州决选结束了中期选举。它们是否也标志着共和党重新划分选区野心的终结？ CNN 输赢，路易斯安那州决选决定民主党历史性中期选举横扫 MS 现在，共和党希望在路易斯安那州众议院决选中避免蓝色浪潮 民主党努力争夺两个席位，唐纳德·特朗普面临最后的中期考验 新闻周刊
-- EN Summary: This story points to a shift in political power, public mandate, or policy direction.
-- 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
-- EN Detailed Reading: Key signals: louisiana, midterm, runoffs, final, and house. The available excerpt says: Louisiana to decide final 2 midterm House seats in Saturday runoffs AP News Louisiana runoffs cap off the midterms. Do they also mark an end to GOP redistricting ambitions? CNN Win or lose, Louisiana’s runoff election caps Democrats’ historic midterm sweep MS NOW GOP looks to stave off blue wave in Louisiana House runoffs The Hill Donald Trump faces final midterm test as Democrats fight to flip two seats Newsweek Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
-- 中文详细解读: 关键词信号：路易斯安那州、期中考试、径流、最终的、房子。RSS 中文摘要显示：路易斯安那州将在周六决选中决定最后两个中期众议院席位 美联社新闻 路易斯安那州决选结束了中期选举。它们是否也标志着共和党重新划分选区野心的终结？ CNN 输赢，路易斯安那州决选决定民主党历史性中期选举横扫 MS 现在，共和党希望在路易斯安那州众议院决选中避免蓝色浪潮 民主党努力争夺两个席位，唐纳德·特朗普面临最后的中期考验 新闻周刊 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN Detailed Reading: Key signals: factory, serbia, explosives, deadly, and blast. The available excerpt says: Serbia begins three days of mourning after deadly blast at explosives factory The Guardian Serbia explosion: Factory blast site 'gradually' stabilising but cause not confirmed, says interim president BBC Serbian Factory Blasts Fit a Pattern of Mayhem The New York Times What to know as Serbia investigates deadly blasts that destroyed an explosives factory CNN Death toll from Serbian blasts rises to 13, government seeks cause Reuters Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：工厂、塞尔维亚、炸药、致命、爆炸。RSS 中文摘要显示：爆炸物工厂致命爆炸后，塞尔维亚开始三天哀悼 《卫报》 塞尔维亚爆炸：临时总统表示，工厂爆炸现场“逐渐”稳定，但原因尚未确定 BBC 塞尔维亚工厂爆炸符合混乱模式 《纽约时报》 塞尔维亚调查摧毁爆炸物工厂的致命爆炸 CNN 塞尔维亚爆炸造成的死亡人数上升至 13 人，政府正在寻找原因 路透社 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
 - EN What to watch: polling or vote margins; party reactions; policy promises after the result
 - 后续关注: 民调或票差；党派反应；结果后的政策承诺
 
