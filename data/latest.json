@@ -1,92 +1,39 @@
 {
-  "generated_at": "2026-12-15T23:58:43+00:00",
+  "generated_at": "2026-12-16T15:00:12+00:00",
   "timezone": "UTC",
   "count": 10,
   "items": [
     {
       "rank": 1,
-      "title": "US immigration agent charged with murder over Alex Pretti shooting - BBC",
-      "source": "BBC",
-      "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBucTdsRUllQzZ5Wmw5NGhzcmZLaTRBNl9kRnlINmRSRUhMWUpJeWFkdWgzdzFrbGRMblFVc3I0X2s2Ykh4dmdRSG5HNk54YWNpX2tIdFRjVFB4Nk0?oc=5",
-      "published_at": "2026-12-15T22:43:20+00:00",
-      "description": "US immigration agent charged with murder over Alex Pretti shooting BBC US immigration agent charged with murder over killing of Alex Pretti in Minneapolis BBC Read the court filing: Border patrol agent charged in the death of Minneapolis protester Alex Pretti CNN Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting The New York Times Border Patrol agent charged with murder in Alex Pretti's Minneapolis shooting death earlier this year Yahoo",
-      "description_zh": "US immigration agent charged with murder over Alex Pretti shooting BBC US immigration agent charged with murder over killing of Alex Pretti in Minneapolis BBC Read the court filing: Border patrol agent charged in the death of Minneapolis protester Alex Pretti CNN Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting The New York Times Border Patrol agent charged with murder in Alex Pretti's Minneapolis shooting death earlier this year Yahoo",
+      "title": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News",
+      "source": "NBC News",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5",
+      "published_at": "2026-12-16T13:45:14+00:00",
+      "description": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner witness major prisoner swap between Russia and Ukraine CNN Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Russia and Ukraine Swap Record Number of POWs The New York Times Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com",
+      "description_zh": "Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner witness major prisoner swap between Russia and Ukraine CNN Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Russia and Ukraine Swap Record Number of POWs The New York Times Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com",
       "keywords": [
-        "agent",
-        "alex",
-        "charged",
-        "murder",
-        "pretti",
-        "immigration",
-        "shooting",
-        "minneapolis",
-        "border",
-        "patrol"
-      ],
-      "keywords_zh": [
-        "agent",
-        "alex",
-        "charged",
-        "murder",
-        "pretti",
-        "immigration",
-        "shooting",
-        "minneapolis",
-        "border",
-        "patrol"
-      ],
-      "category": {
-        "en": "Public safety and society",
-        "zh": "公共安全与社会"
-      },
-      "interpretation": {
-        "summary_en": "This story centers on harm to people, emergency response, or social disruption.",
-        "summary_zh": "这条新闻聚焦人员伤亡、应急处置或社会秩序冲击。",
-        "detailed_en": "Key signals: agent, alex, charged, murder, and pretti. The available excerpt says: US immigration agent charged with murder over Alex Pretti shooting BBC US immigration agent charged with murder over killing of Alex Pretti in Minneapolis BBC Read the court filing: Border patrol agent charged in the death of Minneapolis protester Alex Pretti CNN Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting The New York Times Border Patrol agent charged with murder in Alex Pretti's Minneapolis shooting death earlier this year Yahoo Read together with the source and timing, the story appears important because The key question is whether authorities can identify causes, prevent recurrence, and support affected communities.",
-        "detailed_zh": "关键词信号：agent、alex、charged、murder、pretti。RSS 中文摘要显示：US immigration agent charged with murder over Alex Pretti shooting BBC US immigration agent charged with murder over killing of Alex Pretti in Minneapolis BBC Read the court filing: Border patrol agent charged in the death of Minneapolis protester Alex Pretti CNN Live Updates: Minnesota Charges Immigration Agent With Murder in Alex Pretti Shooting The New York Times Border Patrol agent charged with murder in Alex Pretti's Minneapolis shooting death earlier this year Yahoo 结合来源与发布时间看，这条新闻值得关注，因为关键问题在于相关部门能否查明原因、防止复发，并支持受影响群体。",
-        "what_to_watch_en": [
-          "official investigation",
-          "confirmed casualty numbers",
-          "prevention measures"
-        ],
-        "what_to_watch_zh": [
-          "官方调查",
-          "确认伤亡数字",
-          "预防措施"
-        ]
-      }
-    },
-    {
-      "rank": 2,
-      "title": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? - Al Jazeera",
-      "source": "Al Jazeera",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNVnU4Y2J6QlgyTGtULVBOMjFZUHZHNlJkanhUeHJrNWV1YjFfeE1ReTBzVFJlZU1GVVlDZU1GT3RvWkttMmdGYk40QlBCYTdTSWg0YUFNT1E5cjNISVgwaElTTlBQNXoxZFNzbkpCU0pkX3VkS3dad0p4ZF9tbUp4SW5hTWVGYW1kTGZQZmNJZEQ1Si1KVDZ0VGx3S0had3Nzd01Fbl9R0gGrAUFVX3lxTE1mV2ZJU2g3cmxfRUtWX2prcm1TcDZXdUJaXzJnNFRJZE8tQWVXNUVVaGtDakxHczVwZDBheDJfVUNJMk54djJwU2pMRkpYRUNFMDJHbFlZMUIxdTdlX2taWkhQWE9Sa1ZHQ2RtTnlWaXpJQ0pNekRHbEZDY0VmbjhRYXVLdTg0NDR0d2RhZ1BMOUFqaFZSRnpzOGdRYkFqNGlNcnJsSHBiMFZpMA?oc=5",
-      "published_at": "2026-12-15T20:05:05+00:00",
-      "description": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? Al Jazeera Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post European leaders challenge Putin on Ukraine during G20 summit at Trump Doral CBS News World in Brief: Putin addresses the G20; Oracle’s cloud-computing push The Economist",
-      "description_zh": "Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? Al Jazeera Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post European leaders challenge Putin on Ukraine during G20 summit at Trump Doral CBS News World in Brief: Putin addresses the G20; Oracle’s cloud-computing push The Economist",
-      "keywords": [
-        "putin",
-        "g20",
-        "zelenskyy",
-        "isolation",
-        "jazeera",
-        "russia",
-        "ending",
-        "out",
         "ukraine",
-        "leaders"
+        "swap",
+        "russia",
+        "prisoner",
+        "envoys",
+        "oversee",
+        "largest",
+        "dismays",
+        "warmth",
+        "trump"
       ],
       "keywords_zh": [
-        "putin",
-        "g20",
-        "zelenskyy",
-        "isolation",
-        "jazeera",
-        "俄罗斯",
-        "ending",
-        "out",
         "乌克兰",
-        "leaders"
+        "swap",
+        "俄罗斯",
+        "prisoner",
+        "envoys",
+        "oversee",
+        "largest",
+        "dismays",
+        "warmth",
+        "特朗普"
       ],
       "category": {
         "en": "Geopolitics and security",
@@ -95,8 +42,61 @@
       "interpretation": {
         "summary_en": "This is a security or diplomatic flashpoint with possible cross-border effects.",
         "summary_zh": "这是一条安全或外交热点新闻，可能产生跨境影响。",
-        "detailed_en": "Key signals: putin, g20, zelenskyy, isolation, and jazeera. The available excerpt says: Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? Al Jazeera Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post European leaders challenge Putin on Ukraine during G20 summit at Trump Doral CBS News World in Brief: Putin addresses the G20; Oracle’s cloud-computing push The Economist Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
-        "detailed_zh": "关键词信号：putin、g20、zelenskyy、isolation、jazeera。RSS 中文摘要显示：Putin in, Zelenskyy out: Is Russia’s isolation ending at the G20? Al Jazeera Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post European leaders challenge Putin on Ukraine during G20 summit at Trump Doral CBS News World in Brief: Putin addresses the G20; Oracle’s cloud-computing push The Economist 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
+        "detailed_en": "Key signals: ukraine, swap, russia, prisoner, and envoys. The available excerpt says: Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner witness major prisoner swap between Russia and Ukraine CNN Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Russia and Ukraine Swap Record Number of POWs The New York Times Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
+        "detailed_zh": "关键词信号：乌克兰、swap、俄罗斯、prisoner、envoys。RSS 中文摘要显示：Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner witness major prisoner swap between Russia and Ukraine CNN Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Russia and Ukraine Swap Record Number of POWs The New York Times Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
+        "what_to_watch_en": [
+          "official responses",
+          "civilian and infrastructure impact",
+          "sanctions or diplomatic talks"
+        ],
+        "what_to_watch_zh": [
+          "官方回应",
+          "平民与基础设施影响",
+          "制裁或外交谈判"
+        ]
+      }
+    },
+    {
+      "rank": 2,
+      "title": "Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ - MPR News",
+      "source": "MPR News",
+      "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEpZTU45TWh2akVPSWZLcjFDbnh1a2h5Q2hxaWl6TmtRNmVKMXd1ckZEVVdtNkNoMm44dW9YYkVPa1RWTmZiYi1ldFFiUTdleS1nMXBfaG5tZnBzZHpqaktvcmxSeWRLS0cxOGg1SlF4R2tkWExVczIwVFAwanFvT0N4cDdRTWd3cl9VOTdrV0Z6M1IzcjFCTUhta0dqbllOWTlfZ2xIUGFPdzFCRTBvazkxR2M2RlZFMnRzSUhtRWVLVHM?oc=5",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "description": "Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Nationwide warrant out for immigration agent in Alex Pretti death USA Today Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’ NBC News Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR",
+      "description_zh": "Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Nationwide warrant out for immigration agent in Alex Pretti death USA Today Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’ NBC News Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR",
+      "keywords": [
+        "pretti",
+        "alex",
+        "murder",
+        "agent",
+        "federal",
+        "witness",
+        "killing",
+        "charges",
+        "justice",
+        "filmed"
+      ],
+      "keywords_zh": [
+        "pretti",
+        "alex",
+        "murder",
+        "agent",
+        "federal",
+        "witness",
+        "造成死亡",
+        "charges",
+        "justice",
+        "filmed"
+      ],
+      "category": {
+        "en": "Geopolitics and security",
+        "zh": "地缘政治与安全"
+      },
+      "interpretation": {
+        "summary_en": "This is a security or diplomatic flashpoint with possible cross-border effects.",
+        "summary_zh": "这是一条安全或外交热点新闻，可能产生跨境影响。",
+        "detailed_en": "Key signals: pretti, alex, murder, agent, and federal. The available excerpt says: Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Nationwide warrant out for immigration agent in Alex Pretti death USA Today Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’ NBC News Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
+        "detailed_zh": "关键词信号：pretti、alex、murder、agent、federal。RSS 中文摘要显示：Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Nationwide warrant out for immigration agent in Alex Pretti death USA Today Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’ NBC News Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
         "what_to_watch_en": [
           "official responses",
           "civilian and infrastructure impact",
@@ -111,88 +111,35 @@
     },
     {
       "rank": 3,
-      "title": "Canada, Brazil, Mexico to deepen trade ties after G20 talks - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQWXFQaHBWYXpkVUpJLVdGZHFXc2w0VFRYV1hrMWtiSHJ6ak53YW5oSWwzejJWNHY0MHdmc0dnUURmS1JJY05mSk5BVTZWN19qNVJEc3dyVms4Z3o5ZnA4OE9RaEk5Nnl6ZE1lMjIyUFRnMUxNSUJIbWlIQmlsZnREZHBNWW9HR0FXLWo2WlFzQVRrQml4ZjJmTWd4aEJ3NEVka2JqVW1sajhkemduR05Odnp3?oc=5",
-      "published_at": "2026-12-15T22:44:11+00:00",
-      "description": "Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters See more headlines & perspectives on Google News",
-      "description_zh": "Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters See more headlines & perspectives on Google News",
+      "title": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral - USA Today",
+      "source": "USA Today",
+      "url": "https://news.google.com/rss/articles/CBMimgFBVV95cUxPVnRMZldBcUtlVTZIOHVPMVlJZk56czRTa2pSeVRqRGVnU1VmX2xsOXZfcVRfV09wQU84aDRiV2dnNXdMZVp1V2hRdTNMS0dtRGRyM0Rsd1ZBU3FuNGhaWDgtckNMcVl1UUhvSUtzNEpoWnQ0RUQ5eHJMeVl2ZWM4R0dHSjhSMWVsRjNqcmgwenJ4cVc5ZUlKampB?oc=5",
+      "published_at": "2026-12-16T10:07:00+00:00",
+      "description": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ Al Jazeera",
+      "description_zh": "Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ Al Jazeera",
       "keywords": [
-        "canada",
-        "brazil",
-        "mexico",
-        "deepen",
-        "trade",
-        "talks",
-        "ties",
+        "putin",
         "g20",
-        "perspectives",
-        "headlines"
-      ],
-      "keywords_zh": [
-        "canada",
-        "brazil",
-        "mexico",
-        "deepen",
-        "贸易",
-        "talks",
-        "ties",
-        "g20",
-        "perspectives",
-        "headlines"
-      ],
-      "category": {
-        "en": "Economy and markets",
-        "zh": "经济与市场"
-      },
-      "interpretation": {
-        "summary_en": "This story is tied to business conditions, financial expectations, or the cost of goods and capital.",
-        "summary_zh": "这条新闻与商业环境、金融预期或商品与资金成本相关。",
-        "detailed_en": "Key signals: canada, brazil, mexico, deepen, and trade. The available excerpt says: Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters See more headlines & perspectives on Google News Read together with the source and timing, the story appears important because The practical effect may show up through investor sentiment, supply chains, company earnings, consumer prices, or central-bank expectations.",
-        "detailed_zh": "关键词信号：canada、brazil、mexico、deepen、贸易。RSS 中文摘要显示：Canada, Brazil, Mexico to deepen trade ties after G20 talks Reuters See more headlines & perspectives on Google News 结合来源与发布时间看，这条新闻值得关注，因为实际影响可能体现在投资者情绪、供应链、企业盈利、消费价格或央行预期上。",
-        "what_to_watch_en": [
-          "price movements",
-          "company and government guidance",
-          "second-round supply-chain effects"
-        ],
-        "what_to_watch_zh": [
-          "价格变化",
-          "企业与政府指引",
-          "供应链二次影响"
-        ]
-      }
-    },
-    {
-      "rank": 4,
-      "title": "World leaders chart own course, expose rifts with Trump at G20 - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQZGNEU0pmYTFPc3FTZWR4Z1JLbkE2dzVreHFucUY3SlRXSWw3UjdYbDZHUDVTa0hvbXNTcjBPRlFZTklsWTkzZ3pJS2Zhb21LQ0trQnpkVUdCUGNjOUFvNmNSd3BZelZnX2w5c3o4Zy1VZkllcEU5WmRRTS01dldhdGJveC1rWTNEUk1jN1NnV0Q5ajVOU2MxNThHZmZsT2RCeWw0aUZn?oc=5",
-      "published_at": "2026-12-15T21:52:27+00:00",
-      "description": "World leaders chart own course, expose rifts with Trump at G20 Reuters G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine The New York Times See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Leaders get increasingly blunt to Trump’s face at G20 CNN World Leaders Look Past Trump at G20 That Put Him at Its Center Bloomberg",
-      "description_zh": "World leaders chart own course, expose rifts with Trump at G20 Reuters G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine The New York Times See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Leaders get increasingly blunt to Trump’s face at G20 CNN World Leaders Look Past Trump at G20 That Put Him at Its Center Bloomberg",
-      "keywords": [
         "trump",
-        "g20",
-        "leaders",
-        "course",
-        "expose",
-        "chart",
-        "rifts",
-        "own",
-        "dinner",
-        "increasingly"
+        "platform",
+        "scrutiny",
+        "comes",
+        "under",
+        "doral",
+        "today",
+        "gets"
       ],
       "keywords_zh": [
-        "特朗普",
+        "putin",
         "g20",
-        "leaders",
-        "course",
-        "expose",
-        "chart",
-        "rifts",
-        "own",
-        "dinner",
-        "increasingly"
+        "特朗普",
+        "platform",
+        "scrutiny",
+        "comes",
+        "under",
+        "doral",
+        "today",
+        "gets"
       ],
       "category": {
         "en": "Geopolitics and security",
@@ -201,8 +148,8 @@
       "interpretation": {
         "summary_en": "This is a security or diplomatic flashpoint with possible cross-border effects.",
         "summary_zh": "这是一条安全或外交热点新闻，可能产生跨境影响。",
-        "detailed_en": "Key signals: trump, g20, leaders, course, and expose. The available excerpt says: World leaders chart own course, expose rifts with Trump at G20 Reuters G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine The New York Times See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Leaders get increasingly blunt to Trump’s face at G20 CNN World Leaders Look Past Trump at G20 That Put Him at Its Center Bloomberg Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
-        "detailed_zh": "关键词信号：特朗普、g20、leaders、course、expose。RSS 中文摘要显示：World leaders chart own course, expose rifts with Trump at G20 Reuters G20 Summit Live Updates: Trump to Host Xi for Dinner; Russia Defends War Against Ukraine The New York Times See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Leaders get increasingly blunt to Trump’s face at G20 CNN World Leaders Look Past Trump at G20 That Put Him at Its Center Bloomberg 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
+        "detailed_en": "Key signals: putin, g20, trump, platform, and scrutiny. The available excerpt says: Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ Al Jazeera Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
+        "detailed_zh": "关键词信号：putin、g20、特朗普、platform、scrutiny。RSS 中文摘要显示：Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ Al Jazeera 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
         "what_to_watch_en": [
           "official responses",
           "civilian and infrastructure impact",
@@ -216,36 +163,36 @@
       }
     },
     {
-      "rank": 5,
-      "title": "BBC lawyers to question Trump under oath next month in defamation case - NPR",
-      "source": "NPR",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQbk9FMlNubVJUWEZVWGtNWjR3Qmszcl9nbnFJLXNuTnFHLUprZktIWlI0T1dLSDBsTWRhMWJHM1E5YXhDcVdTVERzNjhQUlNBQUZxaXZhal95LVJzdVZqTC1VNEdlRFkyM3ItXy15WjNsalA3TGQxQWR3TDVyVzcydGE3TW5rb2JfMlREeQ?oc=5",
-      "published_at": "2026-12-15T22:37:17+00:00",
-      "description": "BBC lawyers to question Trump under oath next month in defamation case NPR Trump to Be Deposed in BBC Case in January The New York Times Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January The Guardian Trump set for deposition in his libel suit against BBC Politico Trump agrees to answer questions under oath in BBC defamation lawsuit BBC",
-      "description_zh": "BBC lawyers to question Trump under oath next month in defamation case NPR Trump to Be Deposed in BBC Case in January The New York Times Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January The Guardian Trump set for deposition in his libel suit against BBC Politico Trump agrees to answer questions under oath in BBC defamation lawsuit BBC",
+      "rank": 4,
+      "title": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference - CNN",
+      "source": "CNN",
+      "url": "https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkZPVEMxZVdWQ1lVUG5nY0t5RFVwZW9UOXBEUHNqZ2pxc2VITmhabFRaUWVocXJzbmxydlYycTY2dkxFQXdwZksxaUtHb3FCV1pvWGU4dFI4bFdJMFVySEpmdmhTS3VwRFlubW9NVTh6dnl2bG96cjVUdl9RdW4xTQ?oc=5",
+      "published_at": "2026-12-16T01:02:00+00:00",
+      "description": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference CNN 5 Takeaways From the G20 Summit The New York Times 4 takeaways from G20 hosted by Trump PBS See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Some G20 leaders chose not to stay at Trump’s resort: Why that matters Al Jazeera",
+      "description_zh": "Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference CNN 5 Takeaways From the G20 Summit The New York Times 4 takeaways from G20 hosted by Trump PBS See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Some G20 leaders chose not to stay at Trump’s resort: Why that matters Al Jazeera",
       "keywords": [
+        "g20",
+        "takeaways",
         "trump",
-        "defamation",
-        "under",
-        "oath",
-        "case",
+        "corruption",
+        "conference",
+        "pro-putin",
+        "bristles",
         "question",
-        "lawyers",
-        "month",
-        "next",
-        "deposition"
+        "talking",
+        "offers"
       ],
       "keywords_zh": [
+        "g20",
+        "takeaways",
         "特朗普",
-        "defamation",
-        "under",
-        "oath",
-        "case",
+        "corruption",
+        "conference",
+        "pro-putin",
+        "bristles",
         "question",
-        "lawyers",
-        "month",
-        "next",
-        "deposition"
+        "talking",
+        "offers"
       ],
       "category": {
         "en": "Politics and governance",
@@ -254,8 +201,8 @@
       "interpretation": {
         "summary_en": "This story points to a shift in political power, public mandate, or policy direction.",
         "summary_zh": "这条新闻指向政治权力、公众授权或政策方向的变化。",
-        "detailed_en": "Key signals: trump, defamation, under, oath, and case. The available excerpt says: BBC lawyers to question Trump under oath next month in defamation case NPR Trump to Be Deposed in BBC Case in January The New York Times Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January The Guardian Trump set for deposition in his libel suit against BBC Politico Trump agrees to answer questions under oath in BBC defamation lawsuit BBC Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.",
-        "detailed_zh": "关键词信号：特朗普、defamation、under、oath、case。RSS 中文摘要显示：BBC lawyers to question Trump under oath next month in defamation case NPR Trump to Be Deposed in BBC Case in January The New York Times Trump agrees to give deposition in $10bn BBC lawsuit starting 19 January The Guardian Trump set for deposition in his libel suit against BBC Politico Trump agrees to answer questions under oath in BBC defamation lawsuit BBC 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。",
+        "detailed_en": "Key signals: g20, takeaways, trump, corruption, and conference. The available excerpt says: Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference CNN 5 Takeaways From the G20 Summit The New York Times 4 takeaways from G20 hosted by Trump PBS See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Some G20 leaders chose not to stay at Trump’s resort: Why that matters Al Jazeera Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.",
+        "detailed_zh": "关键词信号：g20、takeaways、特朗普、corruption、conference。RSS 中文摘要显示：Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference CNN 5 Takeaways From the G20 Summit The New York Times 4 takeaways from G20 hosted by Trump PBS See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Some G20 leaders chose not to stay at Trump’s resort: Why that matters Al Jazeera 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。",
         "what_to_watch_en": [
           "polling or vote margins",
           "party reactions",
@@ -269,195 +216,248 @@
       }
     },
     {
-      "rank": 6,
-      "title": "Russians attack Kyiv with ballistic missiles: several people killed and injured - Українська правда",
-      "source": "Українська правда",
-      "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTE5DRzNMdEhobzd2UG9UUjJORkI0eWtjeFk1U0w0bFdoV1lCeDRzOGxLUlpoeFFTOW9iZXJGdjNSSEJHUG5BLVNwZmNvTkhhZ1B5akFHRmE2WEpGUFhhdUNqb3BuOTXSAXBBVV95cUxNRXpQdkZnak9aV1VvLU1WaWNDWXlWQWw4dkg3NmEyZUNTZWVQTTVQdlJoNk9MeFk1WV9udnlucVotN3ZVaHo5b1p5Q1pzakIzVmhrejdSQWF6Qm03cnM5bWJyY0dfQzk5UE9YMFpPWncy?oc=5",
-      "published_at": "2026-12-15T20:46:00+00:00",
-      "description": "Russians attack Kyiv with ballistic missiles: several people killed and injured Українська правда Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway The Kyiv Independent Russian missile strikes kill at least seven in Kiev Yahoo Russian missile strike on Kyiv kills seven, including four at a bus stop, as Trump envoys Witkoff and Kushner head back to Ukraine Meduza",
-      "description_zh": "Russians attack Kyiv with ballistic missiles: several people killed and injured Українська правда Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway The Kyiv Independent Russian missile strikes kill at least seven in Kiev Yahoo Russian missile strike on Kyiv kills seven, including four at a bus stop, as Trump envoys Witkoff and Kushner head back to Ukraine Meduza",
+      "rank": 5,
+      "title": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya - AP News",
+      "source": "AP News",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5",
+      "published_at": "2026-12-16T13:21:00+00:00",
+      "description": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser",
+      "description_zh": "Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser",
       "keywords": [
-        "kyiv",
-        "attack",
-        "ballistic",
-        "russians",
-        "missiles",
-        "several",
-        "injured",
-        "russian",
-        "missile",
-        "people"
+        "meat",
+        "hippo",
+        "people",
+        "kenya",
+        "anthrax-infected",
+        "hospital",
+        "others",
+        "kills",
+        "sends",
+        "eating"
       ],
       "keywords_zh": [
-        "kyiv",
-        "袭击",
-        "ballistic",
-        "russians",
-        "missiles",
-        "several",
-        "injured",
-        "俄罗斯",
-        "导弹",
-        "people"
+        "meat",
+        "hippo",
+        "people",
+        "kenya",
+        "anthrax-infected",
+        "hospital",
+        "others",
+        "造成死亡",
+        "sends",
+        "eating"
       ],
       "category": {
-        "en": "Geopolitics and security",
-        "zh": "地缘政治与安全"
+        "en": "Public safety and society",
+        "zh": "公共安全与社会"
       },
       "interpretation": {
-        "summary_en": "This is a security or diplomatic flashpoint with possible cross-border effects.",
-        "summary_zh": "这是一条安全或外交热点新闻，可能产生跨境影响。",
-        "detailed_en": "Key signals: kyiv, attack, ballistic, russians, and missiles. The available excerpt says: Russians attack Kyiv with ballistic missiles: several people killed and injured Українська правда Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway The Kyiv Independent Russian missile strikes kill at least seven in Kiev Yahoo Russian missile strike on Kyiv kills seven, including four at a bus stop, as Trump envoys Witkoff and Kushner head back to Ukraine Meduza Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
-        "detailed_zh": "关键词信号：kyiv、袭击、ballistic、russians、missiles。RSS 中文摘要显示：Russians attack Kyiv with ballistic missiles: several people killed and injured Українська правда Russian missile attack kills seven in Kyiv, Zelenskiy says Moscow hurting peace efforts Reuters Russian ballistic missile attack kills 7, injures another 12, including 4 children in Kyiv as prisoner exchange underway The Kyiv Independent Russian missile strikes kill at least seven in Kiev Yahoo Russian missile strike on Kyiv kills seven, including four at a bus stop, as Trump envoys Witkoff and Kushner head back to Ukraine Meduza 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
+        "summary_en": "This story centers on harm to people, emergency response, or social disruption.",
+        "summary_zh": "这条新闻聚焦人员伤亡、应急处置或社会秩序冲击。",
+        "detailed_en": "Key signals: meat, hippo, people, kenya, and anthrax-infected. The available excerpt says: Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser Read together with the source and timing, the story appears important because The key question is whether authorities can identify causes, prevent recurrence, and support affected communities.",
+        "detailed_zh": "关键词信号：meat、hippo、people、kenya、anthrax-infected。RSS 中文摘要显示：Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser 结合来源与发布时间看，这条新闻值得关注，因为关键问题在于相关部门能否查明原因、防止复发，并支持受影响群体。",
         "what_to_watch_en": [
-          "official responses",
-          "civilian and infrastructure impact",
-          "sanctions or diplomatic talks"
+          "official investigation",
+          "confirmed casualty numbers",
+          "prevention measures"
         ],
         "what_to_watch_zh": [
-          "官方回应",
-          "平民与基础设施影响",
-          "制裁或外交谈判"
+          "官方调查",
+          "确认伤亡数字",
+          "预防措施"
+        ]
+      }
+    },
+    {
+      "rank": 6,
+      "title": "LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' - Fox News",
+      "source": "Fox News",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkxMFpPckZ5Ul9NQkwzMzhaVDJQeHNnazJFNGFOQXR3NzEwVWJpamtQUVVydU9BSVg4M3kxeXVTb3gxWm9Db0JFVGoyOUhHcGo3bGxwOWlFeWVxeXpvTmN3a05jMlYwb2NmWnlOd210ejRqLWJZcnZnTzNZeUhGZ0hWWXlNc0gwbGFvaVYteHRiMnRVUnd5WUlqZEpBLUJNbmZjZk16Q2tNUHV5S1k4Sm5GTm52bXdmV29ELUMxd0phZ9IBxwFBVV95cUxNU2o0NThQRWlhaUlZN1NhdTBLOHUzenlHRlk3clhuV0pmQjdUUnk1V1VjVWRNTm9wOUYwdEMwMExnc3RzdkdfWXE3ZElfcUR3VDViNEJ6TEdmUkgyMk0yb0R5bzJKNGwycmczb1YzTzJWazZ1MXFtSmRpU0pUM0lmcGRxYVFNWGFCS0RJOGwxdmlkeXA3SnNYQmhfRnF3cTVlZDFFaVRGQUw0elZMMlBMMU9XQnJwTkRmRUlWRTVPQ0l1Zk1tTU00?oc=5",
+      "published_at": "2026-12-16T10:00:46+00:00",
+      "description": "LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' Fox News Nithya Raman signs first executive orders as LA mayor, targeting El Niño and tree planting FOX 11 Los Angeles LA Mayor Nithya Raman launches goal of planting 100,000 trees by 2028 Olympics LAist Raman Sworn In as Mayor, Issues Emergency Preparedness Directive Palisadian-Post Raman Launches “Rooted Together” Initiative, Signs Executive Directive to Streamline Tree Planting and Expand Shade Across LA | Mayor Nithya Raman City of Los Angeles (.gov)",
+      "description_zh": "LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' Fox News Nithya Raman signs first executive orders as LA mayor, targeting El Niño and tree planting FOX 11 Los Angeles LA Mayor Nithya Raman launches goal of planting 100,000 trees by 2028 Olympics LAist Raman Sworn In as Mayor, Issues Emergency Preparedness Directive Palisadian-Post Raman Launches “Rooted Together” Initiative, Signs Executive Directive to Streamline Tree Planting and Expand Shade Across LA | Mayor Nithya Raman City of Los Angeles (.gov)",
+      "keywords": [
+        "first",
+        "raman",
+        "city",
+        "fox",
+        "insulting",
+        "socialist",
+        "backfires",
+        "greatest",
+        "mayor's",
+        "danger"
+      ],
+      "keywords_zh": [
+        "first",
+        "raman",
+        "city",
+        "fox",
+        "insulting",
+        "socialist",
+        "backfires",
+        "greatest",
+        "mayor's",
+        "danger"
+      ],
+      "category": {
+        "en": "Technology",
+        "zh": "科技"
+      },
+      "interpretation": {
+        "summary_en": "This story reflects a change in technology, digital infrastructure, platform power, or data risk.",
+        "summary_zh": "这条新闻反映了技术、数字基础设施、平台影响力或数据风险的变化。",
+        "detailed_en": "Key signals: first, raman, city, fox, and insulting. The available excerpt says: LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' Fox News Nithya Raman signs first executive orders as LA mayor, targeting El Niño and tree planting FOX 11 Los Angeles LA Mayor Nithya Raman launches goal of planting 100,000 trees by 2028 Olympics LAist Raman Sworn In as Mayor, Issues Emergency Preparedness Directive Palisadian-Post Raman Launches “Rooted Together” Initiative, Signs Executive Directive to Streamline Tree Planting and Expand Shade Across LA | Mayor Nithya Raman City of Los Angeles (.gov) Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.",
+        "detailed_zh": "关键词信号：first、raman、city、fox、insulting。RSS 中文摘要显示：LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' Fox News Nithya Raman signs first executive orders as LA mayor, targeting El Niño and tree planting FOX 11 Los Angeles LA Mayor Nithya Raman launches goal of planting 100,000 trees by 2028 Olympics LAist Raman Sworn In as Mayor, Issues Emergency Preparedness Directive Palisadian-Post Raman Launches “Rooted Together” Initiative, Signs Executive Directive to Streamline Tree Planting and Expand Shade Across LA | Mayor Nithya Raman City of Los Angeles (.gov) 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。",
+        "what_to_watch_en": [
+          "regulatory reaction",
+          "enterprise adoption",
+          "security or privacy consequences"
+        ],
+        "what_to_watch_zh": [
+          "监管反应",
+          "企业采用情况",
+          "安全或隐私后果"
         ]
       }
     },
     {
       "rank": 7,
-      "title": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident - AP News",
-      "source": "AP News",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQVzBOckhRdDVBYXdSWkRCUWVCVjNBLTNHcHFtQUtXekZESjRyLTFLMjJHbFp6X0Z0XzI5M0MzM3NKOXFpLXljemlPbmxIcjVxQ2U1X0hERGdCNjliamlzdFU1b0V0UjlyZEMySDFmNzdQNVNIQXJzMG9pN3BwellpZy16SGVfcUFYai1zdmhDdFJkS1NRSkdwVldRN2NqNUNLZHdJUFdsR05feWFzSURjVA?oc=5",
-      "published_at": "2026-12-15T20:45:00+00:00",
-      "description": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident AP News Full dashcam video shows San Francisco educator Olivia Kim Quinn followed, threatened to kill CBP officer before fatal shooting ABC7 Bay Area San Francisco teacher threatened to kill federal officer in fatal road rage confrontation NBC News What we know about Olivia Quinn’s fatal shooting in San Francisco KTVU Woman fatally shot by off-duty CBP officer yelled 'I'm going to kill you,' dashcam video shows ABC News - Breaking News, Latest News and Videos",
-      "description_zh": "Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident AP News Full dashcam video shows San Francisco educator Olivia Kim Quinn followed, threatened to kill CBP officer before fatal shooting ABC7 Bay Area San Francisco teacher threatened to kill federal officer in fatal road rage confrontation NBC News What we know about Olivia Quinn’s fatal shooting in San Francisco KTVU Woman fatally shot by off-duty CBP officer yelled 'I'm going to kill you,' dashcam video shows ABC News - Breaking News, Latest News and Videos",
+      "title": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer - NPR",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlRfeUtkWXVDNDlkcWcxYWppQzlOQXE0MFFjUHV5MjF0Q3pQUzYtQW1odHl0bXQtQXRlOXN5c2QyUE9JOEEzR0NWVzlxU25hQTRFREMxbzU1ZkU5cWZTQV9yb2diaTFFYVZneXNPd3FMWm1oQ0RTUzM5eFZlLU1JRmViRQ?oc=5",
+      "published_at": "2026-12-16T10:00:00+00:00",
+      "description": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News",
+      "description_zh": "'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News",
       "keywords": [
-        "francisco",
-        "san",
-        "shooting",
-        "fatally",
-        "before",
-        "woman",
-        "road",
-        "rage",
-        "incident",
-        "driver"
+        "pentagon-funded",
+        "screwed-up",
+        "situation",
+        "secretive",
+        "customer",
+        "lutnick",
+        "firm",
+        "tied",
+        "perspectives",
+        "headlines"
       ],
       "keywords_zh": [
-        "francisco",
-        "san",
-        "shooting",
-        "fatally",
-        "before",
-        "woman",
-        "road",
-        "rage",
-        "incident",
-        "driver"
+        "pentagon-funded",
+        "screwed-up",
+        "situation",
+        "secretive",
+        "customer",
+        "lutnick",
+        "firm",
+        "tied",
+        "perspectives",
+        "headlines"
       ],
       "category": {
-        "en": "Economy and markets",
-        "zh": "经济与市场"
+        "en": "Global affairs",
+        "zh": "全球事务"
       },
       "interpretation": {
-        "summary_en": "This story is tied to business conditions, financial expectations, or the cost of goods and capital.",
-        "summary_zh": "这条新闻与商业环境、金融预期或商品与资金成本相关。",
-        "detailed_en": "Key signals: francisco, san, shooting, fatally, and before. The available excerpt says: Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident AP News Full dashcam video shows San Francisco educator Olivia Kim Quinn followed, threatened to kill CBP officer before fatal shooting ABC7 Bay Area San Francisco teacher threatened to kill federal officer in fatal road rage confrontation NBC News What we know about Olivia Quinn’s fatal shooting in San Francisco KTVU Woman fatally shot by off-duty CBP officer yelled 'I'm going to kill you,' dashcam video shows ABC News - Breaking News, Latest News and Videos Read together with the source and timing, the story appears important because The practical effect may show up through investor sentiment, supply chains, company earnings, consumer prices, or central-bank expectations.",
-        "detailed_zh": "关键词信号：francisco、san、shooting、fatally、before。RSS 中文摘要显示：Driver said he feared for his life before fatally shooting woman in San Francisco road rage incident AP News Full dashcam video shows San Francisco educator Olivia Kim Quinn followed, threatened to kill CBP officer before fatal shooting ABC7 Bay Area San Francisco teacher threatened to kill federal officer in fatal road rage confrontation NBC News What we know about Olivia Quinn’s fatal shooting in San Francisco KTVU Woman fatally shot by off-duty CBP officer yelled 'I'm going to kill you,' dashcam video shows ABC News - Breaking News, Latest News and Videos 结合来源与发布时间看，这条新闻值得关注，因为实际影响可能体现在投资者情绪、供应链、企业盈利、消费价格或央行预期上。",
+        "summary_en": "This story is drawing attention because it may signal a broader public concern or changing global trend.",
+        "summary_zh": "这条新闻受到关注，可能说明某个公共议题或全球趋势正在变化。",
+        "detailed_en": "Key signals: pentagon-funded, screwed-up, situation, secretive, and customer. The available excerpt says: 'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News Read together with the source and timing, the story appears important because Its importance depends on whether it develops into policy action, market reaction, diplomatic response, or wider social debate.",
+        "detailed_zh": "关键词信号：pentagon-funded、screwed-up、situation、secretive、customer。RSS 中文摘要显示：'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News 结合来源与发布时间看，这条新闻值得关注，因为它的重要性取决于后续是否演变为政策行动、市场反应、外交回应或更广泛的社会讨论。",
         "what_to_watch_en": [
-          "price movements",
-          "company and government guidance",
-          "second-round supply-chain effects"
+          "follow-up reporting",
+          "official statements",
+          "regional or market reaction"
         ],
         "what_to_watch_zh": [
-          "价格变化",
-          "企业与政府指引",
-          "供应链二次影响"
+          "后续报道",
+          "官方声明",
+          "地区或市场反应"
         ]
       }
     },
     {
       "rank": 8,
-      "title": "Russia and Ukraine to conduct the biggest prisoner swap of the war - CNN",
-      "source": "CNN",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFBIM3hmeFBlbWdxMTIxVWZWWjhUQ0dSQUpFbDRFT1NCMnB0Q1FpRU1pLTIxQlgyUVN5Ty1fQV9BbzhnbWloUS1vS015RzF3YkliSll3S096UGZEbUJlamozdnJBdTlZWVVOamIwRHY1NWJJdzN6b3pmMFlB?oc=5",
-      "published_at": "2026-12-15T09:58:26+00:00",
-      "description": "Russia and Ukraine to conduct the biggest prisoner swap of the war CNN Russia and Ukraine begin the biggest prisoner swap of the war CNN Russia and Ukraine exchange 500 prisoners in first stage of 3,404-person swap KOMO Russia and Ukraine to exchange record 3,400 prisoners over two days The Guardian Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border CBS News",
-      "description_zh": "Russia and Ukraine to conduct the biggest prisoner swap of the war CNN Russia and Ukraine begin the biggest prisoner swap of the war CNN Russia and Ukraine exchange 500 prisoners in first stage of 3,404-person swap KOMO Russia and Ukraine to exchange record 3,400 prisoners over two days The Guardian Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border CBS News",
+      "title": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack - Reuters",
+      "source": "Reuters",
+      "url": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5",
+      "published_at": "2026-12-16T06:09:03+00:00",
+      "description": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack Reuters Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians AP News Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians Al Jazeera Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing NDTV Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Mining.com",
+      "description_zh": "Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack Reuters Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians AP News Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians Al Jazeera Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing NDTV Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Mining.com",
       "keywords": [
-        "ukraine",
-        "russia",
-        "prisoner",
-        "swap",
-        "biggest",
-        "war",
-        "conduct",
-        "exchange",
-        "prisoners",
-        "begin"
+        "civilians",
+        "pakistan",
+        "militants",
+        "attack",
+        "soldier",
+        "barrick",
+        "kill",
+        "days",
+        "mine",
+        "separatists"
       ],
       "keywords_zh": [
-        "乌克兰",
-        "俄罗斯",
-        "prisoner",
-        "swap",
-        "biggest",
-        "战争",
-        "conduct",
-        "exchange",
-        "prisoners",
-        "begin"
+        "civilians",
+        "pakistan",
+        "militants",
+        "袭击",
+        "soldier",
+        "barrick",
+        "kill",
+        "days",
+        "mine",
+        "separatists"
       ],
       "category": {
-        "en": "Geopolitics and security",
-        "zh": "地缘政治与安全"
+        "en": "Climate, environment, and safety",
+        "zh": "气候、环境与安全"
       },
       "interpretation": {
-        "summary_en": "This is a security or diplomatic flashpoint with possible cross-border effects.",
-        "summary_zh": "这是一条安全或外交热点新闻，可能产生跨境影响。",
-        "detailed_en": "Key signals: ukraine, russia, prisoner, swap, and biggest. The available excerpt says: Russia and Ukraine to conduct the biggest prisoner swap of the war CNN Russia and Ukraine begin the biggest prisoner swap of the war CNN Russia and Ukraine exchange 500 prisoners in first stage of 3,404-person swap KOMO Russia and Ukraine to exchange record 3,400 prisoners over two days The Guardian Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border CBS News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
-        "detailed_zh": "关键词信号：乌克兰、俄罗斯、prisoner、swap、biggest。RSS 中文摘要显示：Russia and Ukraine to conduct the biggest prisoner swap of the war CNN Russia and Ukraine begin the biggest prisoner swap of the war CNN Russia and Ukraine exchange 500 prisoners in first stage of 3,404-person swap KOMO Russia and Ukraine to exchange record 3,400 prisoners over two days The Guardian Russia and Ukraine begin 2-day U.S.-mediated prisoner exchange at Belarus border CBS News 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
+        "summary_en": "This story concerns environmental risk, infrastructure safety, or public emergency response.",
+        "summary_zh": "这条新闻关系到环境风险、基础设施安全或公共应急响应。",
+        "detailed_en": "Key signals: civilians, pakistan, militants, attack, and soldier. The available excerpt says: Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack Reuters Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians AP News Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians Al Jazeera Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing NDTV Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Mining.com Read together with the source and timing, the story appears important because The impact can extend beyond the immediate location through insurance costs, infrastructure checks, public safety rules, or energy policy.",
+        "detailed_zh": "关键词信号：civilians、pakistan、militants、袭击、soldier。RSS 中文摘要显示：Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack Reuters Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians AP News Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians Al Jazeera Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing NDTV Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Mining.com 结合来源与发布时间看，这条新闻值得关注，因为影响可能超出事发地本身，延伸到保险成本、基础设施检查、公共安全规则或能源政策。",
         "what_to_watch_en": [
-          "official responses",
-          "civilian and infrastructure impact",
-          "sanctions or diplomatic talks"
+          "damage assessment",
+          "public safety advisories",
+          "policy or infrastructure reviews"
         ],
         "what_to_watch_zh": [
-          "官方回应",
-          "平民与基础设施影响",
-          "制裁或外交谈判"
+          "损害评估",
+          "公共安全提示",
+          "政策或基础设施复盘"
         ]
       }
     },
     {
       "rank": 9,
-      "title": "Lutnick blames Biden as US senators scrutinize his China chip record - Reuters",
-      "source": "Reuters",
-      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxPZ1A4TUZyTldtMHJnQ2UwNDB1Z240OE9TQ0p3V1NadlNSeXhUdmpidElfc0pIdVBxZUVSWDdyTFQwbGNRZXVEMU5qSENPdGN6Zms4LURBT3B5YlNEV0lTSHltV0QtQlJra0N3WlhoTU5sOVlHc1dsR1BkY3p1Vm5welFGLWV2aGlGYzMyeXFvRjJiZDZmU0VSVVloOHZtSlBXV2RYRjNBUjFMQW9USnRKeUlqNWt4QTlzcHc?oc=5",
-      "published_at": "2026-12-15T20:42:48+00:00",
-      "description": "Lutnick blames Biden as US senators scrutinize his China chip record Reuters Lutnick attorney points finger at Treasury in Nvidia scandal Politico Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China PBS Ty Cobb predicts Lutnick will resign or be fired after testimony The Hill Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal NBC News",
-      "description_zh": "Lutnick blames Biden as US senators scrutinize his China chip record Reuters Lutnick attorney points finger at Treasury in Nvidia scandal Politico Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China PBS Ty Cobb predicts Lutnick will resign or be fired after testimony The Hill Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal NBC News",
+      "title": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner - Bloomberg.com",
+      "source": "Bloomberg.com",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5",
+      "published_at": "2026-12-16T10:13:04+00:00",
+      "description": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News Trump tells Xi U.S. is willing to export more chips to China, Xinhua says CNBC G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida",
+      "description_zh": "China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News Trump tells Xi U.S. is willing to export more chips to China, Xinhua says CNBC G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida",
       "keywords": [
-        "lutnick",
         "china",
-        "chip",
-        "scrutinize",
-        "senators",
-        "blames",
-        "record",
-        "biden",
-        "his",
-        "scandal"
+        "trump",
+        "chips",
+        "dinner",
+        "vowed",
+        "cooperate",
+        "com",
+        "g20",
+        "nbc",
+        "semiconductor"
       ],
       "keywords_zh": [
-        "lutnick",
         "中国",
-        "chip",
-        "scrutinize",
-        "senators",
-        "blames",
-        "record",
-        "biden",
-        "his",
-        "scandal"
+        "特朗普",
+        "chips",
+        "dinner",
+        "vowed",
+        "cooperate",
+        "com",
+        "g20",
+        "nbc",
+        "semiconductor"
       ],
       "category": {
         "en": "Geopolitics and security",
@@ -466,8 +466,8 @@
       "interpretation": {
         "summary_en": "This is a security or diplomatic flashpoint with possible cross-border effects.",
         "summary_zh": "这是一条安全或外交热点新闻，可能产生跨境影响。",
-        "detailed_en": "Key signals: lutnick, china, chip, scrutinize, and senators. The available excerpt says: Lutnick blames Biden as US senators scrutinize his China chip record Reuters Lutnick attorney points finger at Treasury in Nvidia scandal Politico Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China PBS Ty Cobb predicts Lutnick will resign or be fired after testimony The Hill Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal NBC News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
-        "detailed_zh": "关键词信号：lutnick、中国、chip、scrutinize、senators。RSS 中文摘要显示：Lutnick blames Biden as US senators scrutinize his China chip record Reuters Lutnick attorney points finger at Treasury in Nvidia scandal Politico Gina Raimondo says Lutnick 'unwound' safeguards against AI chip exports to China PBS Ty Cobb predicts Lutnick will resign or be fired after testimony The Hill Sen. John Kennedy says more Trump administration officials may be asked to testify about Nvidia scandal NBC News 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
+        "detailed_en": "Key signals: china, trump, chips, dinner, and vowed. The available excerpt says: China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News Trump tells Xi U.S. is willing to export more chips to China, Xinhua says CNBC G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
+        "detailed_zh": "关键词信号：中国、特朗普、chips、dinner、vowed。RSS 中文摘要显示：China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News Trump tells Xi U.S. is willing to export more chips to China, Xinhua says CNBC G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
         "what_to_watch_en": [
           "official responses",
           "civilian and infrastructure impact",
@@ -482,54 +482,54 @@
     },
     {
       "rank": 10,
-      "title": "Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years - The Times of India",
-      "source": "The Times of India",
-      "url": "https://news.google.com/rss/articles/CBMigwJBVV95cUxNajJDbllqLTFzbDZUNEFOS2xrU09HZTNBMUwwb1dYVjI2TlVMR1NKeHBVSXl3bEQwMXk0ZTZzYW95eTkzMi14bGJ5ZzVHSmphUG5jZkRFNlJ0dmVjNXFmWkxMamJ3RHVrWUswUEg1V3ZsSC1JdFFQb0YzNjM5X0FiSkhlWHlhc3ZNNV9xVUtGeWMyR2dSeTFDaGxOYV9TVlhuTkZsdHVRX3dFNU83cEpibzJVMnFWT056T1VQR1JOZXhuZURtX0FxV1lodVgwV3VIMzM5UkFWSkxMa2dUa2FBYzlEekh3bW1aT05DbGNfem0tcU9LTF83YWxSeGZRWEdGYXkw0gGIAkFVX3lxTE5EMlA2ZUd0OHlVWkhVMUJpVHF0LUhLMnJ1M24zcWZ0VHJzcU9qby1CNHBwVU9vWVVrV2c3blF2OVY0UmJ5TEdGcjFBc0tIaVJ3LTlCTHhRdGsycWMybjMtNDdHWk0wb3VCZFlvYWoxdEtyQzd4bVpUTUNjbDNrYnktZS1GTUNtcUZxOW56Q21XMTU2WUVUOG5ZbHZHRHZCa1g3bGlPWFdDazBOU1cwa3ZpWWRneDBub1gzYnJaSFFSMVVtVk1GZVg0bjNzTlVFMlZKV1liZDZLVTRvaGo2WnVLOEt1b1h1c2FJMXpoR3JvQnpPd3d0THRJTE1rYTVqeHdOSFIzZkVfWg?oc=5",
-      "published_at": "2026-12-15T10:39:00+00:00",
-      "description": "Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years The Times of India 51 Russian Workers Reported Dead at Rosatom’s Nuclear Power Plant Project in Bangladesh UNITED24 Media Four Russians working on Bangladesh’s first nuclear power plant have died in just 20 days. More than 50 have died since construction began in 2018. Meduza Suicides, heart attacks, and clusters of deaths: The Insider investigates why Russians keep dying at Rosatom’s nuclear project in Bangladesh https://theins.press/en Medical specialists to arrive in Rooppur on charter flight from Russia after three deaths in 10 days The Business Standard",
-      "description_zh": "Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years The Times of India 51 Russian Workers Reported Dead at Rosatom’s Nuclear Power Plant Project in Bangladesh UNITED24 Media Four Russians working on Bangladesh’s first nuclear power plant have died in just 20 days. More than 50 have died since construction began in 2018. Meduza Suicides, heart attacks, and clusters of deaths: The Insider investigates why Russians keep dying at Rosatom’s nuclear project in Bangladesh https://theins.press/en Medical specialists to arrive in Rooppur on charter flight from Russia after three deaths in 10 days The Business Standard",
+      "title": "Rescuers in India race to reach dozens trapped underground after mine blast - NPR",
+      "source": "NPR",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNNVlRJeS0td2lCd1UtLTZoSUQ1b3l1dTQzVEsyWmZOcXV5WVdWR1QtLUpicUFtR2pQOXlkaVZOMGh6bUVfZEppYXJadEpTVFJzN3F2bWl1OTlUcWhTeWtKZjZVNkFOeUZXa2VqRFNHSnRzMVZ6WFZpTlE2THpSdnZ0b3RZRE5qWk5JUEdjZGdicV95Qk9nSmRGRE5DZDdkUjNLZHlUQjJOVkE1RjZaNzFGN3MyU01Zbnc?oc=5",
+      "published_at": "2026-12-15T13:58:16+00:00",
+      "description": "Rescuers in India race to reach dozens trapped underground after mine blast NPR Dangerous Gases Impede Scramble to Save Trapped Indian Miners WSJ DNA tests to be conducted to identify decomposed bodies recovered from blast-hit mine: Bengal CM Deccan Herald 'Rescue Teams' Progress Is Commendable': Tunnel Expert Arnold Dix Enroute To Asansol Blast Site ETV Bharat Bengal scales down film festival inauguration, other events in view of mine tragedy ThePrint",
+      "description_zh": "Rescuers in India race to reach dozens trapped underground after mine blast NPR Dangerous Gases Impede Scramble to Save Trapped Indian Miners WSJ DNA tests to be conducted to identify decomposed bodies recovered from blast-hit mine: Bengal CM Deccan Herald 'Rescue Teams' Progress Is Commendable': Tunnel Expert Arnold Dix Enroute To Asansol Blast Site ETV Bharat Bengal scales down film festival inauguration, other events in view of mine tragedy ThePrint",
       "keywords": [
-        "bangladesh",
-        "nuclear",
-        "deaths",
-        "plant",
-        "days",
-        "reported",
-        "russian",
-        "workers",
-        "three",
-        "years"
+        "mine",
+        "trapped",
+        "blast",
+        "underground",
+        "rescuers",
+        "dozens",
+        "india",
+        "reach",
+        "race",
+        "bengal"
       ],
       "keywords_zh": [
-        "bangladesh",
-        "核",
-        "死亡",
-        "设施",
-        "days",
-        "reported",
-        "俄罗斯",
-        "workers",
-        "three",
-        "years"
+        "mine",
+        "trapped",
+        "blast",
+        "underground",
+        "rescuers",
+        "dozens",
+        "india",
+        "reach",
+        "race",
+        "bengal"
       ],
       "category": {
-        "en": "Geopolitics and security",
-        "zh": "地缘政治与安全"
+        "en": "Technology",
+        "zh": "科技"
       },
       "interpretation": {
-        "summary_en": "This is a security or diplomatic flashpoint with possible cross-border effects.",
-        "summary_zh": "这是一条安全或外交热点新闻，可能产生跨境影响。",
-        "detailed_en": "Key signals: bangladesh, nuclear, deaths, plant, and days. The available excerpt says: Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years The Times of India 51 Russian Workers Reported Dead at Rosatom’s Nuclear Power Plant Project in Bangladesh UNITED24 Media Four Russians working on Bangladesh’s first nuclear power plant have died in just 20 days. More than 50 have died since construction began in 2018. Meduza Suicides, heart attacks, and clusters of deaths: The Insider investigates why Russians keep dying at Rosatom’s nuclear project in Bangladesh https://theins.press/en Medical specialists to arrive in Rooppur on charter flight from Russia after three deaths in 10 days The Business Standard Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.",
-        "detailed_zh": "关键词信号：bangladesh、核、死亡、设施、days。RSS 中文摘要显示：Three Russian workers die at Bangladesh nuclear plant in 10 days; 51 deaths reported in 9 years The Times of India 51 Russian Workers Reported Dead at Rosatom’s Nuclear Power Plant Project in Bangladesh UNITED24 Media Four Russians working on Bangladesh’s first nuclear power plant have died in just 20 days. More than 50 have died since construction began in 2018. Meduza Suicides, heart attacks, and clusters of deaths: The Insider investigates why Russians keep dying at Rosatom’s nuclear project in Bangladesh https://theins.press/en Medical specialists to arrive in Rooppur on charter flight from Russia after three deaths in 10 days The Business Standard 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。",
+        "summary_en": "This story reflects a change in technology, digital infrastructure, platform power, or data risk.",
+        "summary_zh": "这条新闻反映了技术、数字基础设施、平台影响力或数据风险的变化。",
+        "detailed_en": "Key signals: mine, trapped, blast, underground, and rescuers. The available excerpt says: Rescuers in India race to reach dozens trapped underground after mine blast NPR Dangerous Gases Impede Scramble to Save Trapped Indian Miners WSJ DNA tests to be conducted to identify decomposed bodies recovered from blast-hit mine: Bengal CM Deccan Herald 'Rescue Teams' Progress Is Commendable': Tunnel Expert Arnold Dix Enroute To Asansol Blast Site ETV Bharat Bengal scales down film festival inauguration, other events in view of mine tragedy ThePrint Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.",
+        "detailed_zh": "关键词信号：mine、trapped、blast、underground、rescuers。RSS 中文摘要显示：Rescuers in India race to reach dozens trapped underground after mine blast NPR Dangerous Gases Impede Scramble to Save Trapped Indian Miners WSJ DNA tests to be conducted to identify decomposed bodies recovered from blast-hit mine: Bengal CM Deccan Herald 'Rescue Teams' Progress Is Commendable': Tunnel Expert Arnold Dix Enroute To Asansol Blast Site ETV Bharat Bengal scales down film festival inauguration, other events in view of mine tragedy ThePrint 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。",
         "what_to_watch_en": [
-          "official responses",
-          "civilian and infrastructure impact",
-          "sanctions or diplomatic talks"
+          "regulatory reaction",
+          "enterprise adoption",
+          "security or privacy consequences"
         ],
         "what_to_watch_zh": [
-          "官方回应",
-          "平民与基础设施影响",
-          "制裁或外交谈判"
+          "监管反应",
+          "企业采用情况",
+          "安全或隐私后果"
         ]
       }
     }
