@@ -10,155 +10,155 @@ The workflow uses public RSS feeds, writes the latest result to `data/latest.jso
 
 ## Latest Top 10 / 最新前十热点
 
-Generated at `2026-12-16T15:00:12+00:00` UTC.
+Generated at `2026-12-17T10:43:57+00:00` UTC.
 
-### 1. [Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine - NBC News](https://news.google.com/rss/articles/CBMiuAFBVV95cUxQSUZHSy13SVd1TGloWWV3M2M0dk5RVEJYYWgzN2tvWURrd3kzY19wZWk4Uzk1MmI3bC1iVTczUGFQemUxYVZ5VlhDa0JLMGtLdjBhSkZXdHhPNU9QcWpFRndtUUZmS2pFSWhoMGpvUTdwVmpXTmF5amtMQW9kNUtIMVZSaXgtY2x5ekNZRGdlYmpWOGRDeUhfeDJWNGh6YUM2MGlEREVwSWVKRTg4WTRQOW9rd0tCMklW?oc=5)
+### 1. [Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote - The New York Times](https://news.google.com/rss/articles/CBMiqwFBVV95cUxQcTg1WDE5eWpPQWV4ZGpyVFdKUXlJQVB4Q0RDSmM5TmdoYmJEamhiLUtUeVRrbmNVeHZhTnBnNkJiaHZiZHRmN2VKMnh0eEtuM2UyT0ljSVpUUjV5M2NwWndidkZYdlduaDRCZ3p3REpqMXoxSmFyWHhzRUNMNXJ2T0VkdzdPZEY4c2JneVlJYXdMM0hubnpNRHRQNTFTRHFLa3p0UWFzMWdWdXM?oc=5)
 
-- Source / 来源: NBC News. Published: `2026-12-16T13:45:14+00:00`.
-- Keywords / 关键词: ukraine, swap, russia, prisoner, envoys, oversee, largest, dismays, warmth, trump
-- 中文关键词: 乌克兰、swap、俄罗斯、prisoner、envoys、oversee、largest、dismays、warmth、特朗普
-- Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner witness major prisoner swap between Russia and Ukraine CNN Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Russia and Ukraine Swap Record Number of POWs The New York Times Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com
-- RSS 中文摘要: Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner witness major prisoner swap between Russia and Ukraine CNN Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Russia and Ukraine Swap Record Number of POWs The New York Times Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com
-- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
-- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: ukraine, swap, russia, prisoner, and envoys. The available excerpt says: Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner witness major prisoner swap between Russia and Ukraine CNN Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Russia and Ukraine Swap Record Number of POWs The New York Times Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：乌克兰、swap、俄罗斯、prisoner、envoys。RSS 中文摘要显示：Trump envoys oversee war’s largest prisoner swap even as U.S. warmth with Russia dismays Ukraine NBC News Witkoff and Kushner witness major prisoner swap between Russia and Ukraine CNN Russia and Ukraine swap 502 prisoners on each side in deal overseen by US envoys, officials say AP News Russia and Ukraine Swap Record Number of POWs The New York Times Ukraine updates: Kushner hails record prisoner swap after Russian strikes kill at least seven in Kyiv DW.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
-- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
-- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
-
-### 2. [Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ - MPR News](https://news.google.com/rss/articles/CBMiwwFBVV95cUxPeEpZTU45TWh2akVPSWZLcjFDbnh1a2h5Q2hxaWl6TmtRNmVKMXd1ckZEVVdtNkNoMm44dW9YYkVPa1RWTmZiYi1ldFFiUTdleS1nMXBfaG5tZnBzZHpqaktvcmxSeWRLS0cxOGg1SlF4R2tkWExVczIwVFAwanFvT0N4cDdRTWd3cl9VOTdrV0Z6M1IzcjFCTUhta0dqbllOWTlfZ2xIUGFPdzFCRTBvazkxR2M2RlZFMnRzSUhtRWVLVHM?oc=5)
-
-- Source / 来源: MPR News. Published: `2026-12-16T10:00:00+00:00`.
-- Keywords / 关键词: pretti, alex, murder, agent, federal, witness, killing, charges, justice, filmed
-- 中文关键词: pretti、alex、murder、agent、federal、witness、造成死亡、charges、justice、filmed
-- Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Nationwide warrant out for immigration agent in Alex Pretti death USA Today Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’ NBC News Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR
-- RSS 中文摘要: Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Nationwide warrant out for immigration agent in Alex Pretti death USA Today Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’ NBC News Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR
-- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
-- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: pretti, alex, murder, agent, and federal. The available excerpt says: Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Nationwide warrant out for immigration agent in Alex Pretti death USA Today Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’ NBC News Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：pretti、alex、murder、agent、federal。RSS 中文摘要显示：Witness who filmed killing of Alex Pretti calls murder charges against federal agent ‘justice’ MPR News Pretti Case Will Be a Battle Over State vs. Federal Rights The New York Times Nationwide warrant out for immigration agent in Alex Pretti death USA Today Immigration agent charged with Alex Pretti’s murder referred to protests as ‘a well-funded criminal conspiracy’ NBC News Officer charged with murder in death of Alex Pretti. And, takeaways from G20 NPR 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
-- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
-- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
-
-### 3. [Putin gets a platform, Trump comes under scrutiny over G20 at Doral - USA Today](https://news.google.com/rss/articles/CBMimgFBVV95cUxPVnRMZldBcUtlVTZIOHVPMVlJZk56czRTa2pSeVRqRGVnU1VmX2xsOXZfcVRfV09wQU84aDRiV2dnNXdMZVp1V2hRdTNMS0dtRGRyM0Rsd1ZBU3FuNGhaWDgtckNMcVl1UUhvSUtzNEpoWnQ0RUQ5eHJMeVl2ZWM4R0dHSjhSMWVsRjNqcmgwenJ4cVc5ZUlKampB?oc=5)
-
-- Source / 来源: USA Today. Published: `2026-12-16T10:07:00+00:00`.
-- Keywords / 关键词: putin, g20, trump, platform, scrutiny, comes, under, doral, today, gets
-- 中文关键词: putin、g20、特朗普、platform、scrutiny、comes、under、doral、today、gets
-- Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ Al Jazeera
-- RSS 中文摘要: Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ Al Jazeera
-- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
-- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: putin, g20, trump, platform, and scrutiny. The available excerpt says: Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ Al Jazeera Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：putin、g20、特朗普、platform、scrutiny。RSS 中文摘要显示：Putin gets a platform, Trump comes under scrutiny over G20 at Doral USA Today Putin Joined the G20 by Video. Then His Phantom Haunted the Summit. The New York Times Disagreements on Ukraine on display as world leaders meet at Trump resort The Washington Post Burnham Is Absolutely Right About Russia’s ‘Strategic Defeat’ Bloomberg.com Full speech: Putin tells G20 Ukraine war was not an ‘invasion’ Al Jazeera 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
-- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
-- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
-
-### 4. [Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference - CNN](https://news.google.com/rss/articles/CBMigAFBVV95cUxPTkZPVEMxZVdWQ1lVUG5nY0t5RFVwZW9UOXBEUHNqZ2pxc2VITmhabFRaUWVocXJzbmxydlYycTY2dkxFQXdwZksxaUtHb3FCV1pvWGU4dFI4bFdJMFVySEpmdmhTS3VwRFlubW9NVTh6dnl2bG96cjVUdl9RdW4xTQ?oc=5)
-
-- Source / 来源: CNN. Published: `2026-12-16T01:02:00+00:00`.
-- Keywords / 关键词: g20, takeaways, trump, corruption, conference, pro-putin, bristles, question, talking, offers
-- 中文关键词: g20、takeaways、特朗普、corruption、conference、pro-putin、bristles、question、talking、offers
+- Source / 来源: The New York Times. Published: `2026-12-17T09:59:35+00:00`.
+- Keywords / 关键词: duterte, philippine, president, sara, vice, impeachment, convicted, vote, unexplained, philippines
+- 中文关键词: 杜特尔特、菲律宾、总统、萨拉、副、弹劾、被定罪的、投票、无法解释的
 - Category / 分类: Politics and governance / 政治与治理
-- RSS Excerpt / RSS 摘要: Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference CNN 5 Takeaways From the G20 Summit The New York Times 4 takeaways from G20 hosted by Trump PBS See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Some G20 leaders chose not to stay at Trump’s resort: Why that matters Al Jazeera
-- RSS 中文摘要: Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference CNN 5 Takeaways From the G20 Summit The New York Times 4 takeaways from G20 hosted by Trump PBS See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Some G20 leaders chose not to stay at Trump’s resort: Why that matters Al Jazeera
+- RSS Excerpt / RSS 摘要: Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote The New York Times Philippine senators find Sara Duterte guilty of having unexplained wealth NPR Philippine Vice President Sara Duterte is impeached and barred from running for president CNN Live: Philippines Vice President Sara Duterte convicted in impeachment trial and removed from office Reuters Duterte Ouster Upends Philippine Politics as Economic Woes Deepen Bloomberg.com
+- RSS 中文摘要: 菲律宾副总统萨拉·杜特尔特在弹劾投票中被定罪 《纽约时报》 菲律宾参议员发现萨拉·杜特尔特犯有不明财富罪 NPR 菲律宾副总统萨拉·杜特尔特被弹劾并被禁止竞选总统 CNN Live：菲律宾副总统萨拉·杜特尔特在弹劾审判中被定罪并被免职 路透社 杜特尔特罢免颠覆了菲律宾政治，经济困境加深 Bloomberg.com
 - EN Summary: This story points to a shift in political power, public mandate, or policy direction.
 - 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
-- EN Detailed Reading: Key signals: g20, takeaways, trump, corruption, and conference. The available excerpt says: Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference CNN 5 Takeaways From the G20 Summit The New York Times 4 takeaways from G20 hosted by Trump PBS See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Some G20 leaders chose not to stay at Trump’s resort: Why that matters Al Jazeera Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
-- 中文详细解读: 关键词信号：g20、takeaways、特朗普、corruption、conference。RSS 中文摘要显示：Trump bristles at corruption question and offers a big pro-Putin talking point: Takeaways from his G20 news conference CNN 5 Takeaways From the G20 Summit The New York Times 4 takeaways from G20 hosted by Trump PBS See the Heads of State and Tech Titans Who Attended the G-20 Dinner at Mar-a-Lago WSJ Some G20 leaders chose not to stay at Trump’s resort: Why that matters Al Jazeera 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN Detailed Reading: Key signals: duterte, philippine, president, sara, and vice. The available excerpt says: Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote The New York Times Philippine senators find Sara Duterte guilty of having unexplained wealth NPR Philippine Vice President Sara Duterte is impeached and barred from running for president CNN Live: Philippines Vice President Sara Duterte convicted in impeachment trial and removed from office Reuters Duterte Ouster Upends Philippine Politics as Economic Woes Deepen Bloomberg.com Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：杜特尔特、菲律宾、总统、萨拉、副。RSS 中文摘要显示：菲律宾副总统萨拉·杜特尔特在弹劾投票中被定罪 《纽约时报》 菲律宾参议员发现萨拉·杜特尔特犯有不明财富罪 NPR 菲律宾副总统萨拉·杜特尔特被弹劾并被禁止竞选总统 CNN Live：菲律宾副总统萨拉·杜特尔特在弹劾审判中被定罪并被免职 路透社 杜特尔特罢免颠覆了菲律宾政治，经济困境加深 Bloomberg.com 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
 - EN What to watch: polling or vote margins; party reactions; policy promises after the result
 - 后续关注: 民调或票差；党派反应；结果后的政策承诺
 
-### 5. [Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya - AP News](https://news.google.com/rss/articles/CBMiqAFBVV95cUxQRVpPZWxzV0JVTEFmdE5TczJjMVk1MWdfS1lraU4tcW9XV3RCdFdVQ2FkcWlibWRDTy1xUm14dkt3Q1AzbHpkaW5ISGstUGtJeFFOM1B2WXdNOXgtT0dKMzI5VU5OM0F5X0UtSGJJVzZKTzNwSVh3Z1pDMngwb1RmaXdXZ3NrdG9Pbjk4Mjh2WmpPdWFfcTd6dTZDTjk1YlR6RVVvRGh2WE0?oc=5)
+### 2. [Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law - The New York Times](https://news.google.com/rss/articles/CBMiekFVX3lxTE1oRk9xTmdvbHlZMGV1Q2lIdV9JUDJCWlpWd3RjcXUyQkJ5ZmRsMTBjTjJyLUJmd0dzaGdNbWZGS1BRMnUwM1pfRDdtaVM3RllmTFFRTG80dVd3ZV9JWDB1aXIzZjd1Y05Nc2llbFJHOXNnWURzTFkwUFRn?oc=5)
 
-- Source / 来源: AP News. Published: `2026-12-16T13:21:00+00:00`.
-- Keywords / 关键词: meat, hippo, people, kenya, anthrax-infected, hospital, others, kills, sends, eating
-- 中文关键词: meat、hippo、people、kenya、anthrax-infected、hospital、others、造成死亡、sends、eating
-- Category / 分类: Public safety and society / 公共安全与社会
-- RSS Excerpt / RSS 摘要: Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser
-- RSS 中文摘要: Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser
-- EN Summary: This story centers on harm to people, emergency response, or social disruption.
-- 中文概要: 这条新闻聚焦人员伤亡、应急处置或社会秩序冲击。
-- EN Detailed Reading: Key signals: meat, hippo, people, kenya, and anthrax-infected. The available excerpt says: Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser Read together with the source and timing, the story appears important because The key question is whether authorities can identify causes, prevent recurrence, and support affected communities.
-- 中文详细解读: 关键词信号：meat、hippo、people、kenya、anthrax-infected。RSS 中文摘要显示：Anthrax-infected hippo meat kills 5 people and sends 23 others to hospital in Kenya AP News Anthrax outbreak: Five die in Kenya after eating infected hippo meat BBC 12-Year-Old Girl Among 5 People Dead After Eating Anthrax-Infected Hippo Meat People.com 5 dead, 23 infected after eating anthrax contaminated hippo meat in Kilifi in coastal Kenya DW.com They Ate a Dead Hippo's Meat, With Deadly Consequences Newser 结合来源与发布时间看，这条新闻值得关注，因为关键问题在于相关部门能否查明原因、防止复发，并支持受影响群体。
-- EN What to watch: official investigation; confirmed casualty numbers; prevention measures
-- 后续关注: 官方调查；确认伤亡数字；预防措施
+- Source / 来源: The New York Times. Published: `2026-12-17T08:01:54+00:00`.
+- Keywords / 关键词: epstein, trump, files, bill, veto, announces, minutes, before, become, law
+- 中文关键词: 爱泼斯坦、特朗普、文件、账单、否决、宣布、分钟、前、变得、法律
+- Category / 分类: Politics and governance / 政治与治理
+- RSS Excerpt / RSS 摘要: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law The New York Times Trump vetoes bill to release more Epstein files as Congress prepares override WJLA President Trump vetoes Epstein files bill, rejecting bipartisan demands for more transparency WBAL-TV Trump’s Epstein Files Veto Sparks Bipartisan Backlash Newsweek Trump Hit With Instant Revolt Over ‘Sickening’ Epstein Move Yahoo
+- RSS 中文摘要: 特朗普在爱泼斯坦文件法案成为法律前几分钟宣布否决该法案 纽约时报 特朗普否决了公布更多爱泼斯坦文件的法案，国会准备推翻 WJLA 特朗普总统否决了爱泼斯坦文件法案，拒绝了两党提高透明度的要求 WBAL-TV 特朗普对爱泼斯坦文件的否决引发了两党的强烈反对 新闻周刊 特朗普因爱泼斯坦“令人作呕”的举动而立即遭到雅虎的反抗
+- EN Summary: This story points to a shift in political power, public mandate, or policy direction.
+- 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
+- EN Detailed Reading: Key signals: epstein, trump, files, bill, and veto. The available excerpt says: Trump Announces Veto of Epstein Files Bill Minutes Before It Was to Become Law The New York Times Trump vetoes bill to release more Epstein files as Congress prepares override WJLA President Trump vetoes Epstein files bill, rejecting bipartisan demands for more transparency WBAL-TV Trump’s Epstein Files Veto Sparks Bipartisan Backlash Newsweek Trump Hit With Instant Revolt Over ‘Sickening’ Epstein Move Yahoo Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：爱泼斯坦、特朗普、文件、账单、否决。RSS 中文摘要显示：特朗普在爱泼斯坦文件法案成为法律前几分钟宣布否决该法案 纽约时报 特朗普否决了公布更多爱泼斯坦文件的法案，国会准备推翻 WJLA 特朗普总统否决了爱泼斯坦文件法案，拒绝了两党提高透明度的要求 WBAL-TV 特朗普对爱泼斯坦文件的否决引发了两党的强烈反对 新闻周刊 特朗普因爱泼斯坦“令人作呕”的举动而立即遭到雅虎的反抗 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN What to watch: polling or vote margins; party reactions; policy promises after the result
+- 后续关注: 民调或票差；党派反应；结果后的政策承诺
 
-### 6. [LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' - Fox News](https://news.google.com/rss/articles/CBMiwgFBVV95cUxPUlkxMFpPckZ5Ul9NQkwzMzhaVDJQeHNnazJFNGFOQXR3NzEwVWJpamtQUVVydU9BSVg4M3kxeXVTb3gxWm9Db0JFVGoyOUhHcGo3bGxwOWlFeWVxeXpvTmN3a05jMlYwb2NmWnlOd210ejRqLWJZcnZnTzNZeUhGZ0hWWXlNc0gwbGFvaVYteHRiMnRVUnd5WUlqZEpBLUJNbmZjZk16Q2tNUHV5S1k4Sm5GTm52bXdmV29ELUMxd0phZ9IBxwFBVV95cUxNU2o0NThQRWlhaUlZN1NhdTBLOHUzenlHRlk3clhuV0pmQjdUUnk1V1VjVWRNTm9wOUYwdEMwMExnc3RzdkdfWXE3ZElfcUR3VDViNEJ6TEdmUkgyMk0yb0R5bzJKNGwycmczb1YzTzJWazZ1MXFtSmRpU0pUM0lmcGRxYVFNWGFCS0RJOGwxdmlkeXA3SnNYQmhfRnF3cTVlZDFFaVRGQUw0elZMMlBMMU9XQnJwTkRmRUlWRTVPQ0l1Zk1tTU00?oc=5)
+### 3. [Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner - Reuters](https://news.google.com/rss/articles/CBMipwFBVV95cUxNY0pLNHhNT2JfUnBucUZNalMyeWRfdU5JUW9xbnVIRjdDV1k1U1RLdFJpRE9vdG9TLXdTNjhieEdEMWZyOENqNjVoMURDb05RRXJ5MmNuYlZhN3F3MlJLY3BqVE1kcXh3dmtJWFE3aGhuazVFeGxJWHFMRjBad29Idzh0Y1lWdDZLaFp6bUY2ZUI3UjdFdzUzc0UzRDN3WjVYdHJ1cjBGdw?oc=5)
 
-- Source / 来源: Fox News. Published: `2026-12-16T10:00:46+00:00`.
-- Keywords / 关键词: first, raman, city, fox, insulting, socialist, backfires, greatest, mayor's, danger
-- 中文关键词: first、raman、city、fox、insulting、socialist、backfires、greatest、mayor's、danger
-- Category / 分类: Technology / 科技
-- RSS Excerpt / RSS 摘要: LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' Fox News Nithya Raman signs first executive orders as LA mayor, targeting El Niño and tree planting FOX 11 Los Angeles LA Mayor Nithya Raman launches goal of planting 100,000 trees by 2028 Olympics LAist Raman Sworn In as Mayor, Issues Emergency Preparedness Directive Palisadian-Post Raman Launches “Rooted Together” Initiative, Signs Executive Directive to Streamline Tree Planting and Expand Shade Across LA | Mayor Nithya Raman City of Los Angeles (.gov)
-- RSS 中文摘要: LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' Fox News Nithya Raman signs first executive orders as LA mayor, targeting El Niño and tree planting FOX 11 Los Angeles LA Mayor Nithya Raman launches goal of planting 100,000 trees by 2028 Olympics LAist Raman Sworn In as Mayor, Issues Emergency Preparedness Directive Palisadian-Post Raman Launches “Rooted Together” Initiative, Signs Executive Directive to Streamline Tree Planting and Expand Shade Across LA | Mayor Nithya Raman City of Los Angeles (.gov)
-- EN Summary: This story reflects a change in technology, digital infrastructure, platform power, or data risk.
-- 中文概要: 这条新闻反映了技术、数字基础设施、平台影响力或数据风险的变化。
-- EN Detailed Reading: Key signals: first, raman, city, fox, and insulting. The available excerpt says: LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' Fox News Nithya Raman signs first executive orders as LA mayor, targeting El Niño and tree planting FOX 11 Los Angeles LA Mayor Nithya Raman launches goal of planting 100,000 trees by 2028 Olympics LAist Raman Sworn In as Mayor, Issues Emergency Preparedness Directive Palisadian-Post Raman Launches “Rooted Together” Initiative, Signs Executive Directive to Streamline Tree Planting and Expand Shade Across LA | Mayor Nithya Raman City of Los Angeles (.gov) Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
-- 中文详细解读: 关键词信号：first、raman、city、fox、insulting。RSS 中文摘要显示：LA's socialist mayor's first speech backfires when she calls out 'greatest danger' facing city: 'Insulting' Fox News Nithya Raman signs first executive orders as LA mayor, targeting El Niño and tree planting FOX 11 Los Angeles LA Mayor Nithya Raman launches goal of planting 100,000 trees by 2028 Olympics LAist Raman Sworn In as Mayor, Issues Emergency Preparedness Directive Palisadian-Post Raman Launches “Rooted Together” Initiative, Signs Executive Directive to Streamline Tree Planting and Expand Shade Across LA | Mayor Nithya Raman City of Los Angeles (.gov) 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
-- EN What to watch: regulatory reaction; enterprise adoption; security or privacy consequences
-- 后续关注: 监管反应；企业采用情况；安全或隐私后果
-
-### 7. ['Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer - NPR](https://news.google.com/rss/articles/CBMigwFBVV95cUxNWlRfeUtkWXVDNDlkcWcxYWppQzlOQXE0MFFjUHV5MjF0Q3pQUzYtQW1odHl0bXQtQXRlOXN5c2QyUE9JOEEzR0NWVzlxU25hQTRFREMxbzU1ZkU5cWZTQV9yb2diaTFFYVZneXNPd3FMWm1oQ0RTUzM5eFZlLU1JRmViRQ?oc=5)
-
-- Source / 来源: NPR. Published: `2026-12-16T10:00:00+00:00`.
-- Keywords / 关键词: pentagon-funded, screwed-up, situation, secretive, customer, lutnick, firm, tied, perspectives, headlines
-- 中文关键词: pentagon-funded、screwed-up、situation、secretive、customer、lutnick、firm、tied、perspectives、headlines
-- Category / 分类: Global affairs / 全球事务
-- RSS Excerpt / RSS 摘要: 'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News
-- RSS 中文摘要: 'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News
-- EN Summary: This story is drawing attention because it may signal a broader public concern or changing global trend.
-- 中文概要: 这条新闻受到关注，可能说明某个公共议题或全球趋势正在变化。
-- EN Detailed Reading: Key signals: pentagon-funded, screwed-up, situation, secretive, and customer. The available excerpt says: 'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News Read together with the source and timing, the story appears important because Its importance depends on whether it develops into policy action, market reaction, diplomatic response, or wider social debate.
-- 中文详细解读: 关键词信号：pentagon-funded、screwed-up、situation、secretive、customer。RSS 中文摘要显示：'Screwed-up situation': Firm tied to Lutnick has secretive, Pentagon-funded customer NPR See more headlines & perspectives on Google News 结合来源与发布时间看，这条新闻值得关注，因为它的重要性取决于后续是否演变为政策行动、市场反应、外交回应或更广泛的社会讨论。
-- EN What to watch: follow-up reporting; official statements; regional or market reaction
-- 后续关注: 后续报道；官方声明；地区或市场反应
-
-### 8. [Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack - Reuters](https://news.google.com/rss/articles/CBMizwFBVV95cUxOYWtvM1NaVms5enFuYTBSVGJ3NThSTk9vY24zWEhZcU9tbnkwVmRHMjZaSmo1OVRlaVlvVk9JWmZXQVdlVmxSUWVMMXpaSnV0dkt5eUpteEE4V3RFakRrQ0xlSElrRjBVUTl1M1A5NGx3M0owYmlUdVZEM2RNZThoYUFlaG80VjlKM1NWOWJnN2QyeTN2ZkpnQVZyRmVKMGdvX09vU2FLbjZTLTEzUWR6TGlTX0Fwdk5zZnJlZXp1Q2xVN21NR1M4OFJPTGJsNDA?oc=5)
-
-- Source / 来源: Reuters. Published: `2026-12-16T06:09:03+00:00`.
-- Keywords / 关键词: civilians, pakistan, militants, attack, soldier, barrick, kill, days, mine, separatists
-- 中文关键词: civilians、pakistan、militants、袭击、soldier、barrick、kill、days、mine、separatists
-- Category / 分类: Climate, environment, and safety / 气候、环境与安全
-- RSS Excerpt / RSS 摘要: Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack Reuters Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians AP News Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians Al Jazeera Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing NDTV Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Mining.com
-- RSS 中文摘要: Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack Reuters Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians AP News Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians Al Jazeera Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing NDTV Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Mining.com
-- EN Summary: This story concerns environmental risk, infrastructure safety, or public emergency response.
-- 中文概要: 这条新闻关系到环境风险、基础设施安全或公共应急响应。
-- EN Detailed Reading: Key signals: civilians, pakistan, militants, attack, and soldier. The available excerpt says: Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack Reuters Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians AP News Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians Al Jazeera Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing NDTV Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Mining.com Read together with the source and timing, the story appears important because The impact can extend beyond the immediate location through insurance costs, infrastructure checks, public safety rules, or energy policy.
-- 中文详细解读: 关键词信号：civilians、pakistan、militants、袭击、soldier。RSS 中文摘要显示：Militants kill 10 civilians, soldier in Pakistan, days after Barrick mine attack Reuters Militants fire on vehicles on coastal highway in southwestern Pakistan, killing 10 civilians AP News Separatists attack highway in Pakistan’s Balochistan, killing 10 civilians Al Jazeera Baloch Separatists Say They Killed 46 Pakistani Troops Days After Reko Diq Bombing NDTV Militants kill 10 civilians, soldier in Pakistan after Barrick mine attack this month Mining.com 结合来源与发布时间看，这条新闻值得关注，因为影响可能超出事发地本身，延伸到保险成本、基础设施检查、公共安全规则或能源政策。
-- EN What to watch: damage assessment; public safety advisories; policy or infrastructure reviews
-- 后续关注: 损害评估；公共安全提示；政策或基础设施复盘
-
-### 9. [China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner - Bloomberg.com](https://news.google.com/rss/articles/CBMisgFBVV95cUxQSllPV1oxRzhsbU9FS29kY3NLbDdZaGowNXhUNi1lVlZ0UXdFYmMtanZ5ZndRbDBrb2RvMDBtR2JoUE1VM1J5RkRmV3RTTnN5eXFyakNQVjNGdEdiVnZjVDY0aGlCckE3NkJlbmpWYTdLN2hlRFRVSmJ5a29wQTlkTlJjRU9KWEZYMWt5VGRtUnBwTF9xMGU4blRZNk94RjNQdTVpeWhJR19ZdjNCWlJlR213?oc=5)
-
-- Source / 来源: Bloomberg.com. Published: `2026-12-16T10:13:04+00:00`.
-- Keywords / 关键词: china, trump, chips, dinner, vowed, cooperate, com, g20, nbc, semiconductor
-- 中文关键词: 中国、特朗普、chips、dinner、vowed、cooperate、com、g20、nbc、semiconductor
+- Source / 来源: Reuters. Published: `2026-12-17T08:50:43+00:00`.
+- Keywords / 关键词: prisoners, ukraine, witkoff, kushner, russia, under, swap, gaze, perspectives, headlines
+- 中文关键词: 囚犯、乌克兰、威特科夫、库什纳、俄罗斯、在下面、交换、目光、观点、头条新闻
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News Trump tells Xi U.S. is willing to export more chips to China, Xinhua says CNBC G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida
-- RSS 中文摘要: China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News Trump tells Xi U.S. is willing to export more chips to China, Xinhua says CNBC G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida
+- RSS Excerpt / RSS 摘要: Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner Reuters See more headlines & perspectives on Google News
+- RSS 中文摘要: 乌克兰和俄罗斯在威特科夫和库什纳的注视下交换了 1,000 名囚犯 路透社 在 Google 新闻上查看更多头条新闻和观点
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: china, trump, chips, dinner, and vowed. The available excerpt says: China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News Trump tells Xi U.S. is willing to export more chips to China, Xinhua says CNBC G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：中国、特朗普、chips、dinner、vowed。RSS 中文摘要显示：China Says Trump Vowed to ‘Cooperate’ on Chips At Xi Dinner Bloomberg.com Semiconductor stocks rise after China says Trump vowed to 'cooperate' in chip sector Yahoo Finance Chips and Taiwan: What China says Trump told Xi at their G20 dinner NBC News Trump tells Xi U.S. is willing to export more chips to China, Xinhua says CNBC G20 summit opens with leaders split on AI governance, trade and Ukraine NBC 6 South Florida 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: prisoners, ukraine, witkoff, kushner, and russia. The available excerpt says: Ukraine and Russia swap 1,000 more prisoners under gaze of Witkoff and Kushner Reuters See more headlines & perspectives on Google News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：囚犯、乌克兰、威特科夫、库什纳、俄罗斯。RSS 中文摘要显示：乌克兰和俄罗斯在威特科夫和库什纳的注视下交换了 1,000 名囚犯 路透社 在 Google 新闻上查看更多头条新闻和观点 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 10. [Rescuers in India race to reach dozens trapped underground after mine blast - NPR](https://news.google.com/rss/articles/CBMiugFBVV95cUxNMFNNVlRJeS0td2lCd1UtLTZoSUQ1b3l1dTQzVEsyWmZOcXV5WVdWR1QtLUpicUFtR2pQOXlkaVZOMGh6bUVfZEppYXJadEpTVFJzN3F2bWl1OTlUcWhTeWtKZjZVNkFOeUZXa2VqRFNHSnRzMVZ6WFZpTlE2THpSdnZ0b3RZRE5qWk5JUEdjZGdicV95Qk9nSmRGRE5DZDdkUjNLZHlUQjJOVkE1RjZaNzFGN3MyU01Zbnc?oc=5)
+### 4. [Lutnick to face tough questions from senators as Nvidia scandal threatens Trump’s second-term agenda - NBC News](https://news.google.com/rss/articles/CBMinwFBVV95cUxQY3VqNXBiVTIxR0tBQWExX3R3N1BkSXhLeWFVbmg0em5XTjN6cndGclVYYXFCQXlScF9WNXRlUkhSN0t6M29MenA2aFk0ZS1BcllLQVZrOVBkMlB3czdtN3V3aVM0NVNuNTcycGNUdWRObnY2b2QzQjQ3QXVhQ1hXenB1SnJWUlNReGh1QXB1QW9BUjRSRUdZakhKNmxKQ2c?oc=5)
 
-- Source / 来源: NPR. Published: `2026-12-15T13:58:16+00:00`.
-- Keywords / 关键词: mine, trapped, blast, underground, rescuers, dozens, india, reach, race, bengal
-- 中文关键词: mine、trapped、blast、underground、rescuers、dozens、india、reach、race、bengal
+- Source / 来源: NBC News. Published: `2026-12-17T00:37:00+00:00`.
+- Keywords / 关键词: lutnick, nvidia, trump, second-term, questions, threatens, senators, scandal, agenda, tough
+- 中文关键词: 卢特尼克、英伟达、特朗普、第二任期、问题、威胁、参议员、丑闻、议程、艰难的
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Lutnick to face tough questions from senators as Nvidia scandal threatens Trump’s second-term agenda NBC News Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China CNBC Scott to Lutnick: Oversight is not opposition Politico No Trump Official Has Faced the Grilling Lutnick Is About to Get The New York Times Lutnick’s Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing WSJ
+- RSS 中文摘要: 由于英伟达丑闻威胁到特朗普的第二任期议程，卢特尼克将面临参议员的严厉质询 NBC 新闻 参议院银行业主席蒂姆·斯科特询问卢特尼克，美国是否太慢，无法阻止先进的英伟达芯片进入中国 CNBC 斯科特对卢特尼克表示：监督不是反对派 Politico 没有一位特朗普官员面临过拷问 卢特尼克即将遭到《纽约时报》的拷问 卢特尼克的敌人在高风险的国会听证会前拧紧了螺丝华尔街日报
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: lutnick, nvidia, trump, second-term, and questions. The available excerpt says: Lutnick to face tough questions from senators as Nvidia scandal threatens Trump’s second-term agenda NBC News Senate Banking chair Tim Scott to ask Lutnick if U.S. was too slow to stop advanced Nvidia chips from reaching China CNBC Scott to Lutnick: Oversight is not opposition Politico No Trump Official Has Faced the Grilling Lutnick Is About to Get The New York Times Lutnick’s Enemies Turn the Screws Ahead of High-Stakes Congressional Hearing WSJ Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：卢特尼克、英伟达、特朗普、第二任期、问题。RSS 中文摘要显示：由于英伟达丑闻威胁到特朗普的第二任期议程，卢特尼克将面临参议员的严厉质询 NBC 新闻 参议院银行业主席蒂姆·斯科特询问卢特尼克，美国是否太慢，无法阻止先进的英伟达芯片进入中国 CNBC 斯科特对卢特尼克表示：监督不是反对派 Politico 没有一位特朗普官员面临过拷问 卢特尼克即将遭到《纽约时报》的拷问 卢特尼克的敌人在高风险的国会听证会前拧紧了螺丝华尔街日报 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 5. [UK's Burnham to unveil sweeping 10-year plan to reshape Britain - Reuters](https://news.google.com/rss/articles/CBMiowFBVV95cUxNZ3lNY2oxd01uWlFoNHJjMUZTODRjdU5tLV9LcF93RW1haXVRaThHbkFQbnZuVFhTVkhtVm45eEVWXy1ITzNkMG0tMjZYU29oRXZlQ1JYSnloblBNd0JLMkI0SFkxdDNabzRYdXVwbUdDVzFzZXJQNDhHU2VZS1FaWDNqREotLU43U0l6ZER1dVI3bWdJa1B0SkxmVEFzWlZSbmcw?oc=5)
+
+- Source / 来源: Reuters. Published: `2026-12-17T08:22:32+00:00`.
+- Keywords / 关键词: burnham, plan, britain, sweeping, reshape, unveil, uk's, andy, his, announcements
+- 中文关键词: 伯纳姆、计划、英国、扫地、重塑、揭幕、英国的、安迪、他的、公告
 - Category / 分类: Technology / 科技
-- RSS Excerpt / RSS 摘要: Rescuers in India race to reach dozens trapped underground after mine blast NPR Dangerous Gases Impede Scramble to Save Trapped Indian Miners WSJ DNA tests to be conducted to identify decomposed bodies recovered from blast-hit mine: Bengal CM Deccan Herald 'Rescue Teams' Progress Is Commendable': Tunnel Expert Arnold Dix Enroute To Asansol Blast Site ETV Bharat Bengal scales down film festival inauguration, other events in view of mine tragedy ThePrint
-- RSS 中文摘要: Rescuers in India race to reach dozens trapped underground after mine blast NPR Dangerous Gases Impede Scramble to Save Trapped Indian Miners WSJ DNA tests to be conducted to identify decomposed bodies recovered from blast-hit mine: Bengal CM Deccan Herald 'Rescue Teams' Progress Is Commendable': Tunnel Expert Arnold Dix Enroute To Asansol Blast Site ETV Bharat Bengal scales down film festival inauguration, other events in view of mine tragedy ThePrint
+- RSS Excerpt / RSS 摘要: UK's Burnham to unveil sweeping 10-year plan to reshape Britain Reuters Burnham unveiling 10-year plan after announcements on bus fares, trains, and water firms BBC Andy Burnham unveils 10-year plan to fix Britain and bring back ‘hope’ NBC News Andy Burnham to ban children from owning smartphones in his 'plan for Britain' | ITV News ITVX Burnham Says Spending Cuts Will Pay for His 10-Year UK Plan Bloomberg.com
+- RSS 中文摘要: 英国伯纳姆将公布重塑英国的全面十年计划 路透 伯纳姆在宣布公共汽车票价、火车和自来水公司后公布了十年计划 BBC 安迪·伯纳姆公布了修复英国并带回“希望”的十年计划 NBC 新闻 安迪·伯纳姆将在他的“英国计划”中禁止儿童拥有智能手机 | ITV 新闻 ITVX Burnham 表示削减开支将为他的英国十年计划提供支持 Bloomberg.com
 - EN Summary: This story reflects a change in technology, digital infrastructure, platform power, or data risk.
 - 中文概要: 这条新闻反映了技术、数字基础设施、平台影响力或数据风险的变化。
-- EN Detailed Reading: Key signals: mine, trapped, blast, underground, and rescuers. The available excerpt says: Rescuers in India race to reach dozens trapped underground after mine blast NPR Dangerous Gases Impede Scramble to Save Trapped Indian Miners WSJ DNA tests to be conducted to identify decomposed bodies recovered from blast-hit mine: Bengal CM Deccan Herald 'Rescue Teams' Progress Is Commendable': Tunnel Expert Arnold Dix Enroute To Asansol Blast Site ETV Bharat Bengal scales down film festival inauguration, other events in view of mine tragedy ThePrint Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
-- 中文详细解读: 关键词信号：mine、trapped、blast、underground、rescuers。RSS 中文摘要显示：Rescuers in India race to reach dozens trapped underground after mine blast NPR Dangerous Gases Impede Scramble to Save Trapped Indian Miners WSJ DNA tests to be conducted to identify decomposed bodies recovered from blast-hit mine: Bengal CM Deccan Herald 'Rescue Teams' Progress Is Commendable': Tunnel Expert Arnold Dix Enroute To Asansol Blast Site ETV Bharat Bengal scales down film festival inauguration, other events in view of mine tragedy ThePrint 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
+- EN Detailed Reading: Key signals: burnham, plan, britain, sweeping, and reshape. The available excerpt says: UK's Burnham to unveil sweeping 10-year plan to reshape Britain Reuters Burnham unveiling 10-year plan after announcements on bus fares, trains, and water firms BBC Andy Burnham unveils 10-year plan to fix Britain and bring back ‘hope’ NBC News Andy Burnham to ban children from owning smartphones in his 'plan for Britain' | ITV News ITVX Burnham Says Spending Cuts Will Pay for His 10-Year UK Plan Bloomberg.com Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
+- 中文详细解读: 关键词信号：伯纳姆、计划、英国、扫地、重塑。RSS 中文摘要显示：英国伯纳姆将公布重塑英国的全面十年计划 路透 伯纳姆在宣布公共汽车票价、火车和自来水公司后公布了十年计划 BBC 安迪·伯纳姆公布了修复英国并带回“希望”的十年计划 NBC 新闻 安迪·伯纳姆将在他的“英国计划”中禁止儿童拥有智能手机 | ITV 新闻 ITVX Burnham 表示削减开支将为他的英国十年计划提供支持 Bloomberg.com 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
+- EN What to watch: regulatory reaction; enterprise adoption; security or privacy consequences
+- 后续关注: 监管反应；企业采用情况；安全或隐私后果
+
+### 6. [US immigration agent charged in Alex Pretti's death continues to avoid arrest - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE5KNlBxazZDWTBxcEFmNWg1M2l1djJEeUVYOTYzbGVuSFRJVW1ZSVVaQ1Y3MFlQNElXSk51dlNLUUhHcjFrbmRoVUMtVlViQS1zOTFVZzA1ejhuSDA?oc=5)
+
+- Source / 来源: BBC. Published: `2026-12-16T19:26:16+00:00`.
+- Keywords / 关键词: charged, alex, agent, immigration, avoid, continues, pretti's, arrest, death, pretti
+- 中文关键词: 带电、亚历克斯、代理人、移民、避免、继续、普雷蒂的、逮捕、死亡、贷款
+- Category / 分类: Economy and markets / 经济与市场
+- RSS Excerpt / RSS 摘要: US immigration agent charged in Alex Pretti's death continues to avoid arrest BBC Authorities are working to bring federal agent charged in Alex Pretti’s killing into custody. Here’s how it could play out CNN An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis AP News Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis MPR News The Federal Government Tried to Avoid This Prosecution The Atlantic
+- RSS 中文摘要: 被指控杀害亚历克斯·普雷蒂的美国移民特工继续逃避逮捕 BBC 当局正在努力将被指控杀害亚历克斯·普雷蒂的联邦特工拘留。 CNN 一名移民官员因在明尼阿波利斯枪杀亚历克斯·普雷蒂而被指控谋杀 美联社新闻 边境巡逻人员被指控在明尼阿波利斯枪杀亚历克斯·普雷蒂 MPR 新闻 联邦政府试图避免这一起诉 大西洋月刊
+- EN Summary: This story is tied to business conditions, financial expectations, or the cost of goods and capital.
+- 中文概要: 这条新闻与商业环境、金融预期或商品与资金成本相关。
+- EN Detailed Reading: Key signals: charged, alex, agent, immigration, and avoid. The available excerpt says: US immigration agent charged in Alex Pretti's death continues to avoid arrest BBC Authorities are working to bring federal agent charged in Alex Pretti’s killing into custody. Here’s how it could play out CNN An immigration officer is charged with murder for shooting Alex Pretti in Minneapolis AP News Border Patrol agent charged with murder in killing of Alex Pretti in Minneapolis MPR News The Federal Government Tried to Avoid This Prosecution The Atlantic Read together with the source and timing, the story appears important because The practical effect may show up through investor sentiment, supply chains, company earnings, consumer prices, or central-bank expectations.
+- 中文详细解读: 关键词信号：带电、亚历克斯、代理人、移民、避免。RSS 中文摘要显示：被指控杀害亚历克斯·普雷蒂的美国移民特工继续逃避逮捕 BBC 当局正在努力将被指控杀害亚历克斯·普雷蒂的联邦特工拘留。 CNN 一名移民官员因在明尼阿波利斯枪杀亚历克斯·普雷蒂而被指控谋杀 美联社新闻 边境巡逻人员被指控在明尼阿波利斯枪杀亚历克斯·普雷蒂 MPR 新闻 联邦政府试图避免这一起诉 大西洋月刊 结合来源与发布时间看，这条新闻值得关注，因为实际影响可能体现在投资者情绪、供应链、企业盈利、消费价格或央行预期上。
+- EN What to watch: price movements; company and government guidance; second-round supply-chain effects
+- 后续关注: 价格变化；企业与政府指引；供应链二次影响
+
+### 7. [Trump considers turning Red Cross headquarters into presidential library museum - USA Today](https://news.google.com/rss/articles/CBMiugFBVV95cUxPZzVuY09Yb1B6ZkxFbDFKZkdiLXp2VU9IR1ZMbTY5UE1rc3M2VGZVU3pkX2JCQVMxN0RRZ2tNN3MwcnRfUFN1VzBzNEswOW9ELW5wdkhBVVNpYS04MW1HaGR5OThORnViNDIxS25ma3Y1M0Q2Q29EYjV1dlJoOWNXa29UWE50UktScjhzbGIyaGVLTHpFclpqamQ4em04RE9oZE1idHdYUFdaelBBRWtZZUo3ekdjRDFYNWc?oc=5)
+
+- Source / 来源: USA Today. Published: `2026-12-17T04:46:00+00:00`.
+- Keywords / 关键词: trump, library, museum, cross, red, headquarters, presidential, considers, turning, today
+- 中文关键词: 特朗普、图书馆、博物馆、叉、红色的、总部、总统、考虑、转动、今天
+- Category / 分类: Politics and governance / 政治与治理
+- RSS Excerpt / RSS 摘要: Trump considers turning Red Cross headquarters into presidential library museum USA Today Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’ The Washington Post Trump’s Most Brazen D.C. Land Grab The Atlantic Red Cross pushes back as Trump eyes historic HQ for library museum or West Wing The Independent Trump Spills on Jaw-Dropping Bid to Steal Mini White House The Daily Beast
+- RSS 中文摘要: 特朗普考虑将红十字会总部改造成总统图书馆博物馆 《今日美国》 特朗普确认对红十字会总部感兴趣，可能建“特朗普图书馆博物馆” 《华盛顿邮报》 特朗普最厚颜无耻的华盛顿特区土地掠夺 大西洋红十字会予以反击，因为特朗普将历史悠久的总部改造成图书馆博物馆或西翼 《独立报》则称特朗普欲偷窃迷你白宫，令人瞠目结舌 每日野兽报
+- EN Summary: This story points to a shift in political power, public mandate, or policy direction.
+- 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
+- EN Detailed Reading: Key signals: trump, library, museum, cross, and red. The available excerpt says: Trump considers turning Red Cross headquarters into presidential library museum USA Today Trump confirms interest in Red Cross headquarters, possibly for ‘Trump library museum’ The Washington Post Trump’s Most Brazen D.C. Land Grab The Atlantic Red Cross pushes back as Trump eyes historic HQ for library museum or West Wing The Independent Trump Spills on Jaw-Dropping Bid to Steal Mini White House The Daily Beast Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：特朗普、图书馆、博物馆、叉、红色的。RSS 中文摘要显示：特朗普考虑将红十字会总部改造成总统图书馆博物馆 《今日美国》 特朗普确认对红十字会总部感兴趣，可能建“特朗普图书馆博物馆” 《华盛顿邮报》 特朗普最厚颜无耻的华盛顿特区土地掠夺 大西洋红十字会予以反击，因为特朗普将历史悠久的总部改造成图书馆博物馆或西翼 《独立报》则称特朗普欲偷窃迷你白宫，令人瞠目结舌 每日野兽报 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN What to watch: polling or vote margins; party reactions; policy promises after the result
+- 后续关注: 民调或票差；党派反应；结果后的政策承诺
+
+### 8. [Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats - WSJ](https://news.google.com/rss/articles/CBMiuwFBVV95cUxPOEs0TTNQNzhpZVlHeDA3UUptdzMyVkFUbmxJWHNPTmJwQUFreVh2VEVoV0FzaVE2ckhWUGRqcHBYd0dfcXJJMlBEb09YT2V6clpLQVlTREw5NjB6RTI2Y25HTVNvOEp4eEdLSWdBMnFjNlItLTV5dkh1UUQzaWQwZ2wweFowTWFSQ0RPbV9IN3VyRVlfMnlSQXJ5WnRadzZTUW10UC01R1JmR0ZpbVdTYVZNR21PNUtYZ1Nn?oc=5)
+
+- Source / 来源: WSJ. Published: `2026-12-17T02:00:00+00:00`.
+- Keywords / 关键词: iran, hit, strikes, vessels, everything, carrying, widens, goats, gas, wsj
+- 中文关键词: 伊朗、打、袭击、船只、一切、携带、扩大、山羊、气体、华尔街日报
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats WSJ Iran broadens strikes on tankers Semafor Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh Al Jazeera LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines Reuters Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says The Times of Israel
+- RSS 中文摘要: 伊朗扩大打击范围，打击装载从天然气到山羊等各种物品的船只 《华尔街日报》 伊朗扩大对油轮的打击范围胡塞武装导弹在利雅得附近被击落 半岛电视台液化天然气油轮在霍尔木兹海峡被击中，伊朗称两艘油轮击中水雷 伊朗伊斯兰革命卫队称，四艘油轮在霍尔木兹海峡起火 以色列时报
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: iran, hit, strikes, vessels, and everything. The available excerpt says: Iran Widens Strikes to Hit Vessels Carrying Everything From Gas to Goats WSJ Iran broadens strikes on tankers Semafor Iran war updates: Vessels hit in Hormuz; Houthi missile downed near Riyadh Al Jazeera LNG tanker hit in Strait of Hormuz, Iran says two tankers struck naval mines Reuters Four oil tankers on fire in Strait of Hormuz, Iran’s IRGC says The Times of Israel Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：伊朗、打、袭击、船只、一切。RSS 中文摘要显示：伊朗扩大打击范围，打击装载从天然气到山羊等各种物品的船只 《华尔街日报》 伊朗扩大对油轮的打击范围胡塞武装导弹在利雅得附近被击落 半岛电视台液化天然气油轮在霍尔木兹海峡被击中，伊朗称两艘油轮击中水雷 伊朗伊斯兰革命卫队称，四艘油轮在霍尔木兹海峡起火 以色列时报 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 9. [Sara Duterte impeachment vote: Will she survive? - BBC](https://news.google.com/rss/articles/CBMiW0FVX3lxTE9zUDF3R29RMTQzQ1YwaTZFUDAxZUlHYWVrUFJOcnF1R0p5ZVpNY2VOS09oN2ljVUJZM3VTLXcwMmFrOWpSTUJ5My0zTWhFRk1xMXRMNGZUd3pHNUk?oc=5)
+
+- Source / 来源: BBC. Published: `2026-12-16T23:02:05+00:00`.
+- Keywords / 关键词: duterte, sara, impeachment, vote, president, survive, she, philippine, vice, convicted
+- 中文关键词: 杜特尔特、萨拉、弹劾、投票、总统、存活、她、菲律宾、副、被定罪的
+- Category / 分类: Politics and governance / 政治与治理
+- RSS Excerpt / RSS 摘要: Sara Duterte impeachment vote: Will she survive? BBC Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote The New York Times Philippine senators find Sara Duterte guilty of having unexplained wealth NPR Philippine Vice President Sara Duterte is impeached and barred from running for president CNN Live: Philippines Vice President Sara Duterte convicted in impeachment trial and removed from office Reuters
+- RSS 中文摘要: 萨拉·杜特尔特弹劾投票：她能活下来吗？ BBC 菲律宾副总统萨拉·杜特尔特在弹劾投票中被定罪 《纽约时报》菲律宾参议员认定萨拉·杜特尔特犯有不明财富罪 NPR 菲律宾副总统萨拉·杜特尔特被弹劾并禁止竞选总统 CNN Live：菲律宾副总统萨拉·杜特尔特在弹劾审判中被定罪并被免职 路透社
+- EN Summary: This story points to a shift in political power, public mandate, or policy direction.
+- 中文概要: 这条新闻指向政治权力、公众授权或政策方向的变化。
+- EN Detailed Reading: Key signals: duterte, sara, impeachment, vote, and president. The available excerpt says: Sara Duterte impeachment vote: Will she survive? BBC Sara Duterte, Philippine Vice President, Is Convicted in Impeachment Vote The New York Times Philippine senators find Sara Duterte guilty of having unexplained wealth NPR Philippine Vice President Sara Duterte is impeached and barred from running for president CNN Live: Philippines Vice President Sara Duterte convicted in impeachment trial and removed from office Reuters Read together with the source and timing, the story appears important because Political changes can alter regulation, alliances, fiscal choices, and market expectations, especially when they involve national leadership or legislative control.
+- 中文详细解读: 关键词信号：杜特尔特、萨拉、弹劾、投票、总统。RSS 中文摘要显示：萨拉·杜特尔特弹劾投票：她能活下来吗？ BBC 菲律宾副总统萨拉·杜特尔特在弹劾投票中被定罪 《纽约时报》菲律宾参议员认定萨拉·杜特尔特犯有不明财富罪 NPR 菲律宾副总统萨拉·杜特尔特被弹劾并禁止竞选总统 CNN Live：菲律宾副总统萨拉·杜特尔特在弹劾审判中被定罪并被免职 路透社 结合来源与发布时间看，这条新闻值得关注，因为政治变化可能改变监管、联盟关系、财政选择和市场预期，尤其是涉及国家领导层或立法控制权时。
+- EN What to watch: polling or vote margins; party reactions; policy promises after the result
+- 后续关注: 民调或票差；党派反应；结果后的政策承诺
+
+### 10. [A ‘lone wolf’ who plotted to behead King Charles III sentenced to 20 years - AP News](https://news.google.com/rss/articles/CBMingFBVV95cUxNOFVSaHZaNlJNVlBEcGZadkZxaVpsbHhDWDFZdzJKVGlNM3U1Yzg2cEVVMjU3WjVLX2xpdF9LNllURHg4N0UtaEl2VWYtTEVNd2VNbmZaM2JURFVDbF9TS3VlTnJDUHBYc3lOTEh4b21sSGF0WG1mNkdubnpPOWV3SFh6RWFhTFRMZXdmaWhBX1VKUjhkN2FjNklHZ3NRUQ?oc=5)
+
+- Source / 来源: AP News. Published: `2026-12-16T18:50:00+00:00`.
+- Keywords / 关键词: years, plotted, behead, sentenced, charles, lone, king, iii, wolf, jailed
+- 中文关键词: 年、绘制的、斩首、被判刑、查尔斯、孤独的、国王、三、、狼、入狱
+- Category / 分类: Technology / 科技
+- RSS Excerpt / RSS 摘要: A ‘lone wolf’ who plotted to behead King Charles III sentenced to 20 years AP News A 'lone wolf' who plotted to behead King Charles III sentenced to 20 years ABC News - Breaking News, Latest News and Videos Ilyas Akhtar jailed for 20 years for plotting terror attacks BBC Terrorist who plotted to behead soldier and attack royals jailed for 20 years The Guardian British man jailed over royal family terror plot Euronews.com
+- RSS 中文摘要: 密谋斩首查理三世国王的“独狼”被判入狱 20 年 美联社新闻 密谋斩首查理三世国王的“独狼”被判入狱 20 年 ABC 新闻 - 突发新闻、最新新闻和视频 伊利亚斯·阿赫塔尔因策划恐怖袭击被判入狱 20 年 BBC 密谋斩首士兵并袭击王室成员的恐怖分子被判入狱 20 年 《卫报》 英国男子因王室恐怖阴谋被判入狱 Euronews.com
+- EN Summary: This story reflects a change in technology, digital infrastructure, platform power, or data risk.
+- 中文概要: 这条新闻反映了技术、数字基础设施、平台影响力或数据风险的变化。
+- EN Detailed Reading: Key signals: years, plotted, behead, sentenced, and charles. The available excerpt says: A ‘lone wolf’ who plotted to behead King Charles III sentenced to 20 years AP News A 'lone wolf' who plotted to behead King Charles III sentenced to 20 years ABC News - Breaking News, Latest News and Videos Ilyas Akhtar jailed for 20 years for plotting terror attacks BBC Terrorist who plotted to behead soldier and attack royals jailed for 20 years The Guardian British man jailed over royal family terror plot Euronews.com Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
+- 中文详细解读: 关键词信号：年、绘制的、斩首、被判刑、查尔斯。RSS 中文摘要显示：密谋斩首查理三世国王的“独狼”被判入狱 20 年 美联社新闻 密谋斩首查理三世国王的“独狼”被判入狱 20 年 ABC 新闻 - 突发新闻、最新新闻和视频 伊利亚斯·阿赫塔尔因策划恐怖袭击被判入狱 20 年 BBC 密谋斩首士兵并袭击王室成员的恐怖分子被判入狱 20 年 《卫报》 英国男子因王室恐怖阴谋被判入狱 Euronews.com 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
 - EN What to watch: regulatory reaction; enterprise adoption; security or privacy consequences
 - 后续关注: 监管反应；企业采用情况；安全或隐私后果
 
