@@ -10,155 +10,155 @@ The workflow uses public RSS feeds, writes the latest result to `data/latest.jso
 
 ## Latest Top 10 / 最新前十热点
 
-Generated at `2026-12-25T11:16:49+00:00` UTC.
+Generated at `2026-12-26T10:46:30+00:00` UTC.
 
-### 1. [Trump questions suspected Russian sabotage behind Serbia blasts - AP News](https://news.google.com/rss/articles/CBMiqgFBVV95cUxNelhQeDBTSDlTNl9xd2F6TTVaY0VrUEtLRWVHT0VFRF9zRm9kc3VCWFN2aTd1bS1xUlNfbkNQbEYtRTh4RmlTU3ZUZnA1a1RjLWxsR21Cajc5cUR1alEwOVhCa1FKNURtTmJtaUxGY1lKOTNtdjlCNW82UGE0enZ3bjhOaW5kQ2RvZUdhTzVLTTRCdWVVeTlzc1hDZGNTekV3Nkh0Tl9Cd2R5dw?oc=5)
+### 1. [Kyiv hit by missiles after Christmas ceasefire, one person killed - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQNmxkQ283YkJOMXFLMnpiV0ZEMUZaUXhrUzA4S3NhSkxwbFhJVTBQSXJ1dEZ1dTNDSENPbmgyS3NIZUpMR2cxbmg1UnJSRjN5UWVmQ3JzbElHVHJSX1F6N3RON3RsZTB4M3lrVW5UNWtWRlR6UkxfdGpCY182NUdMT09zOTc5U21UV1pJMzlRWHFqQkJWTXRQUUoxYld2dkE1Mkc2LThHem1VUQ?oc=5)
 
-- Source / 来源: AP News. Published: `2026-12-25T09:30:00+00:00`.
-- Keywords / 关键词: russian, serbia, blasts, suspected, sabotage, behind, questions, trump, russia, plant
-- 中文关键词: 俄罗斯、塞尔维亚、爆炸、怀疑、破坏、在后面、问题、特朗普、设施
+- Source / 来源: Reuters. Published: `2026-12-26T08:43:39+00:00`.
+- Keywords / 关键词: christmas, kyiv, ceasefire, missiles, person, killed, hit, one, ends, ukraine
+- 中文关键词: 圣诞节、基辅、停火、导弹、人、死亡、打、一、结束、乌克兰
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Trump questions suspected Russian sabotage behind Serbia blasts AP News Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe The New York Times Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, sources say NBC News After the Prva Iskra Explosion, the West Should Confront Russia CSIS | Center for Strategic and International Studies Report: Russian drones apparently caused Serbia munitions plant blast Euronews.com
-- RSS 中文摘要: 特朗普质疑塞尔维亚爆炸背后涉嫌俄罗斯蓄意破坏 美联社新闻 塞尔维亚爆炸事件 向俄罗斯昔日朋友发送信息：没有人是安全的 《纽约时报》消息人士称，俄罗斯蓄意破坏塞尔维亚爆炸工厂的致命爆炸事件，疑似幕后黑手战略与国际研究中心报告：俄罗斯无人机显然造成了塞尔维亚军工厂爆炸 Euronews.com
+- RSS Excerpt / RSS 摘要: Kyiv hit by missiles after Christmas ceasefire, one person killed Reuters Russian missiles and drones pummel Ukraine as Christmas truce ends CNN Russia launches missile strikes on Ukraine as ceasefire ends Financial Times Russia Hammers Kyiv Minutes After Cease-Fire Ends The New York Times Kyiv Comes Under Ballistic Missile Attack After Christmas Truce Bloomberg.com
+- RSS 中文摘要: 圣诞节停火后基辅遭导弹袭击，造成一人死亡 路透社 圣诞节休战结束后，俄罗斯导弹和无人机袭击乌克兰 CNN 停火结束后，俄罗斯对乌克兰发动导弹袭击 《金融时报》 停火结束后几分钟，俄罗斯锤击基辅 纽约时报 圣诞节休战后，基辅遭受弹道导弹袭击 Bloomberg.com
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: russian, serbia, blasts, suspected, and sabotage. The available excerpt says: Trump questions suspected Russian sabotage behind Serbia blasts AP News Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe The New York Times Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, sources say NBC News After the Prva Iskra Explosion, the West Should Confront Russia CSIS | Center for Strategic and International Studies Report: Russian drones apparently caused Serbia munitions plant blast Euronews.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：俄罗斯、塞尔维亚、爆炸、怀疑、破坏。RSS 中文摘要显示：特朗普质疑塞尔维亚爆炸背后涉嫌俄罗斯蓄意破坏 美联社新闻 塞尔维亚爆炸事件 向俄罗斯昔日朋友发送信息：没有人是安全的 《纽约时报》消息人士称，俄罗斯蓄意破坏塞尔维亚爆炸工厂的致命爆炸事件，疑似幕后黑手战略与国际研究中心报告：俄罗斯无人机显然造成了塞尔维亚军工厂爆炸 Euronews.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: christmas, kyiv, ceasefire, missiles, and person. The available excerpt says: Kyiv hit by missiles after Christmas ceasefire, one person killed Reuters Russian missiles and drones pummel Ukraine as Christmas truce ends CNN Russia launches missile strikes on Ukraine as ceasefire ends Financial Times Russia Hammers Kyiv Minutes After Cease-Fire Ends The New York Times Kyiv Comes Under Ballistic Missile Attack After Christmas Truce Bloomberg.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：圣诞节、基辅、停火、导弹、人。RSS 中文摘要显示：圣诞节停火后基辅遭导弹袭击，造成一人死亡 路透社 圣诞节休战结束后，俄罗斯导弹和无人机袭击乌克兰 CNN 停火结束后，俄罗斯对乌克兰发动导弹袭击 《金融时报》 停火结束后几分钟，俄罗斯锤击基辅 纽约时报 圣诞节休战后，基辅遭受弹道导弹袭击 Bloomberg.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 2. [Wettest. Christmas. Eve. Ever: NYC shatters rainfall record - Gothamist](https://news.google.com/rss/articles/CBMiigFBVV95cUxPRF9ZV3dTX05vRzZwRGYtVFVlY2hBSENSZ0NPZmgxbDZPRzFuVXBPTzRLVVh0SFRxZHg3Q2ZxV2Q0enRpXzBHRVB3U1drRkd0QjVYNEMtaFZyMDBwclotbTc0NU1TRGE2cldlOWNGUnNrS29CaU5DN2Q3cjdpRElpaktUYjZQWHc4VWc?oc=5)
+### 2. [Kyiv hit with new attacks as Russia-Ukraine ceasefire ends - NBC News](https://news.google.com/rss/articles/CBMipgFBVV95cUxQVWtwRVp5V2ZsQ3U0b1BIWThiRWs3eUhVMFBfSzVmWGhjTmgzM3NPX09lcGVLLXpmOFBYNEJDTlNLdEhMWFRySklIOTkwWEt4di0xejFUbnQwNnRRWjRMaUw5LWZ2TWpDRXFuVlBMdlZPTy16TDM1aEo4elV0X2s5U0Fqb2FEVF96eFZyYURKakIyNk10X1FLVnNHZjlDUm5UOHBSUTVB?oc=5)
 
-- Source / 来源: Gothamist. Published: `2026-12-24T22:13:00+00:00`.
-- Keywords / 关键词: christmas, nyc, gothamist, shatters, rainfall, wettest, record, ever, eve, weather
-- 中文关键词: 圣诞节、纽约、哥谭主义者、粉碎、雨量、最湿的、记录、曾经、前夕、天气
+- Source / 来源: NBC News. Published: `2026-12-26T08:17:00+00:00`.
+- Keywords / 关键词: ends, kyiv, ceasefire, russia-ukraine, attacks, hit, nbc, christmas, ukraine, missile
+- 中文关键词: 结束、基辅、停火、俄罗斯-乌克兰、袭击、打、全国广播公司、圣诞节、乌克兰、导弹
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Wettest. Christmas. Eve. Ever: NYC shatters rainfall record Gothamist Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide CNN Chilly Christmas Day as temperatures plummet across the Philadelphia area. Here's the weather forecast. CBS News Weather blog: Flash flood warnings extended, high winds disrupt NYC area travel NBC New York More Storms Set to Bring Rain and Snow to Washington, Oregon and California The New York Times
-- RSS 中文摘要: 最湿。圣诞节。前夕。曾经：纽约市打破降雨记录 哥谭冬季风暴给东北部带来洪水和停电，全国数千个航班中断 CNN 寒冷的圣诞节，费城地区气温骤降。这是天气预报。哥伦比亚广播公司新闻天气博客：山洪预警延长，强风扰乱纽约地区旅行 NBC 纽约 更多风暴将给华盛顿、俄勒冈州和加利福尼亚州带来雨雪 纽约时报
+- RSS Excerpt / RSS 摘要: Kyiv hit with new attacks as Russia-Ukraine ceasefire ends NBC News Russian missiles and drones pummel Ukraine as Christmas truce ends CNN Russia launches missile strikes on Ukraine as ceasefire ends Financial Times Russia Hammers Kyiv Minutes After Cease-Fire Ends The New York Times Kyiv Comes Under Ballistic Missile Attack After Christmas Truce Bloomberg.com
+- RSS 中文摘要: 俄罗斯与乌克兰停火结束后，基辅遭受新的袭击 NBC新闻 圣诞休战结束后，俄罗斯导弹和无人机袭击乌克兰 CNN 停火结束后，俄罗斯对乌克兰发动导弹袭击 金融时报 俄罗斯在停火结束后几分钟内重击基辅 纽约时报 圣诞节休战后，基辅遭受弹道导弹袭击 Bloomberg.com
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: christmas, nyc, gothamist, shatters, and rainfall. The available excerpt says: Wettest. Christmas. Eve. Ever: NYC shatters rainfall record Gothamist Winter storm brings flooding and power outages to Northeast, disrupts thousands of flights nationwide CNN Chilly Christmas Day as temperatures plummet across the Philadelphia area. Here's the weather forecast. CBS News Weather blog: Flash flood warnings extended, high winds disrupt NYC area travel NBC New York More Storms Set to Bring Rain and Snow to Washington, Oregon and California The New York Times Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：圣诞节、纽约、哥谭主义者、粉碎、雨量。RSS 中文摘要显示：最湿。圣诞节。前夕。曾经：纽约市打破降雨记录 哥谭冬季风暴给东北部带来洪水和停电，全国数千个航班中断 CNN 寒冷的圣诞节，费城地区气温骤降。这是天气预报。哥伦比亚广播公司新闻天气博客：山洪预警延长，强风扰乱纽约地区旅行 NBC 纽约 更多风暴将给华盛顿、俄勒冈州和加利福尼亚州带来雨雪 纽约时报 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: ends, kyiv, ceasefire, russia-ukraine, and attacks. The available excerpt says: Kyiv hit with new attacks as Russia-Ukraine ceasefire ends NBC News Russian missiles and drones pummel Ukraine as Christmas truce ends CNN Russia launches missile strikes on Ukraine as ceasefire ends Financial Times Russia Hammers Kyiv Minutes After Cease-Fire Ends The New York Times Kyiv Comes Under Ballistic Missile Attack After Christmas Truce Bloomberg.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：结束、基辅、停火、俄罗斯-乌克兰、袭击。RSS 中文摘要显示：俄罗斯与乌克兰停火结束后，基辅遭受新的袭击 NBC新闻 圣诞休战结束后，俄罗斯导弹和无人机袭击乌克兰 CNN 停火结束后，俄罗斯对乌克兰发动导弹袭击 金融时报 俄罗斯在停火结束后几分钟内重击基辅 纽约时报 圣诞节休战后，基辅遭受弹道导弹袭击 Bloomberg.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 3. [South Korea says suspected AI hack exposes data of 860,000 travellers - Reuters](https://news.google.com/rss/articles/CBMiuAFBVV95cUxOUXlpZnZhNmZpM3ZBTmFydzMxeW94SXVjWTRTXzg3dHF4ZkFXOUZTd190d0FfYlFZWURORWRoNUVIWUdGMnV0a29GWkRWcE12YXlteDdSZjlaTGVEc2F3RVNMVzA3SEpRc2d4Z3dfZ19sOHRTUk55MXcxV0E1am9jdkhuMG1HTjVQc2tadGl6NGFjRHV0Z25Nb29wVUlncUxDSUk4bGlidk5LdW9UakhWdWN6LVFIX3J1?oc=5)
+### 3. [Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message - AP News](https://news.google.com/rss/articles/CBMikwFBVV95cUxOdk5VX2hHM2l0dGU0Qmk0RVdvZ29IczFlVUJUNTFuajJzdzdZOXNBak1uemJ2MDB3bzVvX0xtN0p0SU9peDV6UUV6dDNaQkxtTzE1akZwdW1UR253N3dFOWVJc2NzanVvU0ZCc2gtSks2b2tBZ2FOdVRwOFVmUktidFNzZ01uck5Wd0NjWExCLXRsMWc?oc=5)
 
-- Source / 来源: Reuters. Published: `2026-12-25T06:37:13+00:00`.
-- Keywords / 关键词: korea, data, south, suspected, hack, travellers, exposes, customs, service, people
-- 中文关键词: 韩国、数据、南、怀疑、黑客、旅行者、暴露、海关、服务、人们
+- Source / 来源: AP News. Published: `2026-12-26T01:32:00+00:00`.
+- Keywords / 关键词: suffering, christmas, children, laments, ukraine, message, sudan, pope, gaza, leo
+- 中文关键词: 痛苦、圣诞节、孩子们、哀叹、乌克兰、信息、苏丹、教皇、加沙、狮子座
+- Category / 分类: Geopolitics and security / 地缘政治与安全
+- RSS Excerpt / RSS 摘要: Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message AP News See more headlines & perspectives on Google News
+- RSS 中文摘要: 教皇利奥十四世在圣诞致辞中对乌克兰、加沙和苏丹儿童遭受的苦难表示哀悼 美联社新闻 在 Google 新闻上查看更多头条新闻和观点
+- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
+- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
+- EN Detailed Reading: Key signals: suffering, christmas, children, laments, and ukraine. The available excerpt says: Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message AP News See more headlines & perspectives on Google News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：痛苦、圣诞节、孩子们、哀叹、乌克兰。RSS 中文摘要显示：教皇利奥十四世在圣诞致辞中对乌克兰、加沙和苏丹儿童遭受的苦难表示哀悼 美联社新闻 在 Google 新闻上查看更多头条新闻和观点 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
+- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
+
+### 4. [Storms are still disrupting travel as the holidays provide no break from winter’s grasp - AP News](https://news.google.com/rss/articles/CBMilgFBVV95cUxOTWdSY29ZUzZ1MU1INTBMYkttc2tlUTFIcVJ1c1ZfUS1sa196TEk5bU10SXZqVGIxeHp5RU40djVLeEtnc2o0T3hndGRxeFhXRjd2OHF2UE1JLWR1bFRPUEx6VlQ5d0t5bUNIcjhlVDF2SzJIbU1EdkhGVVREMkJLV0JieTVUUmJDT0pfVG9rZGYza2JyelE?oc=5)
+
+- Source / 来源: AP News. Published: `2026-12-25T21:29:00+00:00`.
+- Keywords / 关键词: storms, winter, holidays, provide, travel, break, grasp, disrupting, still, christmas
+- 中文关键词: 风暴、冬天、假期、提供、旅行、休息、抓牢、扰乱、仍然、圣诞节
 - Category / 分类: Technology / 科技
-- RSS Excerpt / RSS 摘要: South Korea says suspected AI hack exposes data of 860,000 travellers Reuters South Korea customs agency says suspected AI hack exposed data of about 860,000 people Miami Herald Korea Customs Service Data Breach: 860,000 at Risk shattered.io Cyberattack hits South Korean customs; data of 860,000 people at risk صوت الإمارات Korea Customs Service data breach — 860,000 Traveller Info Leaked The Korea Daily
-- RSS 中文摘要: 韩国称疑似人工智能黑客攻击泄露了 86 万名旅客的数据 路透社 韩国海关机构称疑似人工智能黑客攻击泄露了约 86 万人的数据 迈阿密先驱报韩国海关服务数据泄露：86 万人面临风险 shattered.io 网络攻击袭击韩国海关； 860,000 人的数据面临风险 韩国海关总署数据泄露——860,000 名旅客信息泄露 The Korean Daily
+- RSS Excerpt / RSS 摘要: Storms are still disrupting travel as the holidays provide no break from winter’s grasp AP News Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide CNN Flights canceled and thousands without power as storms stretch into Christmas Day NBC News Storms continue to disrupt travel as the holidays provide no break from winter's grasp NPR Winter storm leaves damage, flooding and a "bumpy ride" for holiday travelers CBS News
+- RSS 中文摘要: 风暴仍在扰乱旅行，假期仍无法摆脱冬季的掌控 美联社新闻 冬季风暴破坏了圣诞节计划，东北部发生洪水和停电，全国范围内的航班取消 CNN 风暴持续到圣诞节，航班被取消，数千人断电 NBC 新闻 风暴继续扰乱旅行，假期仍无法摆脱冬季的掌控 NPR 冬季风暴给度假旅客带来损害、洪水和“颠簸的旅程” CBS 新闻
 - EN Summary: This story reflects a change in technology, digital infrastructure, platform power, or data risk.
 - 中文概要: 这条新闻反映了技术、数字基础设施、平台影响力或数据风险的变化。
-- EN Detailed Reading: Key signals: korea, data, south, suspected, and hack. The available excerpt says: South Korea says suspected AI hack exposes data of 860,000 travellers Reuters South Korea customs agency says suspected AI hack exposed data of about 860,000 people Miami Herald Korea Customs Service Data Breach: 860,000 at Risk shattered.io Cyberattack hits South Korean customs; data of 860,000 people at risk صوت الإمارات Korea Customs Service data breach — 860,000 Traveller Info Leaked The Korea Daily Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
-- 中文详细解读: 关键词信号：韩国、数据、南、怀疑、黑客。RSS 中文摘要显示：韩国称疑似人工智能黑客攻击泄露了 86 万名旅客的数据 路透社 韩国海关机构称疑似人工智能黑客攻击泄露了约 86 万人的数据 迈阿密先驱报韩国海关服务数据泄露：86 万人面临风险 shattered.io 网络攻击袭击韩国海关； 860,000 人的数据面临风险 韩国海关总署数据泄露——860,000 名旅客信息泄露 The Korean Daily 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
+- EN Detailed Reading: Key signals: storms, winter, holidays, provide, and travel. The available excerpt says: Storms are still disrupting travel as the holidays provide no break from winter’s grasp AP News Winter storm derails Christmas plans with flooding and power outages in the Northeast and flight cancellations nationwide CNN Flights canceled and thousands without power as storms stretch into Christmas Day NBC News Storms continue to disrupt travel as the holidays provide no break from winter's grasp NPR Winter storm leaves damage, flooding and a "bumpy ride" for holiday travelers CBS News Read together with the source and timing, the story appears important because Technology stories can reshape competition, privacy, security, productivity, and regulation because they spread quickly across sectors.
+- 中文详细解读: 关键词信号：风暴、冬天、假期、提供、旅行。RSS 中文摘要显示：风暴仍在扰乱旅行，假期仍无法摆脱冬季的掌控 美联社新闻 冬季风暴破坏了圣诞节计划，东北部发生洪水和停电，全国范围内的航班取消 CNN 风暴持续到圣诞节，航班被取消，数千人断电 NBC 新闻 风暴继续扰乱旅行，假期仍无法摆脱冬季的掌控 NPR 冬季风暴给度假旅客带来损害、洪水和“颠簸的旅程” CBS 新闻 结合来源与发布时间看，这条新闻值得关注，因为科技新闻可能重塑竞争、隐私、安全、生产效率和监管，因为技术变化会快速传导到多个行业。
 - EN What to watch: regulatory reaction; enterprise adoption; security or privacy consequences
 - 后续关注: 监管反应；企业采用情况；安全或隐私后果
 
-### 4. [Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran "better behave" - Fox News](https://news.google.com/rss/articles/CBMiwAFBVV95cUxNUGVINWZhbGhkWFBESmtrREZwWWJxelQ2V25sLVJyMmJlQlM4b2RqXzlxb01lTHNKdENtbU45LXBoQ3lHNThWOFNWM2FLWW5CYmFOZ3hqb3JOeXdDZTRBNEhVV2NVaVVmaGFsOHpDdnNkUXJkaWRjc3NUQmVSYnBVQVN4MnM1aXdHRFhPZ28tbU9iQ1NrQjhNU3BBOVVseE5QQnZfXzJ5SmFhUDRmWjlPVmt5eUlDbXRTS25zV3N1TlrSAcYBQVVfeXFMT2lacE9BY29FUnFVRjNpaEstSG02cW9rT0Q0Vk1NT1pRYmRlM2ZGb0pIVUxwZW1YcDVabVhRTkNNMnpnaEY1c01CN1J1NnZPcU5VSVoxeWNQdWh1WGlkaWowM1pXSzJmMEFqdWpUTnhYa3RiNWRzWmNyMVZldDNEb2FKX2ZRRldVT2NjNEJ6Q1B3SEFqbnFxUENYZkNRVGZUUG1sZVpCaXpNUFJOaUlNOU9BTm1RTFFZS25RcXJFUEhQWmRmRFVR?oc=5)
+### 5. [Trinidad and Tobago recalls its diplomats from Cuba - CBS News](https://news.google.com/rss/articles/CBMid0FVX3lxTE1JRGFONzI4aW9qa05aTDhOeUk5T05tZ2s4VW56ZnZFQ0hFcEN3NmhKd2VSWDgtVXpnYnRuYmNFb2VUTUJ2bmp1YzB3R3NXdE50c0lFc21UbHpFeGU0RzZoTTBwMWR1aldYUTV5MjZoaXBpdU1kVkpF?oc=5)
 
-- Source / 来源: Fox News. Published: `2026-12-24T23:59:05+00:00`.
-- Keywords / 关键词: trump, cuba, christmas, behave, calls, following, remarks, weighs, during, tehran
-- 中文关键词: 特朗普、古巴、圣诞节、表现、来电、下列的、评论、称重、期间、德黑兰
+- Source / 来源: CBS News. Published: `2026-12-25T23:17:09+00:00`.
+- Keywords / 关键词: cuba, trinidad, tobago, diplomats, recalls, cbs, downgrades, ties, military, tensions
+- 中文关键词: 古巴、特立尼达、多巴哥、外交官、回忆、哥伦比亚广播公司、降级、领带、军事、紧张局势
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran "better behave" Fox News Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' Reuters Trump issues new Cuba warning after Christmas calls to children Yahoo Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba NBC News Trump on Cuba’s leadership: ‘If they don’t behave, they’re not going to be around too long’ The Hill
-- RSS 中文摘要: 特朗普在圣诞节前夜发表讲话，警告德黑兰“要表现得更好” 福克斯新闻 特朗普称卢比奥对古巴讲话，将古巴描述为“一个非常虚弱的国家” 路透社 特朗普在圣诞节给孩子们打电话后对古巴发出新的警告 雅虎 特朗普表示，“我们将在未来几周内弄清楚”是否对古巴采取军事行动 NBC新闻 特朗普对古巴领导层表示：“如果他们不守规矩，他们就不会存在太久”
+- RSS Excerpt / RSS 摘要: Trinidad and Tobago recalls its diplomats from Cuba CBS News Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten AP News Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount Fox News Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba Bloomberg.com Trinidad and Tobago downgrades ties with Cuba as US tensions mount Al Jazeera
+- RSS 中文摘要: 特立尼达和多巴哥召回其驻古巴外交官 哥伦比亚广播公司新闻 特立尼达和多巴哥从古巴撤回外交官，因为对美国军事干预的担忧加剧 美联社新闻 随着美国军事紧张局势加剧，加勒比国家降低了与古巴的外交关系 福克斯新闻 特朗普盟友特立尼达和多巴哥降低了与古巴的关系 Bloomberg.com 随着美国紧张局势加剧，特立尼达和多巴哥降低了与古巴的关系
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: trump, cuba, christmas, behave, and calls. The available excerpt says: Trump weighs in on Iran, Cuba during Christmas Eve remarks following NORAD calls, warns Tehran "better behave" Fox News Trump says Rubio speaking to Cuba, describes country as in 'a very weakened state' Reuters Trump issues new Cuba warning after Christmas calls to children Yahoo Trump says ‘we’ll figure out’ over the next few weeks whether to take military action against Cuba NBC News Trump on Cuba’s leadership: ‘If they don’t behave, they’re not going to be around too long’ The Hill Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：特朗普、古巴、圣诞节、表现、来电。RSS 中文摘要显示：特朗普在圣诞节前夜发表讲话，警告德黑兰“要表现得更好” 福克斯新闻 特朗普称卢比奥对古巴讲话，将古巴描述为“一个非常虚弱的国家” 路透社 特朗普在圣诞节给孩子们打电话后对古巴发出新的警告 雅虎 特朗普表示，“我们将在未来几周内弄清楚”是否对古巴采取军事行动 NBC新闻 特朗普对古巴领导层表示：“如果他们不守规矩，他们就不会存在太久” 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: cuba, trinidad, tobago, diplomats, and recalls. The available excerpt says: Trinidad and Tobago recalls its diplomats from Cuba CBS News Trinidad and Tobago pulls diplomats from Cuba as fears of a US military intervention heighten AP News Caribbean nation downgrades diplomatic ties with Cuba as US military tensions mount Fox News Trinidad and Tobago, a Trump Ally, Downgrades Ties With Cuba Bloomberg.com Trinidad and Tobago downgrades ties with Cuba as US tensions mount Al Jazeera Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：古巴、特立尼达、多巴哥、外交官、回忆。RSS 中文摘要显示：特立尼达和多巴哥召回其驻古巴外交官 哥伦比亚广播公司新闻 特立尼达和多巴哥从古巴撤回外交官，因为对美国军事干预的担忧加剧 美联社新闻 随着美国军事紧张局势加剧，加勒比国家降低了与古巴的外交关系 福克斯新闻 特朗普盟友特立尼达和多巴哥降低了与古巴的关系 Bloomberg.com 随着美国紧张局势加剧，特立尼达和多巴哥降低了与古巴的关系 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 5. [Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe - The New York Times](https://news.google.com/rss/articles/CBMikwFBVV95cUxOazAtN0NJMVVKOEVFNDVPQW5pZHlIZE9tNnhIdGl2bkc5ZXNIVDhhZktZZFlyVm9BaWZqVGtLOUthU3g1NkJOUE9zQU1uTW9RUjlrV3Q3aEg0cUZUbUVSR0JMX0VNalVrNm1qVVRrSDhqRHE0aTBSWGR2RVhBbTA4VjNCTEFLUUhGTjZCS2QzTUU1QW8?oc=5)
+### 6. [Finland Says Missile It Shot Down Dec. 23 Was Likely Russian - Bloomberg.com](https://news.google.com/rss/articles/CBMitAFBVV95cUxPRlk5M0NOcS0xRDFrM3lMclR2OTBsYnNZenNrOHF4SXJZeGFoS0xScmNUelR1U2JLdV9jcE5CYUE2bzhaWjdyV1JIVnA1V2Z2b0x4Z0JBaUFSNmVpX04yZlpET21qTHpLNDZxTVhnZlk1aEFfX0tZTUh1dFRKa3FDQXdSc0hITmZoeHQtT0VydXJkOFdFNHBYN3Rrbml4MFBuY3M0emQwTHdha2tiSmtlODVnUl8?oc=5)
 
-- Source / 来源: The New York Times. Published: `2026-12-25T05:01:28+00:00`.
-- Keywords / 关键词: blasts, serbia, russia, message, onetime, friends, send, safe, one, russian
-- 中文关键词: 爆炸、塞尔维亚、俄罗斯、信息、一度、朋友们、发送、安全的、一
+- Source / 来源: Bloomberg.com. Published: `2026-12-25T21:22:51+00:00`.
+- Keywords / 关键词: finland, missile, russian, shot, down, likely, com, dec, airspace, object
+- 中文关键词: 芬兰、导弹、俄罗斯、射击、向下、可能、com、十二月、空域、目的
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe The New York Times Trump questions suspected Russian sabotage behind Serbia blasts AP News Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, sources say NBC News After the Prva Iskra Explosion, the West Should Confront Russia CSIS | Center for Strategic and International Studies Report: Russian drones apparently caused Serbia munitions plant blast Euronews.com
-- RSS 中文摘要: 塞尔维亚爆炸事件向俄罗斯昔日朋友发出信息：没有人是安全的 《纽约时报》特朗普质疑塞尔维亚爆炸事件背后是否有俄罗斯蓄意破坏行为 美联社新闻 消息人士称，塞尔维亚爆炸工厂致命爆炸事件疑似俄罗斯蓄意破坏行为战略与国际研究中心报告：俄罗斯无人机显然造成了塞尔维亚军工厂爆炸 Euronews.com
+- RSS Excerpt / RSS 摘要: Finland Says Missile It Shot Down Dec. 23 Was Likely Russian Bloomberg.com Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation Reuters Europe faces renewed threats after suspected Russian missile shot down over Finland Le Monde.fr Allies condemn Russia over 'violation' of Finland's airspace Euronews.com News Wrap: Finland says object shot down in its airspace was likely a Russian missile PBS
+- RSS 中文摘要: 芬兰称 12 月 23 日击落的导弹很可能是俄罗斯 彭博社 芬兰称其击落的物体“极有可能”是俄罗斯巡航导弹，报告称新的领空侵犯 路透社 疑似俄罗斯导弹在芬兰上空被击落后，欧洲面临新的威胁 Le Monde.fr 盟国谴责俄罗斯“侵犯”芬兰领空 Euronews.com 新闻报道：芬兰称在其领空击落的物体很可能是俄罗斯导弹 PBS
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: blasts, serbia, russia, message, and onetime. The available excerpt says: Blasts in Serbia Send Message to Russia’s Onetime Friends: No One Is Safe The New York Times Trump questions suspected Russian sabotage behind Serbia blasts AP News Russian sabotage suspected to be behind deadly blasts at Serbian explosives plant, sources say NBC News After the Prva Iskra Explosion, the West Should Confront Russia CSIS | Center for Strategic and International Studies Report: Russian drones apparently caused Serbia munitions plant blast Euronews.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：爆炸、塞尔维亚、俄罗斯、信息、一度。RSS 中文摘要显示：塞尔维亚爆炸事件向俄罗斯昔日朋友发出信息：没有人是安全的 《纽约时报》特朗普质疑塞尔维亚爆炸事件背后是否有俄罗斯蓄意破坏行为 美联社新闻 消息人士称，塞尔维亚爆炸工厂致命爆炸事件疑似俄罗斯蓄意破坏行为战略与国际研究中心报告：俄罗斯无人机显然造成了塞尔维亚军工厂爆炸 Euronews.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: finland, missile, russian, shot, and down. The available excerpt says: Finland Says Missile It Shot Down Dec. 23 Was Likely Russian Bloomberg.com Finland says object it shot down was 'highly likely' Russian cruise missile, reports new airspace violation Reuters Europe faces renewed threats after suspected Russian missile shot down over Finland Le Monde.fr Allies condemn Russia over 'violation' of Finland's airspace Euronews.com News Wrap: Finland says object shot down in its airspace was likely a Russian missile PBS Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：芬兰、导弹、俄罗斯、射击、向下。RSS 中文摘要显示：芬兰称 12 月 23 日击落的导弹很可能是俄罗斯 彭博社 芬兰称其击落的物体“极有可能”是俄罗斯巡航导弹，报告称新的领空侵犯 路透社 疑似俄罗斯导弹在芬兰上空被击落后，欧洲面临新的威胁 Le Monde.fr 盟国谴责俄罗斯“侵犯”芬兰领空 Euronews.com 新闻报道：芬兰称在其领空击落的物体很可能是俄罗斯导弹 PBS 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 6. [As Christmas ceasefire holds, a look at where the Ukraine war stands - PBS](https://news.google.com/rss/articles/CBMiowFBVV95cUxPMmdPSXBpWjAwQ3lYeEhpMzRITzA0WnhmNS1JUGgtUTZOeHNOM25IeklVN3pVMGJWUmk3TGhYUFpDVnF2MEJObHlhbHVkSVRZWW90YmFGUVhmZUptVDFlYlJHZF9KNWVoeHA5RVcyYS1vN2dOVG1iLURXUmxXaFJFMEtsOUtRMDhSRW80YnRleGR5TDVZa01iVlUtWDdFbEJRWGcw?oc=5)
+### 7. [US warship spotted off Cuba as fears of military strike mount - Reuters](https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQlVwTUh2Q0dnOWkzeGJsZUxUV3lKam93UVFMUGpMT1RaMjJSb2xFbjF2NUotS0hiWU5lQ0JieUlGR1dJNXp2bTJ6LWV5SVBXRnBTblhDUXI5cWRjczlLVWpUemFwZ3M4c1dkVDZLNngzQlFaRWtMSDZQaUFYbE1IN1lCYUNBS1ZUTmZlN0d2Yk1qNnJIZjRHamtSMlc1SzdaNkY4d0ljeUcyQQ?oc=5)
 
-- Source / 来源: PBS. Published: `2026-12-24T23:50:41+00:00`.
-- Keywords / 关键词: christmas, ukraine, ceasefire, war, stands, holds, where, look, pbs, violations
-- 中文关键词: 圣诞节、乌克兰、停火、战争、看台、持有、在哪里、看、PBS、违规行为
+- Source / 来源: Reuters. Published: `2026-12-26T06:07:43+00:00`.
+- Keywords / 关键词: cuba, military, warship, strike, fears, spotted, mount, possible, trump, intensifies
+- 中文关键词: 古巴、军事、军舰、袭击、恐惧、斑、山、可能的、特朗普、加剧
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: As Christmas ceasefire holds, a look at where the Ukraine war stands PBS Russian Offensive Campaign Assessment, December 23, 2026 Institute for the Study of War Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations The Hill Ukraine and Russia trade blame over violations as Christmas truce begins Reuters Ukraine: Christmas ceasefire largely holding despite minor violations DW.com
-- RSS 中文摘要: 圣诞节停火生效，看看乌克兰战争的现状 PBS 俄罗斯进攻战役评估，2026 年 12 月 23 日 战争研究所 俄罗斯袭击造成 2 人死亡，莫斯科和基辅相互指责违反圣诞节停火协议 乌克兰山丘和俄罗斯在圣诞节停火开始时相互指责违反协议 路透社 乌克兰：尽管有轻微违规行为，但圣诞停火基本得以维持 DW.com
+- RSS Excerpt / RSS 摘要: US warship spotted off Cuba as fears of military strike mount Reuters Fears of a Possible U.S. Invasion of Cuba Grow as Trump Escalates Pressure and Military Activity Intensifies The National Herald Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills WSJ Cuba’s UN ambassador casts doubt on US military operation as Pentagon weighs options The Hill US warship seen near Cuba after Trump’s latest threat: What we know so far Al Jazeera
+- RSS 中文摘要: 由于对军事打击的担忧加剧，美国军舰在古巴附近被发现
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: christmas, ukraine, ceasefire, war, and stands. The available excerpt says: As Christmas ceasefire holds, a look at where the Ukraine war stands PBS Russian Offensive Campaign Assessment, December 23, 2026 Institute for the Study of War Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations The Hill Ukraine and Russia trade blame over violations as Christmas truce begins Reuters Ukraine: Christmas ceasefire largely holding despite minor violations DW.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：圣诞节、乌克兰、停火、战争、看台。RSS 中文摘要显示：圣诞节停火生效，看看乌克兰战争的现状 PBS 俄罗斯进攻战役评估，2026 年 12 月 23 日 战争研究所 俄罗斯袭击造成 2 人死亡，莫斯科和基辅相互指责违反圣诞节停火协议 乌克兰山丘和俄罗斯在圣诞节停火开始时相互指责违反协议 路透社 乌克兰：尽管有轻微违规行为，但圣诞停火基本得以维持 DW.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: cuba, military, warship, strike, and fears. The available excerpt says: US warship spotted off Cuba as fears of military strike mount Reuters Fears of a Possible U.S. Invasion of Cuba Grow as Trump Escalates Pressure and Military Activity Intensifies The National Herald Cuba Is Bracing for Possible U.S. Strike With Air-Raid Sirens and School Drills WSJ Cuba’s UN ambassador casts doubt on US military operation as Pentagon weighs options The Hill US warship seen near Cuba after Trump’s latest threat: What we know so far Al Jazeera Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：古巴、军事、军舰、袭击、恐惧。RSS 中文摘要显示：由于对军事打击的担忧加剧，美国军舰在古巴附近被发现 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 7. [Ukraine and Russia trade blame over violations as Christmas truce begins - Reuters](https://news.google.com/rss/articles/CBMingFBVV95cUxOZjJqdDRvMENMTUtWTThNOGJCT1ZlMDd3dGpkUnV3SDJ6aVJvaW9nQ0NFaEJvVTcyYkJ2OFlBem1ITXMtSkdkdElIZllvTGR4cmJfX3FReERjZGo0V0tTeExyT2x2YjZQVFcwYXhRS3NrS2F3TVVqZzNiakJsYWIxeU54Tm10d21BTEtxT3k0Nkt0MzNVcXRSTEw5MTlRZw?oc=5)
+### 8. [Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: "They can't break us" - CBS News](https://news.google.com/rss/articles/CBMigwFBVV95cUxQdFFyV1V5Z1JwWm56QWc1Y2o1c0dHNl9jVDdEQWsyVjRlLWdWcnpoVWtKX1JnT1VfQ0NlVWh6UEVYb2lkUmlESWlBRHdEcmt6V3paREo5ZG55ZVhkamZMRDJadE53RHZmNTNfa0NmZjRTTlZuUTFRZGMtSWpVZW9jQ0dCUQ?oc=5)
 
-- Source / 来源: Reuters. Published: `2026-12-25T08:39:43+00:00`.
-- Keywords / 关键词: violations, christmas, ukraine, trade, truce, russia, begins, blame, ceasefire, russian
-- 中文关键词: 违规行为、圣诞节、乌克兰、贸易、休战、俄罗斯、开始、责备、停火
+- Source / 来源: CBS News. Published: `2026-12-25T22:35:00+00:00`.
+- Keywords / 关键词: christmas, russia, can't, determined, ukrainian, despite, mother, spirit, alive, break
+- 中文关键词: 圣诞节、俄罗斯、不能、决定、乌克兰、尽管、母亲、精神、活、休息
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Ukraine and Russia trade blame over violations as Christmas truce begins Reuters Russian Offensive Campaign Assessment, December 23, 2026 Institute for the Study of War Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations The Hill Ukraine: Christmas ceasefire largely holding despite minor violations DW.com Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope CNN
-- RSS 中文摘要: 圣诞休战开始后，乌克兰和俄罗斯相互指责违规行为 路透社 俄罗斯进攻战役评估，2026 年 12 月 23 日 战争研究所 俄罗斯袭击造成 2 人死亡，莫斯科和基辅相互指责违反圣诞休战协议 乌克兰山报：尽管有轻微违规行为，圣诞节停火基本得以维持 DW.com 乌克兰人对持久停火表示怀疑，但这提供了一线希望 CNN
+- RSS Excerpt / RSS 摘要: Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: "They can't break us" CBS News Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace The Guardian Zelenskyy on Christmas Eve: Russia can't steal our Christmas Українська правда Welcome to Christmas in Ukraine: Holiday lights, prayers for peace, ‘festive vibes,’ even a Utah ‘Santa’ The Salt Lake Tribune Ukrainians Celebrate Christmas In Kyiv During Two-Day Ceasefire With Russia Yahoo
+- RSS 中文摘要: 乌克兰母亲决心在与俄罗斯的战争中保持圣诞精神：“他们无法摧毁我们” 哥伦比亚广播公司新闻 在基辅捕捉圣诞节的欢乐，停火带来暂时的和平 《卫报》泽连斯基在平安夜：俄罗斯无法偷走我们的圣诞节 Українська правда 欢迎来到乌克兰的圣诞节：节日灯光、和平祈祷、“节日氛围”，甚至是犹他州的“圣诞老人” 盐湖论坛报乌克兰人在基辅与俄罗斯为期两天的停火期间庆祝圣诞节 雅虎
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: violations, christmas, ukraine, trade, and truce. The available excerpt says: Ukraine and Russia trade blame over violations as Christmas truce begins Reuters Russian Offensive Campaign Assessment, December 23, 2026 Institute for the Study of War Russian attack kills 2 as Moscow and Kyiv trade accusations of Christmas truce violations The Hill Ukraine: Christmas ceasefire largely holding despite minor violations DW.com Ukrainians doubtful of lasting ceasefire, but it provides a glimmer of hope CNN Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：违规行为、圣诞节、乌克兰、贸易、休战。RSS 中文摘要显示：圣诞休战开始后，乌克兰和俄罗斯相互指责违规行为 路透社 俄罗斯进攻战役评估，2026 年 12 月 23 日 战争研究所 俄罗斯袭击造成 2 人死亡，莫斯科和基辅相互指责违反圣诞休战协议 乌克兰山报：尽管有轻微违规行为，圣诞节停火基本得以维持 DW.com 乌克兰人对持久停火表示怀疑，但这提供了一线希望 CNN 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: christmas, russia, can't, determined, and ukrainian. The available excerpt says: Ukrainian mother determined to keep Christmas spirit alive despite war with Russia: "They can't break us" CBS News Capturing Christmas joy in Kyiv as a ceasefire brings temporary peace The Guardian Zelenskyy on Christmas Eve: Russia can't steal our Christmas Українська правда Welcome to Christmas in Ukraine: Holiday lights, prayers for peace, ‘festive vibes,’ even a Utah ‘Santa’ The Salt Lake Tribune Ukrainians Celebrate Christmas In Kyiv During Two-Day Ceasefire With Russia Yahoo Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：圣诞节、俄罗斯、不能、决定、乌克兰。RSS 中文摘要显示：乌克兰母亲决心在与俄罗斯的战争中保持圣诞精神：“他们无法摧毁我们” 哥伦比亚广播公司新闻 在基辅捕捉圣诞节的欢乐，停火带来暂时的和平 《卫报》泽连斯基在平安夜：俄罗斯无法偷走我们的圣诞节 Українська правда 欢迎来到乌克兰的圣诞节：节日灯光、和平祈祷、“节日氛围”，甚至是犹他州的“圣诞老人” 盐湖论坛报乌克兰人在基辅与俄罗斯为期两天的停火期间庆祝圣诞节 雅虎 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 8. [China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips - The New York Times](https://news.google.com/rss/articles/CBMilwFBVV95cUxNbXExaHRoc245STdTLUhlZl9HeUZaZXIzY3FUOFFDNnlqUGp3Yktza1NIQVZjY19fZ2RCVUlLVlJ3cWl6RmZucFFycTMtbFI2blVVUW9qSUh5VzUwOFNnTWttLXJ5LTRuYi1lOGQyU2VQc1RzUHZPbm1oZEVfb0FOZjdjSlZXR2pNMG16bG5xOWJWeW5ndzJR?oc=5)
+### 9. [Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message - The Guardian](https://news.google.com/rss/articles/CBMisgFBVV95cUxQRW1qXzlXY2RNRS1HNmVJQmt2UWhTdTVOSTZlb1NWZzB3Y1BVT2pnQkdxYWtUcG1IZDgtQ2NxT0ljbDRGV2hKZ3FZcm5OQ18wYkZvVU53LUV3cjZyUU5iYWJMUE9UeFlWMFRyalUxS3IwczRTaTV2OTZlMEhCeHVJcGlJUWJ2VW9PQzd5SGlwcU5JUktlNHMtUnloY01TVVZ3a3VDb1FwbEwwNUxielk3eVNR?oc=5)
 
-- Source / 来源: The New York Times. Published: `2026-12-25T05:01:20+00:00`.
-- Keywords / 关键词: companies, smugglers, taiwan, china, spies, front, chips, uses, hunt
-- 中文关键词: 公司、走私者、台湾、中国、间谍、正面、筹码、用途、打猎
+- Source / 来源: The Guardian. Published: `2026-12-26T02:30:00+00:00`.
+- Keywords / 关键词: pope, christmas, message, leo, laments, wars, darkness, warns, risks, broadcasting
+- 中文关键词: 教皇、圣诞节、信息、狮子座、哀叹、战争、黑暗、警告、风险、广播
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips The New York Times
-- RSS 中文摘要: 中国利用间谍、幌子公司和走私者追捕台湾芯片 《纽约时报》
+- RSS Excerpt / RSS 摘要: Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message The Guardian Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI CNN Pope Leo urges world to 'wake up' in Christmas message ABC News & Headlines – Australian Broadcasting Corporation Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message NPR Pope: Wars and injustices stem from ‘failure to recognize’ the face God chose Vatican News
+- RSS 中文摘要: 教皇利奥在圣诞致辞中哀叹“战争的黑暗”并警告人工智能风险 《卫报》教皇利奥的圣诞致辞：人工智能需要“叫醒” 教皇利奥在圣诞致辞中敦促世界“醒来” ABC 新闻与头条 – 澳大利亚广播公司 教皇利奥十四世在圣诞致辞中哀叹乌克兰、加沙和苏丹儿童的苦难 NPR 教皇：战争和不公正源于“未能认出”上帝选择的面孔梵蒂冈新闻
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: companies, smugglers, taiwan, china, and spies. The available excerpt says: China Uses Spies, Front Companies and Smugglers in Its Hunt for Taiwan’s Chips The New York Times Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：公司、走私者、台湾、中国、间谍。RSS 中文摘要显示：中国利用间谍、幌子公司和走私者追捕台湾芯片 《纽约时报》 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: pope, christmas, message, leo, and laments. The available excerpt says: Pope Leo laments ‘darkness of wars’ and warns of AI risks in Christmas message The Guardian Pope Leo’s Christmas message: ‘Wake-up call’ needed on AI CNN Pope Leo urges world to 'wake up' in Christmas message ABC News & Headlines – Australian Broadcasting Corporation Pope Leo XIV laments suffering of children in Ukraine, Gaza and Sudan in Christmas message NPR Pope: Wars and injustices stem from ‘failure to recognize’ the face God chose Vatican News Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：教皇、圣诞节、信息、狮子座、哀叹。RSS 中文摘要显示：教皇利奥在圣诞致辞中哀叹“战争的黑暗”并警告人工智能风险 《卫报》教皇利奥的圣诞致辞：人工智能需要“叫醒” 教皇利奥在圣诞致辞中敦促世界“醒来” ABC 新闻与头条 – 澳大利亚广播公司 教皇利奥十四世在圣诞致辞中哀叹乌克兰、加沙和苏丹儿童的苦难 NPR 教皇：战争和不公正源于“未能认出”上帝选择的面孔梵蒂冈新闻 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
-### 9. [Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe - The Hill](https://news.google.com/rss/articles/CBMijAFBVV95cUxQa1A5UVE5ZU5YT0J3ZUtzdm5KaDc3M3hUOTlrNjJYYlNLU25KSGMzSEtGOWdWNk9WTndwWFNlYmUtR2E2U0FXMUxFejd6Z01HSUxVZVM0WFpjSUdXQXA0S3ZXU2dqVmh1ZW1NdkYtQ2lHZzVlbmp4UEtyeHRCN3ViQkxZMS1YejZIc2ZjUg?oc=5)
+### 10. [Japan defense minister admits communication failures as army death scandal widens - AP News](https://news.google.com/rss/articles/CBMiogFBVV95cUxQamZ5NTZ5R0FCNDkwR3JYRlZsYVdZaHRxcng1anF2cThqT1poWnFZNzFpMmRVc3ZwenV2a0ZKbTdFb3I3YnltRkdPODduM3lQWWRiRnN5eFFPUWpLeUlKRWtETVI2TlhpRmNLNGZRZU4zX0U1N2NsaTBWaXVPWkRpTW1tUUV3UW45ckU5dkZ2NGI5VTBBeXpuWDJUbVN4V1U4Znc?oc=5)
 
-- Source / 来源: The Hill. Published: `2026-12-25T00:16:00+00:00`.
-- Keywords / 关键词: starlink, musk, democrat, traitor, ukraine, blasts, united, states, spacex, house
-- 中文关键词: 星链、麝香、民主党人、叛徒、乌克兰、爆炸、团结的、州、太空探索公司、房子
+- Source / 来源: AP News. Published: `2026-12-25T16:01:00+00:00`.
+- Keywords / 关键词: death, japan, minister, communication, failures, admits, defense, scandal, widens, army
+- 中文关键词: 死亡、日本、部长、沟通、失败、承认、防御、丑闻、扩大、军队
 - Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe The Hill Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia CNN Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare BBC Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? Al Jazeera Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine Ars Technica
-- RSS 中文摘要: 马斯克抨击众议院民主党人在星链探测问题上是“美国的叛徒” 马斯克旗下的 SpaceX 表示，由于乌克兰在网络上使用攻击无人机来对抗俄罗斯，该公司限制了乌克兰使用星链的能力 CNN 马斯克旗下的 SpaceX 表示，由于无人机战争而限制了乌克兰的卫星速度 BBC 马斯克证实乌克兰星链速度放缓：基辅是否违反了 SpaceX 合同？面对国会质询，SpaceX 详细介绍了其在乌克兰对星链的限制
+- RSS Excerpt / RSS 摘要: Japan defense minister admits communication failures as army death scandal widens AP News Japan's defence minister admits communication failures in soldier's death BBC Reporting problems followed GSDF officer’s death, investigation finds The Japan Times Japan defence minister faces scrutiny over death of soldier in suspected beating Reuters Japan Military Death TelegraphHerald.com
+- RSS 中文摘要: 日本防卫大臣承认因军队死亡丑闻扩大而出现通讯故障 美联社新闻 日本防卫大臣承认在士兵死亡事件中存在通讯故障 BBC 调查发现陆上自卫队军官死亡后出现报道问题 日本时报 日本防卫大臣因疑似殴打士兵死亡而面临审查 路透社 日本 军事死亡 TelegraphHerald.com
 - EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
 - 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: starlink, musk, democrat, traitor, and ukraine. The available excerpt says: Musk blasts House Democrat as ‘traitor to the United States’ over Starlink probe The Hill Musk’s SpaceX says it restricted Ukraine’s use of Starlink over its use of attack drones on network against Russia CNN Musk's SpaceX says it restricted satellite speeds in Ukraine over drone warfare BBC Musk confirms Ukraine Starlink slowdown: Did Kyiv breach SpaceX contract? Al Jazeera Facing congressional inquiries, SpaceX details its restrictions on Starlink in Ukraine Ars Technica Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：星链、麝香、民主党人、叛徒、乌克兰。RSS 中文摘要显示：马斯克抨击众议院民主党人在星链探测问题上是“美国的叛徒” 马斯克旗下的 SpaceX 表示，由于乌克兰在网络上使用攻击无人机来对抗俄罗斯，该公司限制了乌克兰使用星链的能力 CNN 马斯克旗下的 SpaceX 表示，由于无人机战争而限制了乌克兰的卫星速度 BBC 马斯克证实乌克兰星链速度放缓：基辅是否违反了 SpaceX 合同？面对国会质询，SpaceX 详细介绍了其在乌克兰对星链的限制 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
-- EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
-- 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
-
-### 10. [What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two? - Euronews.com](https://news.google.com/rss/articles/CBMiwgFBVV95cUxNMkdlUE1DNVlGSUw0ZkF2c2FNaVJYaTFzTDVIbWJzZ09QUFF2X3ZsNVI5S2tNU09QaGM5MzctUU9kSlhKVGNpUS1yVVVRdkJTaHgxbEJkb1htdTY1eGoyUHpIN3A1X3lYcHRkRjBocE5HcTdqSVZ2RUZ4b0MxdGtsUzJUaFl2WmlQQldiQmlzTHlrTW5zTVlRa2RnekpwX1Q5aTZEZHA5ZXV4N2RYYnBVbWVId1AyNktmcEJ6MEo5UFZxUQ?oc=5)
-
-- Source / 来源: Euronews.com. Published: `2026-12-23T11:40:34+00:00`.
-- Keywords / 关键词: zaporizhzhia, ukrainian, russia, city, happening, southern, euronews, wants, cut, two
-- 中文关键词: 扎波罗热、乌克兰、俄罗斯、城市、正在发生、南部、欧洲新闻报、想要、切、二
-- Category / 分类: Geopolitics and security / 地缘政治与安全
-- RSS Excerpt / RSS 摘要: What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two? Euronews.com Russian Offensive Campaign Assessment, December 22, 2026 Institute for the Study of War Incessant Russian bombardment turns major Ukrainian city into ‘a living hell’ CNN Zaporizhzhia Jews prepare emergency evacuation to Dnipro amid Russian strikes The Jerusalem Post Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce' Le Monde.fr
-- RSS 中文摘要: 俄罗斯想要将乌克兰南部城市扎波罗热一分为二的扎波罗热正在发生什么？ Euronews.com 俄罗斯进攻战役评估，2026 年 12 月 22 日 战争研究所 俄罗斯不间断的轰炸将乌克兰主要城市变成“人间地狱” CNN 扎波罗热 犹太人在俄罗斯袭击中准备紧急疏散到第聂伯罗 耶路撒冷邮报 俄罗斯在“圣诞节休战”前袭击乌克兰扎波罗热 世界报.fr
-- EN Summary: This is a security or diplomatic flashpoint with possible cross-border effects.
-- 中文概要: 这是一条安全或外交热点新闻，可能产生跨境影响。
-- EN Detailed Reading: Key signals: zaporizhzhia, ukrainian, russia, city, and happening. The available excerpt says: What is happening in Zaporizhzhia, the southern Ukrainian city Russia wants to cut in two? Euronews.com Russian Offensive Campaign Assessment, December 22, 2026 Institute for the Study of War Incessant Russian bombardment turns major Ukrainian city into ‘a living hell’ CNN Zaporizhzhia Jews prepare emergency evacuation to Dnipro amid Russian strikes The Jerusalem Post Russia batters Ukraine's Zaporizhzhia ahead of 'Christmas truce' Le Monde.fr Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
-- 中文详细解读: 关键词信号：扎波罗热、乌克兰、俄罗斯、城市、正在发生。RSS 中文摘要显示：俄罗斯想要将乌克兰南部城市扎波罗热一分为二的扎波罗热正在发生什么？ Euronews.com 俄罗斯进攻战役评估，2026 年 12 月 22 日 战争研究所 俄罗斯不间断的轰炸将乌克兰主要城市变成“人间地狱” CNN 扎波罗热 犹太人在俄罗斯袭击中准备紧急疏散到第聂伯罗 耶路撒冷邮报 俄罗斯在“圣诞节休战”前袭击乌克兰扎波罗热 世界报.fr 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
+- EN Detailed Reading: Key signals: death, japan, minister, communication, and failures. The available excerpt says: Japan defense minister admits communication failures as army death scandal widens AP News Japan's defence minister admits communication failures in soldier's death BBC Reporting problems followed GSDF officer’s death, investigation finds The Japan Times Japan defence minister faces scrutiny over death of soldier in suspected beating Reuters Japan Military Death TelegraphHerald.com Read together with the source and timing, the story appears important because The main risk is escalation: military moves, sanctions, energy disruption, or a sharper diplomatic response could follow if the situation widens.
+- 中文详细解读: 关键词信号：死亡、日本、部长、沟通、失败。RSS 中文摘要显示：日本防卫大臣承认因军队死亡丑闻扩大而出现通讯故障 美联社新闻 日本防卫大臣承认在士兵死亡事件中存在通讯故障 BBC 调查发现陆上自卫队军官死亡后出现报道问题 日本时报 日本防卫大臣因疑似殴打士兵死亡而面临审查 路透社 日本 军事死亡 TelegraphHerald.com 结合来源与发布时间看，这条新闻值得关注，因为主要风险在于局势升级：如果事件扩大，可能引发军事行动、制裁、能源扰动或更强烈的外交回应。
 - EN What to watch: official responses; civilian and infrastructure impact; sanctions or diplomatic talks
 - 后续关注: 官方回应；平民与基础设施影响；制裁或外交谈判
 
